@@ -11,7 +11,6 @@ Peoples_Adernvolk.txt
 Peoples_Isernvolk.txt
 Peoples_Kannavi.txt
 Peoples_Syllvani.txt
-Peoples_Coritanian.txt — not yet written
 
 Name
 Whitmarks is the look-name: pale keeps and pale rings raised on old Cortani hall-hills.
