@@ -1,6 +1,6 @@
 # Bestiary_Skitterling
 
-Type: Unveiling
+Type: Native
 Domain: Land
 Biome: Any
 

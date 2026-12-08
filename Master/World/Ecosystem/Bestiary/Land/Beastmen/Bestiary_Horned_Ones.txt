@@ -4,7 +4,7 @@
 # Locked name: Horned One. Spoken: brute.
 # Do not write Gor. That word is not this herd.
 
-Type: Unveiling
+Type: Unveiling (Natural)
 Domain: Land
 Biome: Temperate, Boreal, Arid, Steppe
   Same ground as the ditch-imp, until a

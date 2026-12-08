@@ -1,6 +1,6 @@
 # Bestiary_Orb_Wright
 
-Type: Unveiling
+Type: Native
 Domain: Land
 Biome: Boreal, Temperate
 

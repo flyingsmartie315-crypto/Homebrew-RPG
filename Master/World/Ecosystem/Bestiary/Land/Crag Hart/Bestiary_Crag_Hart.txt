@@ -1,6 +1,6 @@
 # Bestiary_Crag_Hart
 
-Type: Natural
+Type: Wonder
 Domain: Land
 Biome: Alpine, Polar, Boreal
 

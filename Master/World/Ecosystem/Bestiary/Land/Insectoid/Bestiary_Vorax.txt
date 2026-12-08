@@ -1,6 +1,6 @@
 # Bestiary_Vorax
 
-Type: Unveiling
+Type: Native
 Domain: Land
 Biome: Temperate, Mediterranean, Steppe, Tropical wet-dry
 

@@ -4,7 +4,7 @@
 # Locked name: Pigman. Spoken: the maw, the rooter.
 # Gluttony lives here. The centaur does not have it.
 
-Type: Unveiling
+Type: Unveiling (Natural)
 Domain: Land
 Biome: Temperate, Boreal, Steppe
   Soft floor. The wood, the wallow, the

@@ -1,6 +1,6 @@
 # Bestiary_Sky_Hornet
 
-Type: Unveiling
+Type: Native
 Domain: Air, Land
 Biome: Temperate, Mediterranean, Steppe, Tropical wet-dry
 

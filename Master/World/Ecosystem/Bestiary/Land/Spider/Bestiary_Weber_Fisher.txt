@@ -1,6 +1,6 @@
 # Bestiary_Weber_Fisher
 
-Type: Unveiling
+Type: Native
 Domain: Land, Freshwater
 Biome: River, Wetland, Lake, Pond
 

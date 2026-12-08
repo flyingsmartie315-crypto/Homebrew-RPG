@@ -5,7 +5,7 @@
 # the guardian.
 # Not the horned one. That brute looks up at this.
 
-Type: Unveiling
+Type: Unveiling (Natural)
 Domain: Land
 Biome: Temperate, Boreal
   The deep wood around a herdstone.

@@ -5,7 +5,7 @@
 # Locked name: Centaur. Spoken: the chase, the fringe.
 # Not a knight’s mount. Not a drunk.
 
-Type: Unveiling
+Type: Unveiling (Natural)
 Domain: Land
 Biome: Temperate, Boreal, Arid, Steppe
   Open ground and the path. The show is

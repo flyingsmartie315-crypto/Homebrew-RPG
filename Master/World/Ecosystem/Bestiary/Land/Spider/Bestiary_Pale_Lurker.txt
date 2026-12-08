@@ -2,7 +2,7 @@
 # Local copy. Repo: Master/World/Ecosystem/Bestiary/Land/Spider/Bestiary_Pale_Lurker.txt
 # Entity: Entity_Pale_Lurker.txt
 
-Type: Unveiling
+Type: Native
 Domain: Land
 Biome: Alpine, Boreal, Polar
 

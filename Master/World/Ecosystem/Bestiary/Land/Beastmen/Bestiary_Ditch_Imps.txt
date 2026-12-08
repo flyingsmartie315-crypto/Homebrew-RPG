@@ -3,7 +3,7 @@
 # Entity sheet not written yet.
 # Locked name: Ditch-Imp. Spoken: the under-caste, the sting.
 
-Type: Unveiling
+Type: Unveiling (Natural)
 Domain: Land
 Biome: Temperate, Boreal, Arid, Steppe
 

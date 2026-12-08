@@ -6,17 +6,19 @@
 # Traits: Core_Traits.txt
 # Injury: Injury_Tables_Bipedal.txt
 # Armour: Bestiary_Mintrox_Armour.txt. Chitin. Not Armour.txt.
-
+ 
 --------------------------------------------------
 MINTROX
 --------------------------------------------------
-
+ 
 Size 3. Weedy. Injury: Bipedal.
 Bestiary mass 25–55 kg. This sheet is the
 common body, under 52 kg. Uses 35 kg.
 Slouch 3–5 ft. High roads: Mintrox.
 Where they are seen: bugmen.
-
+Type Native. Green-black blood. Bristle
+pelt. Two thumbs on each hand.
+ 
   S  25    (35 − 10 Size)
   Per 40
   T  25    (35 − 10 Size)
@@ -27,14 +29,14 @@ Where they are seen: bugmen.
   WS  25
   BS  40
   Attacks 1
-
+ 
   SB 2     TB 2
   M  3.0   Agility 40 ÷ 10, then Size −1
   NAC 0
   Wounds 4     floor(TB × 3 × 0.75)
   Initiative  40 + 1d10
-
-
+ 
+ 
 Movement. Sheet reference. Not live.
 Agility and Fatigue do not rewrite this.
   Half        6 yards
@@ -42,17 +44,17 @@ Agility and Fatigue do not rewrite this.
   Charge      12 yards
   Jump / Leap 5 yards running, 3 standing
   Run         18 yards
-
+ 
 To-hit against a man (Size 4): −10.
 A man shooting this body: −10 BS.
 Same Size: +0.
-
+ 
 --------------------------------------------------
 SKILLS
 --------------------------------------------------
-
+ 
 (X) is known, at the skill base.
-
+ 
   Athletics (X)      32
   Awareness (X)      40
   Concealment (10)   50
@@ -63,20 +65,25 @@ SKILLS
   Trapping * (X)     32
     Intuitive for this kind. The pit and
     the silk. Not a guild apprenticeship.
-
+  Speak Language (Hand-speech) * (10)  35
+    Native tongue. Full speech in the
+    hands. Silent. No living man knows it.
+    A man with Secret Signs reads nothing
+    but the obvious: stop, come, danger.
+ 
 No Parry *. A shield in hand is the
 exception. They may Parry with that
 board at Weapon Skill 25. No board,
 no Parry. The spear and the axe do not
 grant it.
-
+ 
 --------------------------------------------------
 TALENTS
 --------------------------------------------------
-
+ 
 Innate. Core_Talents_Failings_Afflictions.txt.
 (10) is the human ceiling.
-
+ 
   Keen Sight (10)
   Keen Hearing (10)
   Keen Smell (10)
@@ -84,13 +91,13 @@ Innate. Core_Talents_Failings_Afflictions.txt.
     Sight tests are not penalised under
     the stars. A lightless cave is not
     this Talent. Dark-Sight, below, is.
-
+ 
 Anything else is unknown. Half the base.
-
+ 
 --------------------------------------------------
 LOADOUT
 --------------------------------------------------
-
+ 
 Greenskin (name). Adapted from Weaponry.txt.
 Brass is the stats base only. −1 to each
 type, floor 0. The piece in the hand is
@@ -101,12 +108,12 @@ Apprentice craft unless the piece is looted.
 A loot may be better.
 Parry only with the round shield in hand.
 Weapon Skill 25. No shield, no test.
-
+ 
 Half the pack is ranged. Half is melee.
 They favour the throw. They close only
 when the ammunition is gone and they
 think they can win.
-
+ 
   Ranged
     Shield in hand. A clutch of javelins,
     3–5. Throw the lot. Then the belt:
@@ -123,11 +130,11 @@ think they can win.
     One in three: cast net. 1d10, 1–3
     spider-silk. No board. The belt
     weapon comes after the throw.
-
+ 
 --------------------------------------------------
 ATTACK PROFILE
 --------------------------------------------------
-
+ 
   Greenskin round shield  Round
     AC 3/3/4   Enc 31     Defensive (15)
     Bash (0/0/3)  Reach 0.5
@@ -155,49 +162,57 @@ ATTACK PROFILE
   Sling stone             Ammunition
     50 g. Enc 0.5 a shot.
     Forage. No Impulse.
-
+ 
 --------------------------------------------------
 TRAITS
 --------------------------------------------------
-
+ 
 Law: Core_Traits.txt.
-
+ 
   Dweller (ruin, cut-bank, temperate scrub)
     HSI on the bestiary page.
   Dark-Sight
-
+ 
 --------------------------------------------------
 BEHAVIOUR PROFILE
 --------------------------------------------------
-
+ 
 Loose pack. A few dozen. A hundred is a
 bad year. The head is the longest arm or
 the best liar. No crown.
-
+ 
+It talks in the hands. A pack in ambush
+makes no sound. Calls and screams are for
+distance and fear only.
+ 
 It raids the isolated. A farm, a slow cart,
 a straggler. It does not stand a shield-wall.
 The pit, the silk at shin height, then the
 dart into the one who looks down. Then it
 is gone.
-
+ 
 Bugs are the home-game. Skitterlings as
 men keep dogs. Silk taken from an Orb-wright
 when they can. Sky-hornets bribed with
 sweet-water. Not a Pale Lurker. Not an
 Earth-eater.
-
-False Moon joins packs and thickens the
-traps. It does not make a host.
-
+ 
+False Moon does not stir them. Native.
+Men panic and roads empty; packs join to
+take what is left. It does not make a host.
+ 
+A man who signs back stops the pack. It
+stares. It asks. That is not a fight yet.
+ 
 Hurt: it bolts. Under half its Wounds it
 does not stand. One against steel, in the
 open, is a short fight. Harm 3. The ground
 is Collective 6.
-
+ 
 --------------------------------------------------
 RUN
 --------------------------------------------------
-
+ 
 It throws once. Javelin, sling, or spear.
 It closes only if the ammunition is gone
 and it thinks it can win, or the target
@@ -205,3 +220,4 @@ is down or snared.
 It may Parry only with a shield in hand, at 25.
 It may Dodge on Agility 40.
 A blow that empties 4 drops it.
+ 

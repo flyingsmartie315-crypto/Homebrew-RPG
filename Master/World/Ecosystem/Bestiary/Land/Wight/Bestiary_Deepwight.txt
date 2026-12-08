@@ -1,6 +1,6 @@
 # Bestiary_Deepwight
 
-Type: Unveiling
+Type: Unveiling (Natural)
 Domain: Land
 Biome: Alpine, Boreal, Polar
 

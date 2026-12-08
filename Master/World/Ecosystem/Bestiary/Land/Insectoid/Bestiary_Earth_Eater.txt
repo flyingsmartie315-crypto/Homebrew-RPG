@@ -1,12 +1,80 @@
 # Bestiary_Earth_Eater
-# Local pointer. Repo: Master/World/Ecosystem/Bestiary/Land/Insectoid/Bestiary_Earth_Eater.txt
-# Locked name: Earth-eater. Spoken: ground-stag for the horned.
-
+# Repo: Master/World/Ecosystem/Bestiary/Land/Insectoid/Bestiary_Earth_Eater.txt
+# Entity: Entity_Earth_Eater.txt (Size 6, sheet uses 550 kg)
+ 
+# Earth-eater
+ 
+Type: Native
+Domain: Land
+Biome: Temperate, Mediterranean, Steppe, Tropical wet-dry
+ 
+HSI
+Temperature: 3–5 | Rainfall: 2–4 | Human Density: 0–3 | Flora: 2–5 | Fauna: 2–4 | Topography: 0–3 | Hydrology: 1–3
+ 
+Hydrology 4–5 is a skip. A gallery in wet
+ground floods and the young drown.
+Human Density 0–3. A ploughed field over
+soft soil is good ground. A town on dressed
+stone is not.
+ 
+RHK
+Rarity: 4
+Individual Harm: 6
+Collective Harm: 4
+Knowledge: 6
+ 
+Properties
+Back: 1.4–1.7 m
+Length: 2.2–2.8 m, without the horns
+Weight: 400–700 kg
+Lifespan: 40–70 years. The plate rings say so.
+Clutch: a handful of eggs in a deep chamber. Young are blind grubs in the gallery.
+Maturity: eight to twelve years to the full plate
+Dimorphism: the ground-stag strain carries branched horns. Folk think it a male. It is a strain. Both sexes bear them.
+ 
 Stats
 Entity_Earth_Eater.txt
-  Sheet uses 550 kg. Size 6.
-  Ground-stag is Reach 2 on the same sheet.
-
-Individual Harm 6. One door.
-Collective 4 is two galleries, not a swarm.
-Hill-host is the stream. This is the ram.
+  One body, one sheet. Ground-stag is Reach 2 on the same sheet.
+ 
+Overview
+Earth-eaters are the great burrowers of warm soil. Men see a beetle the size of an ox and call it Unveiling-spawn. It is older than the first men. It is a native of Virath, built on Virath's own plan: the plate on its back is armour, not frame. Inside it runs a skeleton of dark mineral spars, and it stands on four pillar-legs set square under the body like an ox, with a lighter forward pair for digging and holding. It breathes through slit-vents along the flanks that open and close like bellows. It eats the ground: root, rotten wood, fungus, carrion, and whatever falls into the gallery. Where it lives the roads sink.
+ 
+Signs
+- A sinkhole in a road or a field that was flat last season
+- A long, low swell in the turf, cracked along its spine
+- Spoil-heaps of turned red earth at a bank or under a hedge
+- An orchard dying from the roots up, the trees leaning one way
+- A slow sound under the ground at night, in and out, like a bellows
+- A smell of copper and wet earth at the mouth
+- Plate-flakes in the spoil, ringed like a cut log
+ 
+Behaviour
+One gallery, one beast. The gallery runs long and shallow under soft ground, with one or two doors. It feeds below and rarely comes up. Root-mats, buried wood, and fungus gardens in the side-tunnels are most of the year. Carrion is taken at the door. A sheep or a man who falls through a thin roof is meat.
+ 
+Its body is heavy and slow. Four pillar-legs carry the weight. The forward pair digs, holds, and turns spoil. It does not run down prey on open ground. It cannot. It holds the door and it rams what comes in.
+ 
+Native life fits the Terran world only in part. An Earth-eater can eat a sheep and a turnip-field. Its own meat makes a man sick. Its blood is green-black and smells of copper.
+ 
+It does not moult. The plate grows at the edges, one ring a year, and old plate flakes away into the spoil. Old beasts are thick-plated and slow. Young are thin-plated and bold.
+ 
+Mating is a meeting of two galleries. The female digs a brood chamber deep under the warm ground and lays a handful of eggs. The grubs stay in the gallery for years, feeding on the fungus side-tunnels, and leave to dig their own when their plate first rings hard. A hard Longnight kills the shallow brood. North of the warm line they are few and small.
+ 
+Solitary. Two galleries may share a hill if they keep apart. A meeting under the ground is a fight or a mating, nothing else.
+ 
+The False Moon does not stir it as it stirs a dog. Native life is older than the veil. On those nights it is the Terran beasts that panic: livestock break fences, fall through thin roofs, and the Earth-eater feeds well at the door.
+ 
+Encounter
+One beast at one door is Individual 6. The charge is short. Plates first.
+A cart on a thin roof, a spade in the mouth, or a cut door brings it up.
+Two galleries in one hill is Collective 4. Two doors, not a swarm.
+The road giving way is the other danger. A collapse can drop a wagon and its team into the gallery.
+Hill-host country can overlap in the warm vale. Different hole, different fight.
+ 
+Notes
+- Locked name: Earth-eater. Spoken: ground-stag for the horned strain. Do not write Giant Beetle.
+- Type Native. In-world belief: Unveiling-born. GM truth: older than the first men. Do not let an NPC know otherwise.
+- Hill-host is the stream. This is the ram. Hill-host keeps the store. Earth-eater keeps the sinkhole-road.
+- Body law: internal spars, plate as armour, flank vents, no moult, legs under the body. Not a scaled-up Terran beetle.
+- Warding: dressed-stone roads and stone-floored barns. Folk lay cobble over soft ground where the swell appears. Filling the gallery is the end of it.
+- Economy: no livestock price. The plate is a trophy and a door-hanging. The meat is not food. A sunk road and a lost orchard are the cost.
+- Hook: an old swell under a road that has never sunk. Someone is feeding it.

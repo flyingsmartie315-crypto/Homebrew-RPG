@@ -4,7 +4,7 @@
 # Locked name: Somnagor. Spoken: the moss, the log.
 # Imp-scale. Not a ditch-imp. Do not write Ungor.
 
-Type: Unveiling
+Type: Unveiling (Natural)
 Domain: Land
 Biome: Temperate, Boreal
   Wet wood, ditch, the lee of a tree.

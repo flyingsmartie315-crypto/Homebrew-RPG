@@ -1,55 +1,70 @@
 # Bestiary_Rock_Troll
-
-Type: Unveiling
-Domain: Highland, Cave
-Biome: Peak, Crag, High ridge, Sheltered cave
-
+ 
+Type: Wonder
+Domain: Land
+Biome: Alpine, Boreal, Temperate, Mediterranean, Arid
+ 
 HSI
 Temperature: 0–5 | Rainfall: 1–4 | Human Density: 0–1 | Flora: 1–3 | Fauna: 1–3 | Topography: 4–5 | Hydrology: 0–2
-
+ 
+Topography 4–5 is the real gate. Peak, crag,
+and high ridge in any of these climates, if
+there is a cave or a stand of trees to sleep
+in. A wet lowland is a skip.
+ 
 RHK
 Rarity: 5
 Individual Harm: 7
 Collective Harm: 2
 Knowledge: 6
-
+ 
 Properties
 Height: 11–12 ft standing
 Weight: 1,200–2,050 kg
 Lifespan: 50–80 years
 Clutch: one or two, in a cave or a root-den
 Maturity: eight to ten years, then it leaves
-Dimorphism: little. Females a shade broader. Males longer in the arm.
-
+Dimorphism: little. Females a shade broader. Males longer in the arm. Males carry tusks.
+Blood: red. Terran-built.
+ 
 Stats
 Entity_Rock_Troll.txt
 Under 1,500 kg is Size 7. From 1,500 kg is Size 8.
 The adult sheet uses 1,800 kg.
-
+ 
 Overview
-Rock trolls are the highland Unveiling of the river troll. Folk say stone-troll. Eleven to twelve feet, grumpier, and heavier. The hide is thick and rocky except the belly. Stood still against a face, it takes the colour of the stone. Freezing peaks and hot crags are both home, if there is a cave or a stand of trees to sleep in. They are not a pair at a dam. One holds a range.
-
+Rock trolls are the heavier line of the river troll. Folk say stone-troll, and folk say the Unveiling made them. It did not. They are a Wonder of the first men, bred from the river stock for the heights and for war. Eleven to twelve feet, grumpier, and heavier. The hide is thick and plated except the belly. Stood still against a face, it takes the colour of the stone. Freezing peaks and hot crags are both home, if there is a cave or a stand of trees to sleep in. They are not a pair at a dam. One holds a range.
+ 
 Signs
 - A boulder field that did not fall. Stones sitting on a path, a shelf, or a roof
 - Trees uprooted and the branches ground off on the rock
 - A trunk kept, chewed and split, until the hands finish it
-- A hide scraped into a rough lioncloth, prey-hair still on it
+- A hide scraped into a rough loincloth, prey-hair still on it
 - Scat of meat and pine on a high trail
 - A belly-scar on a dead one. The back will not show the killing blow
-
+- A painted cave: beasts in red ochre and charcoal on the walls, and hand-prints the size of a shield
+- A cairn of boulders on a ledge, too big for men to have raised. A troll lies under it
+- A roar answered from the next range. They call across the gap. They do not speak
+ 
 Behaviour
-More solitary than the river kind. A pair is a quarrel, not a household. The young stay until they are large enough to live, then they roam until a range is empty. An adult does not share.
-
-They eat what the height gives. Goat, bird, a winter-killed stag, a man on the pass if he is alone. Omnivore in the lean months. They do not walk a town. Ambush is the boulder from above, then the fists and the claws. A trunk is a club for as long as it lasts in those hands. It is not a kept weapon. It is this week's tree.
-
-Intelligence is the river troll's. Low. They fashion a lioncloth from torn hide. That is the horizon of the craft. No speech a man has proved. No trade.
-
+More solitary than the river kind. A range feeds one. A pair is a quarrel, not a household. The young stay with the mother until they are large enough to live, years, not a season, and she teaches them the range. Then they roam until a range is empty. An adult does not share.
+ 
+They are not as alone as it looks. Neighbours call across the gaps and know each other by the voice. When one dies its neighbours come, and they raise a cairn over it. Men find the cairns and call them the work of giants.
+ 
+They paint. Deep in a den-cave, by fat-lamp or by nothing, a rock troll grinds ochre and charcoal with spit and fat and puts the world on the stone: goat, stag, bear, the hunt, the troll itself, and a hand blown round with red. Some scratch the same beasts into soft rock with a claw or a flint. Mothers paint with young beside them. A range-holder adds to the walls of the troll before it. Old caves hold work over work, generations deep. No one knows what it is for. It is not craft for use. It is the one thing they make that is not a club or a loincloth.
+ 
+They eat what the height gives. Goat, bird, a winter-killed stag, a man on the pass if he is alone. Omnivore in the lean months. They do not walk a town. Ambush is the boulder from above, then the fists and the claws. That is the old work with no officer: hold the height, break what comes up it. A trunk is a club for as long as it lasts in those hands. It is not a kept weapon. It is this week’s tree.
+ 
+Wild, the mind is low. Bred to be led, not to think, and nothing in the wild draws out what was bred. They fashion a loincloth from torn hide. That is the horizon of the useful craft. The paintings are the exception. No trade. Raised by a keeper, it learns words and hand-signs and does what it is told.
+ 
+No speech. Grunt, roar, a deep bark. That is all the throat will do, and it was made that way.
+ 
 The hide is the prize and the reason hunts fail. It blends when the troll is still. The belly does not. Fire and a deep wound in the open finish one. A cut on the back is a pause. Lords pay for the hide. The pay does not bring the hunters back.
-
-False Moon puts them on the ridges. They throw. They uproot. Paths close under stone. Ordinary nights they hold the cave.
-
-A young one, still under the Size line, can be taken. An adult almost never breaks. Economy_Unveiling_Beasts.txt prices the broken young, not the wild range-holder.
-
+ 
+The False Moon stirs them as it stirs men. There is a man somewhere in the blood. It puts them on the ridges. They throw. They uproot. Paths close under stone. Ordinary nights they hold the cave.
+ 
+A young one, still under the Size line, can be taken. An adult almost never breaks. The taming window is the river troll’s: young and short. A cub taken inside it grows into the signals. A wild adult never learns a word. Economy_Unveiling_Beasts.txt prices the broken young, not the wild range-holder.
+ 
 Encounter
 One on the shelf is a dropped stone, then the close (Harm 7).
 Two is a rare fight, not a tactic. Collective 2.
@@ -59,13 +74,23 @@ Kannavald: the high ridges and the hot crags. Not the Kolmire channel.
 A chance meeting is not the hunt. The hunt is
 Rock_Collector_Guild.txt. Weeks of ground, then
 a False Moon, then the throat. The plate is the pay.
-
+ 
 Notes
 - Locked name: Wracstan. Early Isern settlers on the
   Ebon Peninsula. Literally "the vengeful boulder."
   Spoken: rock troll, stone troll, Wracstan giant.
   The hunt is written Wrac-Stān.
   Many regional names. They are this creature.
-- Domain is Highland and Cave. A wet lowland is a skip. A town street is a skip.
+- Type Wonder. In-world belief: Unveiling-born. GM truth below. No NPC knows it.
+- GM truth: the Pionari foresaw the fall of their infrastructure and bred a living answer that needed no factory. The river line was labour. The rock line was bred from it for haul and for shock: mountain carriage, assault, and holding high ground. Plate, stone-colour, the boulder-throw: all war-work.
+- Built-in, by design: the plate (shock troop); the short taming window (a cub follows, an adult does not); the soft belly (the handler’s gap, where a spear goes if the beast turns). Folk read the belly as luck. It was meant.
+- Mind: as the river troll. Bred bright enough to take orders and do skilled labour under a handler. Raised wild, that never develops. Raised kept, it understands spoken words and hand-signals. Entity Int 5 is the wild beast.
+- No speech, by design. The voice stops at grunt, roar, bark.
+- Society: solitary by range, not by nature. Long mothering, neighbours who know each other's voice, cairns over the dead. The hand-signs it learns are not the Mintrox Hand-speech.
+- Cave art: GM truth, it is a human echo. The paintings and carvings bear a striking likeness to the cave art of old Earth, long before the first cities: the same beasts in profile, the same blown hand-stencils, the same work layered over work. Nothing taught them. It is in the stock. Do not print Earth-names in a hall-book. A scholar who has seen both a painted cave and a first men's archive might see the kinship. No one alive has seen both.
+- Folk read the painted caves as giant-shrines, Unveiling sign, or a warning. Hunters of the Rock_Collector_Guild know a painted cave means a den in use.
+- No knitting hide. The rock line traded it for plate. Do not give it Regeneration.
+- Blood is red. Terran-built. The meat is not sold. It is closer to man than any buyer knows.
+- Domain is Land. The cave is a feature, not a Domain. A wet lowland is a skip. A town street is a skip.
 - Economy: Economy_Unveiling_Beasts.txt. Size locked with this file: 11–12 ft, 1,200–2,050 kg.
 - River troll is the dam. This is the range.

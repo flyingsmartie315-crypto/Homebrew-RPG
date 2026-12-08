@@ -1,45 +1,83 @@
 # Bestiary_Mintrox
-# Local copy. Repo: Master/World/Ecosystem/Bestiary/Land/Humanoid/Bestiary_Mintrox.txt
+# Repo: Master/World/Ecosystem/Bestiary/Land/Humanoid/Bestiary_Mintrox.txt
 # Entity: Entity_Mintrox.txt (common, Size 3)
 #         Entity_Mintrox_Warrior.txt (warrior and chief, Size 4)
-
-Type: Unveiling
+ 
+# Mintrox
+ 
+Type: Native
 Domain: Land
 Biome: Temperate, Mediterranean, Steppe, Arid, Tropical wet-dry
-
+ 
 HSI
 Temperature: 2–5 | Rainfall: 1–4 | Human Density: 1–4 | Flora: 1–4 | Fauna: 2–4 | Topography: 0–4 | Hydrology: 1–3
-
+ 
 RHK
 Rarity: 8
 Individual Harm: 3
 Collective Harm: 6
 Knowledge: 7
-
+ 
 Properties
 Height: 3–5 ft in the slouch
 Weight: 25–55 kg
 Lifespan: 20–35 years
-Clutch: live young in the scrape. Fast replacement.
-Maturity: a few years
+Clutch: live young in the scrape, one or two. Fast replacement.
+Maturity: a few years. Hand-speech before walking.
 Dimorphism: little. The largest or the slyest heads the pack.
-
+Body: warm-blooded. Pelt of fine keratin bristles, overlapping and matted close to the skin. Two opposable digits on each hand. Green-black blood that smells of copper.
+ 
 Stats
 Entity_Mintrox.txt
   Common. 25–51 kg. Size 3.
 Entity_Mintrox_Warrior.txt
   Warrior and chief. 52–55 kg. Size 4.
   Human band. The largest arm in the pack.
-
+ 
 Overview
-Mintrox came through the Unveiling with the great bugs. Men say goblin. They are small, hunched, long-armed, short-legged: built to throw and to bolt, not to march. Scrap-flint, bone, stolen iron. They do not forge. They do not stand a shield-wall. They set a pit, a silk trip, a smeared thorn, and they put a dart into the man who looks down. The spiders and the lesser crawlers are their home-game, not a miracle. Humans first took spider-silk as a craft from watching them.
-
+Mintrox are small, hunched, long-armed and short-legged: built to throw and to bolt, not to march. Men say goblin, or bugmen for the shell they wear and the crawlers they keep. Folk say they came through the Unveiling. They did not. They are native to Virath, older than the first men, and they speak with their hands. Every one alive descends from a band the first men once kept. They remember men as something close to gods, and they raid men anyway: a farm, a cart, a straggler. Scrap-flint, bone, stolen iron. They do not forge. They set a pit, a silk trip, a smeared thorn, and they put a dart into the man who looks down.
+ 
+Signs
+- Silk at shin height across a path or a gap in a hedge
+- A pit with a smeared thorn at the bottom, covered in cut turf
+- Bristle-pelt snagged on thorn: short, stiff, matted, not hair
+- Hand-prints with two thumbs in the mud at a cut-bank
+- A stolen iron thing set up on a stone, not used: a nail, a hinge, a buckle
+- A pack that moves and fights with no sound and no call
+- Green-black blood on the grass after a fight, smelling of copper
+ 
+Behaviour
+Loose pack. A few dozen. A hundred is a bad year. The head is the longest arm or the best liar. No crown.
+ 
+Hand-speech is their tongue. It is full speech, not a hunter's sign: they argue, bargain and lie in it. A pack in ambush says everything it needs with no noise at all. They have calls, whistles and screams for distance and for fear. The talk is in the hands.
+ 
+They raid the isolated. The pit, the silk, then the throw. Then they are gone. They do not stand a shield-wall and they do not march on a town.
+ 
+Men are their oldest story. To a Mintrox a man is familiar and terrible: the shape that once fed, fenced, and watched them, that made iron and light and then fell. Every pack carries some version of that story, and no two agree. Some packs fear men. Some hate them. Some hold that the men of today are lesser, the children of the old ones, who have forgotten how to speak. A man who signs back, even badly, is a thing they have never seen. They will stop, stare, and ask him something.
+ 
+Stolen iron is half tool and half relic. A pack will die for a knife. A ruin of the first men is ground to shelter in and to fear: they den near it and do not open its sealed doors.
+ 
+The crawlers are the home-game. Skitterlings as men keep dogs. Silk taken from an Orb-wright when they can. Sky-hornets bribed with sweet-water. Not a Pale Lurker. Not an Earth-eater. This is old knowledge from a world that had only native life in it, not a gift of the Unveiling. Humans first took spider-silk as a craft from watching them.
+ 
+Young are born live in a scrape, one or two at a time, and carried. They sign before they walk. Mothers and aunts keep the young together. A pack replaces its dead in a few years.
+ 
+The False Moon does not stir them as it stirs a dog or a man. Native life is older than the veil. On those nights men panic, stock breaks, and the roads empty, and the packs gather to take what is left. It does not make a host.
+ 
+Encounter
+A pack on a road or at a farm edge is a few to a dozen. Half throw, half close.
+One in the open against steel is Individual 3. The ground they chose is Collective 6: pits, silk, missiles from cover.
+Hurt, they bolt. Under half their Wounds they do not stand.
+A chief is Size 4, the largest arm in the pack.
+A Mintrox signing at a party is not an attack. It is a question.
+ 
 Notes
-- Locked name: Mintrox. High-road speech.
-- Spoken where they are seen: bugmen.
-  Cut-banks, dry steppe, scree. The slouch
-  and the crawler-shell on the belly. They
-  scuttle. They do not march.
-- Entity sheets: Entity_Mintrox.txt, Entity_Mintrox_Warrior.txt
+- Locked name: Mintrox. High-road speech. Spoken where they are seen: bugmen.
+- Type Native. In-world belief: Unveiling-born. GM truth: native, stone-age when the Pionari landed, kept with the rest of native life in the first men's reserves, studied as fauna. Every living Mintrox descends from reserve stock. When the Fall broke the reserves, they spread out with the rest of native life. No NPC knows this.
+- Hand-speech: the Pionari taught signs to the reserve Mintrox, as Terran keepers once taught great apes. The apes answered. The Mintrox asked questions. Thousands of years have changed it past recognition. No living man speaks it.
+- Skill: Speak Language (Hand-speech). Entity_Mintrox.txt.
+- Body law: warm-blooded, bristle pelt, two thumbs, the slouch. Not an insect. The chitin on the belly is armour cut from crawlers, not their own body.
+- Native blood: green-black, coppery. Their meat makes men sick. No human market.
 - 52 kg is the Size line. Common stays under it.
-- Armour: Bestiary_Mintrox_Armour.txt. Chitin. No human market.
+- Armour: Bestiary_Mintrox_Armour.txt. Chitin from native crawlers. Does not fit a man.
+- Open: fire. Not yet decided whether they keep it.
+- Hook: a hunter's hand-sign in some old human culture that a Mintrox answers.

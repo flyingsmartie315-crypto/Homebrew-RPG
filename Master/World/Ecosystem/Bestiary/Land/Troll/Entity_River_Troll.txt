@@ -8,16 +8,16 @@
 # Behaviour Profile is on this sheet. It is how
 # the Entity acts. A levy and a veteran can share
 # stats and not share a profile. Wildlife too.
-
+ 
 --------------------------------------------------
 RIVER TROLL
 --------------------------------------------------
-
+ 
 Size 7. Massive. Injury: Bipedal.
 Bestiary mass 800–1,200 kg. Sheet uses
 1,000 kg, the middle of that band.
 All of it is Size 7. 8–9 ft standing.
-
+ 
   S  80    (50 + 30 Size)
   Per 30
   T  80    (50 + 30 Size)
@@ -28,15 +28,15 @@ All of it is Size 7. 8–9 ft standing.
   WS  30
   BS  10
   Attacks 1
-
+ 
   SB 8     TB 8
   M  4.0   Agility 10 ÷ 10, then Size +3
   NAC 4    as written. Not TB.
   Wounds 60    floor(TB × 3 × 2.5)
                24 × 2.5.
   Initiative  10 + 1d10
-
-
+ 
+ 
 Movement. Sheet reference. Not live.
 Agility and Fatigue do not rewrite this.
   Half        8 yards
@@ -44,18 +44,18 @@ Agility and Fatigue do not rewrite this.
   Charge      16 yards
   Jump / Leap 12 yards running, 6 standing
   Run         24 yards
-
+ 
 To-hit against a man (Size 4): +30.
 A man shooting this troll: +30 BS.
 Same Size: +0.
-
+ 
 --------------------------------------------------
 SKILLS
 --------------------------------------------------
-
+ 
 (X) is known, at the skill base.
 (10) is a bonus of 10 on that test.
-
+ 
   Athletics (X)      45
     Mean of Strength 80 and Agility 10.
   Awareness (10)     40
@@ -63,13 +63,13 @@ SKILLS
   Concealment (20)   30
     Agility 10 + 20. Size still applies.
     Hiding from a man: −30 on top.
-
+ 
 Anything else is unknown. Half the base.
-
+ 
 --------------------------------------------------
 ATTACK PROFILE
 --------------------------------------------------
-
+ 
   Fists                   Natural
     (0/0/1)  Reach 1     Blunt, Impact
     1d10 + SB. No Parry. No Disarm
@@ -91,13 +91,13 @@ ATTACK PROFILE
     Heft: +4 on a hit. Half SB.
     Characteristics §3a. Classes
     scale by s ÷ 3, then floor.
-
+ 
 --------------------------------------------------
 TRAITS
 --------------------------------------------------
-
+ 
 Law: Core_Traits.txt.
-
+ 
   Dweller (wetland, river, pond)
     HSI index lives on the bestiary page.
   Amphibious
@@ -110,27 +110,30 @@ Law: Core_Traits.txt.
     Guarded Attack, Manoeuvre, or
     Parrying Stance. The throw is the
     attack profile, not a Ready.
-
+ 
 --------------------------------------------------
 BEHAVIOUR PROFILE
 --------------------------------------------------
-
-Solitary. A bend of river, a pond, a ford.
+ 
+A household. The pair, the litter, and the
+older young who stay to carry for the dam.
+One in the water at a time. The others are
+near. A bend of river, a pond, a ford.
 It does not patrol. It waits where the
 water narrows and the bank is soft.
-
+ 
 Hungry: it takes the nearest warm thing
 that steps in the water or on the mud.
 A goat, a washer, a horse at the drink.
 It does not stalk a town. It does not
 plan. Intelligence 5.
-
+ 
 Met on the bank: it rises, shows the tusks,
 and closes. One swing. If the prey runs
 into the water, it follows. Amphibious.
 It does not drown. It will pull a body
 under rather than chase onto open stone.
-
+ 
 Hurt: it does not flee at the first wound.
 Regeneration is why. It stays while the
 knitting is winning. If a blow drops it
@@ -138,17 +141,42 @@ under half its Wounds and the next blow
 is worse, it sinks. Mud, weed, the deep
 of its hole. It does not fight on the
 road once it has a pool to hide in.
-
+ 
 It does not parley. Fellowship 10.
 A thrown carcass may hold it for a
 minute. A speech does not.
 It will not leave the tagged water to
 chase a man past the treeline.
-
+ 
+--------------------------------------------------
+KEPT
+--------------------------------------------------
+ 
+This sheet is the wild beast. A cub taken
+inside the window (Bestiary: before its
+second year) and raised by a keeper is the
+same body with this mind:
+ 
+  Int 20     Wild 5. The bred mind, drawn out.
+  Fel 20     Its keeper and the yard.
+  Understands spoken words and hand-signs.
+    Dozens, not a tongue. Commands, names,
+    tasks. Not a speech.
+  It does not speak. Grunt, bark, roar.
+  Labour: haul, dig, dam, carry. It does
+    the task shown, to the end.
+  Command: the keeper tests Animal Training.
+    A known task is no test. A new task, a
+    fight, or a False Moon night is a test.
+    Failure: it does what it would do wild.
+  A stranger's word is nothing. A stranger's
+    sign is nothing.
+  An adult taken wild never gets this block.
+ 
 --------------------------------------------------
 RUN
 --------------------------------------------------
-
+ 
 It swings once. Fists or tusks, not both,
 unless Attacks rises.
 It does not parry. It may still Dodge on
