@@ -4,6 +4,36 @@
 WORLD NAME
 Virath
 
+STAR
+Solin
+Class G2 V (yellow-white main-sequence dwarf). A younger twin of Earth's Sol:
+same mass, about 3.3 billion years old.
+Shines at about 90% of Sol's present output. To the eye its light is the same
+as Earth's sun. The difference is felt in the climate, not seen in the sky.
+The name is Pionari, given for its likeness to Sol.
+
+ORBIT
+Virath orbits Solin at the same distance Earth orbits Sol (1 AU).
+Year: 365 days (366 in a leap year). See World_Calendar.txt.
+Day: 24 hours. Set by Virath's own rotation.
+
+CLIMATE BASELINE
+Because Solin is dimmer, Virath runs about 8°C (about 14°F) colder than Earth at
+the same latitude and elevation. Ice extends further from the poles, sea ice
+reaches lower latitudes, and growing seasons are shorter.
+Earth rule of thumb for the GM: a place at latitude X on Virath feels like
+Earth at roughly X + 15° to 20°, before local effects (elevation, currents,
+rain shadow).
+Deserts still form where the air is dry: the equatorial interior of
+Solvastia is a high, dry desert, not a cooled-down Sahara.
+
+OTHER BODIES OF THE SOLIN SYSTEM
+An ample asteroid belt circles Solin. In the deep past the first men caught and
+refined its asteroids in the void, and it fed nearly all their mineral needs
+(see First_Men_Megastructures.txt, The Eisenberg Reserve). Inhabitants do not
+know this.
+Other planets: unlocked.
+
 PRIMARY MOON
 Lorn (the true moon)
 
@@ -19,6 +49,7 @@ Pole-to-pole here is the surface run from pole to pole, not the through-axis dia
 AXIAL TILT
 24.5 degrees.
 Engineered in the deep past by Ingenari machines in collaboration with the Pionari (see THE DEEPER PAST). Inhabitants do not know this.
+Under Solin's weaker light, the extra tilt pushes summer warmth further toward the poles, lengthening high-latitude growing seasons.
 Seasons are a little sharper than Earth's 23.4° tilt. Still four seasons: Thaw, Highsun, Harvest, Longnight.
 
 PLANETARY CHARACTER
@@ -34,7 +65,7 @@ Despite this familiarity, Virath contains far more extreme topography and climat
 These extremes shape culture, trade routes, warfare, and the practical limits of empire.
 
 GEOLOGY
-Virath is a cooling crust. In the deep past it was violently active: rifting, stacking, magma, and a sky that still threw stone. That age carved the cave-nets (old lava tubes, emptied chambers, karst) and raised the extreme fault-walls. When the Pionari first worked the world, most continents had already settled. Isolated arcs remain live. Dauðavík is one. The Ebon Spire is not. The Bowls leak; they do not erupt.
+Virath is a cooling crust. In the deep past it was violently active: rifting, stacking, magma, and a sky that still threw stone. That age carved the cave-nets (old lava tubes, emptied chambers, karst), known in the halls as the Cold Veins (see THE COLD VEINS below), and raised the extreme fault-walls. When the Pionari first worked the world, most continents had already settled. Isolated arcs remain live. Dauðavík is one. The Ebon Spire is not. The Bowls leak; they do not erupt.
 The Ebon Spire is the tallest peak on Virath: an inactive black shield volcano, Olympus-class in bulk. Footprint is huge. Fire is dead. See Geographic_Region_Ebon_Peninsula.txt.
 
 Human chronicles do not reach this. Recorded history is a few thousand years. Mountain-time is not hall-time.
@@ -72,7 +103,7 @@ Those who answered were the Ingenari: heavy engineers and the military sent to s
 
 While they waited, the Pionari put down on the Appolasian Plateau and began seeding Terran life.
 
-The Ingenari arrived. With the Pionari they turned the axial tilt to widen the temperate belts. With their machines they raised the first true cities and the first infrastructure. Lesser Terran administrators came with them: the Ordinari.
+The Ingenari arrived. With the Pionari they turned the axial tilt to carry Solin's weaker summers further toward the poles. With their machines they raised the first true cities and the first infrastructure. Lesser Terran administrators came with them: the Ordinari.
 
 In that first century the Unveiling was already present. The human count was still a thin specialist contingent. Manifestations were subtle. Men found rational names for them.
 
@@ -110,6 +141,11 @@ GLOBAL CONTINENTAL REGISTRY: HAXONIA (THE WESTERN SECTOR)
 ================================================================================
 Original Survey Key : HAZ-BIO_ZONE-06 (Planetary Survey Matrix - Post-Fall-Designation/ Quarantine zone)
 Current Taxonomy    : Haxonia / The Rented Lands / The Maw of the First Men
+Total Surface Area  : ~30,600,000 Square Miles
+                      (flat-map measure 71.51M; corrected for latitude)
+Latitude Span       : ~17°S to the North Pole
+Polar Extent        : Haxonia covers the pole. Its northern shore faces
+                      Erevania across the Leviathan's Abyss.
 Continental Profile : Hyper-devastated space-age techno-wilderness, radioactive
                       craters, dense megastructure ruins, and acute planar rifts.
 Geopolitical Status : Primeval cradle of the Isernvolk (Emigrated). Currently held
@@ -144,7 +180,9 @@ GLOBAL CONTINENTAL REGISTRY: EREVANIA (THE BASTION EAST)
 ================================================================================
 Original Survey Key : TER-VNT_SEC-RESERVE (Terrestrial Vanguard Environmental)
 Current Taxonomy    : Erevania / The Shield-Lands / The Citadel of the First Men
-Total Surface Area  : ~36,890,377 Square Miles
+Total Surface Area  : ~28,400,000 Square Miles
+                      (flat-map measure 36.56M; corrected for latitude)
+Latitude Span       : ~0° to ~80°N
 Western Frontier    : The Ebon Peninsula (Ardairn Valley, Drakenfeld, Vardamark)
 Topographic Profile : Breathtakingly beautiful, hyper-rugged, multi-tiered natural 
                       fortress. High mountain walls, deep river ravines, vast 
@@ -217,7 +255,9 @@ GLOBAL CONTINENTAL REGISTRY: VANDRIA (THE ENGINEERED CRADLE)
 ================================================================================
 Original Survey Key : VND-TER_MAR-05 (Vanguard Terrestrial Maritime Margin)
 Current Taxonomy    : Vandria / The Three Sluices / The Basin of Artifice
-Surface Area Size   : ~9,755,189 Square Miles
+Surface Area Size   : ~8,420,000 Square Miles
+                      (flat-map measure 9.76M; corrected for latitude)
+Latitude Span       : ~0° to ~54°S
 Geographic Position : Positioned south-centrally, dividing the Meridian Sea and the 
                       Calderan Basin from the western coastal rainforests of Solvastia.
 Topographic Profile : Two flanking, jagged mountain ridges containing a vast, 
@@ -259,58 +299,153 @@ GLOBAL CONTINENTAL REGISTRY: SOLVASTIA (THE SOUTHERN EXPANSE)
 ================================================================================
 Original Survey Key : TRN-VND_LOC-03 (Ternary Vanguard Natural Deposits)
 Current Taxonomy    : Solvastia / The Sunken Labyrinth / The Iron Sietchlands
-Total Surface Area  : ~27,244,851 Square Miles
-Geographic Position : Bounded on its absolute northern edge by the Equator, directly 
-                      facing the southern maritime expanse of the Axian Sea.
-Topographic Profile : Searing equatorial dune seas, high-altitude brutalist canyons, 
-                      sub-surface sietch networks, twin coastal mountain rain-traps, 
-                      and a smooth transition into temperate/polar cold zones.
+Total Surface Area  : ~22,130,000 Square Miles
+                      (flat-map measure 25.18M; corrected for latitude)
+Coastline           : ~51,000 Miles
+Latitude Span       : ~18°N to ~72°S
+Geographic Position : Its northern coast faces the Axian Sea, from ~15°N at
+                      the Saturnian Narrows to the equator in the east. The
+                      equator crosses the north-central interior. Vandria
+                      lies across the water to the west. The continent runs
+                      south into the sub-polar sea.
+Topographic Profile : Equatorial dune seas and high canyon plateaus in the
+                      north and centre. A western coastal range. A wet,
+                      river-cut eastern lobe. A lagoon coast behind a barrier
+                      range in the south-east. Temperate heartlands to the
+                      south, ending in a fjord-cut sub-polar tip.
+ 
+Land by latitude (share of true area)
+  18°N – 0°       ~19%
+  0°   – 23°S     ~51%   (southern tropics: the bulk of the continent)
+  23°S – 40°S     ~17%
+  40°S – 55°S      ~8%
+  55°S – 72°S      ~5%
+ 
 ================================================================================
 CLIMATIC ZONATION & SOLVASTIAN BIOMES
 ================================================================================
-Unlike the rugged, uniform fortress profile of Erevania, Solvastia is a continent 
-of extreme, layered environmental transitions as one travels from North to South.
+Unlike the rugged fortress profile of Erevania, Solvastia is a continent of
+layered environmental transitions. They run north to south, and west to east.
+ 
+Why the equator is desert
+  Virath's cooler sun gives a drier atmosphere and a weaker equatorial rain
+  belt. The prevailing easterlies drop their moisture on the Eastern Lobe's
+  ranges. The western coastal range blocks the other flank. The interior
+  between them sits in a double rain shadow.
+ 
+1. THE EQUATORIAL SCORCH (NORTH & CENTRE, ~18°N to ~15°S)
+   - The Dune Seas: vast, shifting sand seas running from the Axian coast deep
+     into the equatorial interior.
+   - Climate: a high, dry desert. Scorching under the overhead sun, cold at
+     night. Hot but not humid. Tempered, not erased, by the cooler star.
+   - Economic Output: the premier source of high-purity crystalline salts,
+     sulphur flowers, and natural acids bubbling from exposed geothermal
+     fissures. These are required for the elite explosive formulas in
+     Siege_Volatiles.txt.
+ 
+2. THE CANYON BRUTALISM: HIGH EQUATORIAL PLATEAUS (CENTRE, ~5°S to ~25°S)
+   - Topography: sheer, sun-baked rock plateaus cut by deep, labyrinthine
+     crevices. The main zone of human survival in the dry interior.
+   - The Sietch Artifice: Pionari and Ingenari infrastructure remains locked
+     inside the stone. Civilisations here survive in underground and
+     sub-surface sietches: colossal cliff-carved bunker-cities and canyon
+     communities built to heavy, brutalist stone-masonry rules.
+   - Factions: stationary sietch-cartels, and highly insular nomadic groups of
+     hardy, water-hoarding survivalists.
+ 
+3. THE WESTERN COASTAL RAINFOREST: THE BLACK WOOD (~18°N to ~12°S)
+   - "The Green Hell." Pinned beneath the western coastal range, which wrings
+     the moisture out of the western sea, lies the densest rainforest on
+     Virath. Earth analogue: the Chocó and the Darién.
+   - At the north-western tip, around the Marrows, the great round bay facing the
+     Meridian Sea, the canopy is so thick it reads black from the sea. The forest runs
+     south along the foot of the range.
+   - Impenetrability: apart from the polar wastes of the far north and south,
+     this is among the most hostile ground on the globe to human settlement.
+     - No roads survive a season. Paths close behind the last man.
+     - Constant rain, flood-swamp, and rot: iron rusts, leather fails, wounds
+       fester.
+     - Fever, parasites, venom, and predators in the canopy and the water.
+     - Navigation fails under a closed canopy. Rivers are the only roads, and
+       they braid and shift.
+   - Settlement: none of scale. Only river-mouth stations, resin and timber
+     camps that rarely last a generation, and peoples adapted to the canopy
+     itself. [Unlocked: names and nature of the forest peoples.]
+   - Economic Output: high-density exotic hardwood, rubber binders, medicinal
+     saps, and specialised toxic resins used in lethal chemical agents. Worth
+     a fortune at the coast. Paid for in lives.
+   - South of ~12°S the same coast dries. From there to ~35°S it is a cold-
+     current fog-desert strip between range and sea. Earth analogue: the
+     Atacama.
 
-1. THE EQUATORIAL SCORCH (NORTH & CENTER)
-   - The Dune Seas: Vast, shifting expanses of barren, sun-bleached sand desert 
-     running the full length of the northern coast directly along the Axian Sea.
-   - Economic Output: The premier sourcing ground for high-purity crystalline salts, 
-     sulfur flowers, and natural acids bubbling from exposed geothermal fissures. These 
-     elements are required for elite explosive formulas managed in Siege_Volatiles.txt.
+   THE MARROWS (THE ROUND BAY, ~2°N to ~10°N)
+   - Survey Key: MRW-ANOM_STR-01 (Marrow-form Anomalous Structure 01). The
+     Pionari surveyors named it for its likeness to spongy bone, where large
+     cavities branch into microscopic pores. The halls kept the word.
+   - A near-perfect circular basin, about 500 miles across, flooded by the
+     Meridian Sea and ringed by the Black Wood.
+   - The Walls: the crater rim rises in sheer, high walls riddled with self-
+     similar geometric caverns. Huge, cathedral-sized openings are lined with
+     tighter clusters of smaller chambers. Their walls are pitted with hand-
+     sized shafts, which branch in turn into pinhole lattices. The same seed-
+     head pattern repeats down past the limit of human sight. Looking too
+     long brings on vertigo and nausea: the eye finds no flat surface to rest
+     on.
+   - The Descent: the ranked caverns run from the forested heights to the
+     waterline, and down into the black water, further than any line or diver
+     has followed. Because the surface area is effectively infinite, the
+     cliffs drink the sea. Tides surge deep into the micro-channels, creating
+     lethal undertows against the rock face and forcing trapped air through
+     millions of tuned pinhole flutes.
+   - Origin (GM-only): pre-human. One of the non-sensible megastructures that
+     stood on Virath before the Pionari came (Cross-ref:
+     Prehistoric_Megastructures.txt). Its fractal architecture gives it an
+     impossibly vast internal surface area. No purpose can be read in it:
+     not heat exchange, filtration, computation, or storage. Most of it lies
+     below the surface. How deep the recursion goes is unlocked.
+   - Hall-lore: no settlement holds on the rim, and forest peoples will not
+     hunt within earshot of the cliffs. Sailors who shelter in the bay report
+     the walls "breathing" with the tide. It is a many-layered chorus: sub-
+     audible bass groans in the great vaults, up to needle-thin whispers and
+     voices piping out of the pinhole pores at night.
+   - The Green Hell is at its worst on the inner shore: the canopy grows over
+     the upper walls and into the caverns.
 
-2. THE CANYON BRUTALISM: HIGH EQUATORIAL PLATEAUS
-   - Topography: Sheer, sun-baked rocky plateaus carved by deep, labyrinthine crevices. 
-     This is the primary zone of human survival along the harsh equator.
-   - The Sietch Artifice: Ancient evidence of the Pionari and Ingenari infrastructure 
-     remains locked inside the stone. Civilizations here survive exclusively within 
-     underground and sub-surface Sietches—colossal, cliff-carved bunker-cities and 
-     canyon communities built using heavy, brutalist stone-masonry rules.
-   - Factions: Inhabited by stationary sietch-cartels or highly insular nomadic groups 
-     of hardy, water-hoarding survivalists.
-
-3. THE COALITION CANOPY: THE TWIN RAINFORESTS
-   - The Western Coastal Jungle: Positioned on the Atlantic flank, pinned tightly 
-     beneath a titanic coastal mountain rain-trap. A dense, humid, primeval canopy.
-   - The Eastern Coastal Jungle: Positioned on the Pacific flank, similarly fed by 
-     heavy maritime clouds broken against sheer interior peaks.
-   - Economic Output: High-density exotic hardwood, rubber binders, medicinal saps, 
-     and specialized toxic resins used to manufacture lethal chemical warfare agents.
-
-4. THE SOUTHERN TRANSITION (THE CLIMATIC GRADIENT)
-   - The Humid Belt: South of the deserts and rainforests, the continent transitions 
-     into a dense, swampy, sub-tropical humid plain.
-   - The Temperate Heartlands: Shifting smoothly into rolling, fertile grasslands 
-     and temperate woodlands suitable for large-scale agrarian kingdoms.
-   - The Cold Void: The absolute southern tip of the continent terminates in a 
-     wind-blasted, sub-polar tundra and jagged ice-cliffs, mirroring the extreme 
-     cold variables of the northern Leviathan's Abyss.
+4. THE EASTERN LOBE (~0° to ~26°S)
+   - A broad eastern landmass of rivers, lake-chains, and broken ranges. The
+     wettest interior on the continent: the easterlies break here first.
+   - The southern arm of the Axian Sea cuts into it. That is the only deep-
+     water road into the Solvastian interior.
+   - Character: tropical river country, flooded lowlands, and forested ridges.
+     Barge and canoe country, not caravan country.
+   - [Unlocked: name, peoples, output.]
+ 
+5. THE LAGOON COAST & BARRIER RANGE (SOUTH-EAST, ~16°S to ~45°S)
+   - A long mountain barrier stands just off the mainland. A maze of lagoons,
+     reed-islands, and inner channels lies behind it.
+   - The seaward slopes take the onshore rain: humid subtropical forest in the
+     north, cool temperate rainforest further south.
+   - The inner lagoons are sheltered water: smugglers, fisher-clans, and
+     hidden anchorages.
+ 
+6. THE TEMPERATE HEARTLANDS (SOUTH, ~25°S to ~50°S)
+   - The continent narrows into rolling, fertile grasslands and temperate
+     woodlands suited to large-scale agrarian kingdoms.
+   - On a cooled world, these behave like Earth's cool-temperate belt: barley,
+     rye, oats, hardy wheat, and long grazing.
+ 
+7. THE COLD VOID (THE SOUTHERN TIP, ~55°S to ~72°S)
+   - Wind-blasted sub-polar tundra, jagged ice-cliffs, and a deeply fjord-cut
+     coast. Mirrors the extreme cold of the northern Leviathan's Abyss.
 ================================================================================
 ================================================================================
-GLOBAL MARITIME REGISTRY: THE CALDERAN Basin (THE EQUATORIAL POT)
+GLOBAL MARITIME REGISTRY: THE CALDERAN BASIN (THE EQUATORIAL POT)
 ================================================================================
 Original Survey Key : CLDR-EQ_SYS-03 (Caldera Geometry Equatorial System)
 Current Taxonomy    : The Calderan Basin / The Glass Basin / The Steaming Vault
-Surface Area Size   : ~13,688,533 Square Miles
+Surface Area Size   : ~13,140,000 Square Miles
+                      (flat-map measure 13.69M; corrected for latitude)
+Latitude Span       : ~20°N to ~30°S (centred on the equator)
 Bathymetry Profile  : Enclosed, bowl-shaped macro-depression; shallow coastal reef 
                       labyrinths shifting into a central stagnant abyssal floor.
 Geographic Position : Pinned directly on the Equator, nestled in the semi-bowl 
@@ -347,92 +482,214 @@ GLOBAL OCEANIC REGISTRY: THE MERIDIAN SEA (THE GREAT DIVISION EXPANSE)
 ================================================================================
 Original Survey Key : MRDN-NAV_SEC-01 (Primary Meridian Navigational Sector 01)
 Current Taxonomy    : The Meridian Sea / The Grand Baseline Ocean / The Exodus Void
-Surface Area Size   : ~22,651,009 Square Miles
-Bathymetry Profile  : Open deep-water oceanic basin; steep continental shelves 
+Surface Area Size   : ~23,740,000 Square Miles
+                      (flat-map measure 27.54M; corrected for latitude)
+Latitude Span       : ~5°S to ~57°N
+Bathymetry Profile  : Open deep-water oceanic basin; steep continental shelves
                       sloping violently down to massive underwater abyssal plains.
-Geographic Position : The dominant global water expanse separating the western rim 
-                      of Haxonia from the western frontiers of Erevania and the 
-                      equatorial sand-walls of Solvastia.
+Geographic Position : The dominant global water expanse separating the eastern
+                      rim of Haxonia from the western frontiers of Erevania (the
+                      Ebon Peninsula) and the north-west of Solvastia.
+                      Bounded north by the Kyron Deeps along the line of
+                      Dauðavík, and south by Vandria's northern coast and the
+                      Calderan Basin. Opens east through the Saturnian Narrows
+                      into the Axian Sea.
 --------------------------------------------------------------------------------
 PLANETARY HISTORY & THE NAVIGATION ZERO-MARKER
 --------------------------------------------------------------------------------
 1. THE PRE-FALL BASELINE:
-   - Scanned during the very first orbital survey by the Pionari, this colossal 
-     36-million-square-mile ocean was designated as the literal navigational 
-     zero-marker for the entire hemisphere. It served as the central meridian 
-     dividing the western industrial infrastructure from the eastern reserves.
-   - The Lineage of Drift: The early mass-exodus fleets fleeing the nuclear 
-     destruction of Haxonia preserved the core survey descriptor verbatim, 
-     dropping the tracking numbers to name the endless, terrifying watery void 
+   - Scanned during the very first orbital survey by the Pionari, this colossal
+     ocean of nearly 24 million square miles was designated as the literal
+     navigational zero-marker for the entire hemisphere. It served as the
+     central meridian dividing the western industrial infrastructure from the
+     eastern reserves.
+   - The Lineage of Drift: The early mass-exodus fleets fleeing the nuclear
+     destruction of Haxonia preserved the core survey descriptor verbatim,
+     dropping the tracking numbers to name the endless, terrifying watery void
      they had to conquer to reach safety: The Meridian Sea.
 
 2. THE CENTRAL HYDRAULIC BUFFER:
-   - Unlike the frozen, iceberg-choked Kyron Deeps to the far north, The Meridian 
-     Sea remains an open-water expanse. It functions as a massive geographical 
-     moat, isolating the feudal, iron-working kingdoms of Erevania from the 
-     radioactive ziggurats and sacrificial techno-barbarian raiding cartels 
+   - Unlike the frozen, iceberg-choked Kyron Deeps to the far north, The Meridian
+     Sea remains an open-water expanse. It functions as a massive geographical
+     moat, isolating the feudal, iron-working kingdoms of Erevania from the
+     radioactive ziggurats and sacrificial techno-barbarian raiding cartels
      inhabiting the ruined west.
+
+--------------------------------------------------------------------------------
+CLIMATE BANDS & CROSSINGS
+--------------------------------------------------------------------------------
+1. THE NORTHERN REACH (~40°N to ~57°N):
+   - Cold, grey, and storm-driven under Solin's weaker light. In Longnight the
+     Kyron pack reaches its northern edge at Dauðavík. Icebergs drift south
+     into these waters in Thaw.
+   - The Haxonia–Erevania crossing runs here, staged through Dauðavík.
+
+2. THE MIDDLE OCEAN (~15°N to ~40°N):
+   - Open deep water: the widest, emptiest stretch of the Exodus Void. The
+     Ebon Peninsula, Coritania, and Valenidia face it.
+
+3. THE SOUTHERN REACH (~5°S to ~15°N):
+   - Warm water approaching the Calderan Basin. Calms grow longer to the south.
+     Its south-east corner holds the Black Wood rainforest coast of Solvastia
+     and the western approach to the Saturnian Narrows.
 ================================================================================
 ================================================================================
 GLOBAL OCEANIC REGISTRY: THE KYRON DEEPS (THE SUB-POLAR VOID)
 ================================================================================
 Original Survey Key : CRYO-ART_CH-02 (Cryogenic Arterial Channel 02)
 Current Taxonomy    : The Kyron Deeps / The Midnight Abyss / The Great Sash Sea
-Surface Area Size   : ~22,635,996 Square Miles
+Surface Area Size   : ~8,460,000 Square Miles
+                      (flat-map measure 19.49M; corrected for latitude)
+Latitude Span       : ~49°N to ~85°N
 Bathymetry Profile  : Absolute abyssal maritime void. Average Depth: ~8,000 metres.
                       Maximum Depth Terminus: ~15,000 metres (The Pionari Trench).
-Geographic Position : Spans the entire upper sub-polar hemisphere, pinning the 
-                      nuclear wastes of Haxonia directly to the Ebon Peninsula.
+Geographic Position : The northern ocean between Haxonia's polar shore and
+                      Erevania's north-west coast. Its southern edge runs past
+                      Dauðavík into the Meridian Sea. To the north-east it
+                      narrows into the Leviathan's Abyss.
 --------------------------------------------------------------------------------
 ABYSSAL GEOLOGY & TWO-TIERED LATITUDINAL CLIMATE
 --------------------------------------------------------------------------------
 1. THE HYDRAULIC TRANSITION (THE 50/50 CLIMATE SPLIT):
-   - The northernmost half (approximately 11.3 million square miles) exists under 
-     a permanent polar freeze. This sector is a solid, shifting sheet-ice plain 
-     choked by massive ice-floes and jagged pressure ridges.
-   - The southernmost half transitions into a brutal, open sub-polar sea. While 
-     free of solid sheet-ice, this open water is filled with colossal wandering 
+   - The northern half (north of ~61°N, about 4.2 million square miles) lies
+     under a permanent polar freeze: a solid, shifting sheet-ice plain choked
+     by massive ice-floes and jagged pressure ridges.
+   - The southern half (about 4.2 million square miles) is a brutal, open sub-
+     polar sea. It is free of permanent ice but filled with colossal wandering
      icebergs, freezing spray, and violent gale-force storms.
+   - In Longnight the pack spreads south. The winter ice edge reaches the
+     waters of Dauðavík, then retreats again with Thaw.
 
 2. THE PIONARI TRENCH:
-   - During the first planetary survey, the Pionari automated scans logged this 
-     22-million-square-mile oceanic basin as a massive structural crustal drop-
-     fault. Its staggeringly hostile bathymetry represents the deepest water 
-     column on Virath, averaging a crushing 8,000 metres.
-   - Beneath both the northern ice sheets and the southern open sea lies a dark, 
-     freezing, and hyper-pressurized water column dropping down into pitch-black trenches. 
-     At 15,000 metres, the mechanical pressure completely bypasses organic 
+   - During the first planetary survey, the Pionari automated scans logged this
+     oceanic basin as a massive structural crustal drop-fault. Its staggeringly
+     hostile bathymetry represents the deepest water column on Virath,
+     averaging a crushing 8,000 metres.
+   - Beneath both the northern ice sheets and the southern open sea lies a dark,
+     freezing, and hyper-pressurized water column dropping down into pitch-black trenches.
+     At 15,000 metres, the mechanical pressure completely bypasses organic
      tolerance indices, leaving it an untamed, silent graveyard.
 ================================================================================
 THE DAUÐAVÍK LIFELINE & CHOKEPOINT DYNAMICS
 ================================================================================
-Because navigating a 22-million-square-mile abyssal ocean is mathematically lethal 
-for 16th-century naval logistics, the central island function is absolute:
+Because navigating an abyssal sub-polar ocean of over eight million square miles
+is mathematically lethal for 16th-century naval logistics, the central island
+function is absolute:
 
-1. THE CENTRAL ANCHOR (DAUÐAVÍK):
-   - Rising directly out of the center of the Deeps, the sheer basalt cliffs 
-     of Dauðavík sit precisely on the climate fault line. It acts as the anchor 
-     point separating the northern ice pack from the southern open sub-polar sea, 
-     functioning as the supreme resupply checkpoint for the northern hemisphere.
-   - Any fleet executing a trans-oceanic crossing between Haxonia and Erevania 
-     is structurally bound to dock at Dauðavík to check for ice-crushed hull 
+1. THE CENTRAL ANCHOR (DAUÐAVÍK, ~53°N):
+   - Rising on the southern rim of the Deeps, the sheer basalt cliffs of
+     Dauðavík stand at the winter ice edge. They separate the seasonal pack to
+     the north from the open water of the Meridian Sea to the south, and serve
+     as the supreme resupply checkpoint for the northern hemisphere.
+   - Any fleet executing a trans-oceanic crossing between Haxonia and Erevania
+     is structurally bound to dock at Dauðavík to check for ice-crushed hull
      degradation (Durability.txt) and replenish fuel stores.
+   - Season Gate: in Longnight the northern approaches to Dauðavík ice over.
+     The crossing runs on the southern side of the island, or not at all.
 
 2. ACUMEN OF LORE: THE SUB-ICE ECOSYSTEM:
-   - Due to its proximity to the active tectonic plates of The Leviathan's Abyss, 
-     low-frequency acoustic tremors and seismic thuds echo continuously through 
-     the 8,000-metre water column. 
-   - Regional Lore: Northern mariners claim that the abyssal trenches of the Kyron 
-     Deeps act as a subterranean migration path for the Leviathans, allowing 
-     colossal entities to drift completely unseen beneath the ice sheet from the far 
+   - Due to its proximity to the active tectonic plates of The Leviathan's Abyss,
+     low-frequency acoustic tremors and seismic thuds echo continuously through
+     the 8,000-metre water column.
+   - Regional Lore: Northern mariners claim that the abyssal trenches of the Kyron
+     Deeps act as a subterranean migration path for the Leviathans, allowing
+     colossal entities to drift completely unseen beneath the ice sheet from the far
      north down toward the deep equatorial waters.
+================================================================================
+================================================================================
+GLOBAL MARITIME REGISTRY: THE CORIOLAN SEA (THE TURNING WHEEL)
+================================================================================
+Original Survey Key : CORIOLIS-GYR_SEC-08 (Coriolis Gyre Sector 08)
+Current Taxonomy    : The Coriolan Sea / The Wheel / The Circuit
+Surface Area Size   : ~12,240,000 Square Miles
+                      (flat-map measure 14.20M; corrected for latitude)
+Latitude Span       : ~2°S to ~66°S
+Geographic Position : Lies between Vandria's east coast and Solvastia's west
+                      coast. Opens north, past the Black Wood of north-west
+                      Solvastia, toward the Calderan Basin. Opens south into the sub-polar ocean.
+Topographic Profile : A long, deep southern basin. Its waters turn in a single
+                      great anticlockwise wheel, which gives it opposite
+                      currents on its two shores. Fog-bound and cold on the
+                      east, mild and wet on the west. Seasonal sea ice in the
+                      far south.
+--------------------------------------------------------------------------------
+PLANETARY HISTORY & NAMING
+--------------------------------------------------------------------------------
+1. THE SURVEY DESIGNATION:
+   - The Pionari survey logged this basin as the cleanest example of a closed
+     ocean gyre on Virath. They named the sector after the Coriolis effect, the
+     planetary force that turns its wheel.
+   - Over the centuries "Coriolis" wore down into the hall-name Coriolan,
+     matching the old survey names around it (Axian, Meridian, Calderan).
+ 
+2. SAILOR'S NAMES:
+   - "The Wheel" is the common name on both shores.
+   - "The Circuit" is a pilot's word for the full current-borne loop of the sea
+     (see below).
+ 
+================================================================================
+THE TWIN CURRENTS (LOCKED)
+================================================================================
+1. THE COLD CURRENT (EASTERN SHORE, SOLVASTIA'S WEST COAST)  [name unlocked]
+   - Runs north, from the sub-polar south toward the equator.
+   - Cold water welling up from the deep. Fog banks, chill sea air, and the
+     fog-desert coast of western Solvastia (~12°S to ~35°S).
+   - The richest fishing grounds on Virath: dense shoals, seabird colonies,
+     guano islands.
+   - Sailing: the northbound road. Fleets ride it toward the equator, the
+     Calderan Basin, and the Axian approaches, and fight it going south.
+ 
+2. THE WARM CURRENT (WESTERN SHORE, VANDRIA'S EAST COAST)  [name unlocked]
+   - Runs south, from the tropics toward the sub-polar sea.
+   - Carries warm water and moist air down Vandria's east coast. That coast is
+     milder and wetter than its latitude suggests: longer growing seasons,
+     forested slopes, ice-free harbours further south than anywhere else on
+     the sea.
+   - Sailing: the southbound road. Fleets ride it down the Vandrian coast.
+ 
+================================================================================
+NAVIGATION, SEASONS & STRATEGIC VALUE (AI HELPER ENGINE MODULE)
+================================================================================
+1. THE CIRCUIT:
+   - A ship can run the whole sea on the currents alone: south on the warm
+     Vandrian side, across in the southern westerlies, north on the cold
+     Solvastian side.
+   - Sail-dependent fleets live by it. Riding a current is fast and cheap.
+     Sailing against one costs time, stores, and lives.
+   - Pilots who know where the currents meet and where the southern crossing
+     is safe are worth their weight in silver.
+ 
+2. THE SOUTHERN CROSSING (SEASON GATE):
+   - Below ~55°S: seasonal sea ice, icebergs, and the worst storms on the sea.
+   - The crossing is a summer-only passage. The southern summer falls in the
+     northern Longnight months, so the Wheel's busiest season comes when the
+     northern seas are shut.
+   - Out of season, a ship must run back against a current, or winter in a
+     Vandrian harbour.
+ 
+3. CHOKEPOINTS & CONTROL:
+   - The northern mouth, between Vandria's north-east and the Black Wood
+     of north-west Solvastia, is the gate to the Calderan Basin and the
+     Axian approaches.
+   - Whoever holds harbours on both legs of the Circuit controls the sea's
+     trade. Fishing rights on the cold eastern shore are the oldest and most
+     fought-over claims on the Wheel.
+ 
+4. TRANSPORT PROFILE (Cross-ref: Vehicle_Sea_Profile.txt):
+   - With the current: increased daily transit. Against it: reduced transit,
+     and extra stores consumed. Exact modifiers to be set in the mechanics
+     files.
+   - Fog on the eastern leg: visibility hazard to navigation and to coastal
+     approaches.
 ================================================================================
 ================================================================================
 GLOBAL MARITIME REGISTRY: THE LEVIATHAN'S ABYSS (THE NORTHERN NARROW SEA)
 ================================================================================
 Original Survey Key : TRM-LEV_INDX-09 (Tectonic Tremor / Low-Frequency Acoustic)
 Current Taxonomy    : The Leviathan's Abyss / The Suture Sea / The Grinding Void
-Surface Area Size   : ~15,388,933 Square Miles
+Surface Area Size   : ~2,340,000 Square Miles
+                      (flat-map measure 5.47M; corrected for latitude)
+Latitude Span       : ~56°N to ~74°N
 Geographic Position : Wedged directly between the northern fragmented fjords of 
                       Erevania and the radioactive polar wastes of Haxonia.
 Topographic Profile : Permanently frozen ocean-wide ice sheet, violently buckled by 
@@ -442,8 +699,8 @@ TECTONIC MECHANICS & SUB-GLACIAL GEOLOGY
 --------------------------------------------------------------------------------
 1. THE CONTINENTAL CRUNCH (ACTIVE SUBDUCTION):
    - The tectonic plates of Haxonia and Erevania are not static; they are actively 
-     grinding into one another along a colossal, 15-million-square-mile fault 
-     line running directly beneath the seabed of the Abyss.
+     grinding into one another along a colossal fault running the full ~2,500-mile length of the sea,
+     directly beneath the seabed of the Abyss.
    - Consequence: The 50-foot-thick surface ice sheet is under non-stop physical 
      compression. It groans, fractures, and thrusts upward into massive, jagged, 
      slate-grey pressure ridges that make straight land transport impossible.
@@ -477,51 +734,218 @@ GLOBAL MARITIME REGISTRY: THE AXIAN SEA (THE CENTRAL HYDRAULIC CORE)
 ================================================================================
 Original Survey Key : AXIAL-NAV_SEC-04 (Axial Navigational Sector 04)
 Current Taxonomy    : The Axian Sea / The Central Arterial / The Lifeline Reach
-Surface Area Size   : ~9,389,884 Square Miles
-Geographic Position : Sliced centrally through the interior body of Erevania, 
-                      stretching from the western maritime gulfs of the Ebon 
-                      Peninsula across to the far eastern oceans.
-Topographic Profile : Deep, stable, non-freezing interior sea basin sheltered by 
-                      flanking mountain grids; contains vital narrow straits.
+Surface Area Size   : ~7,360,000 Square Miles
+                      (flat-map measure 7.60M; corrected for latitude)
+Coastline           : ~33,500 Miles
+Latitude Span       : ~32°N to ~12°S
+Geographic Position : Lies between Erevania to the north and Solvastia to the
+                      south. Runs from the Saturnian Narrows in the west to
+                      the open eastern ocean. The equator crosses its eastern
+                      basin.
+Topographic Profile : Deep, stable, non-freezing inland sea. Two basins joined
+                      by a central reach. Flanked by mountain belts on the
+                      Erevanian shore. A southern arm cuts into Solvastia.
+                      Narrow, island-studded straits at the western mouth.
+--------------------------------------------------------------------------------
+BASIN STRUCTURE & CLIMATE ZONES
+--------------------------------------------------------------------------------
+1. THE WESTERN BASIN (~5°N to ~30°N):
+   - The temperate half. Under Virath's cooler sun it sails like a
+     Mediterranean: dry, bright Highsun; wet, gale-prone Longnight.
+   - Shores: Valenidia and Saturnia to the north-west, the Erevanian southern
+     flank to the north, the Solvastian dune coast to the south.
+   - Character: short-hop coastal sailing, island anchorages, many ports.
+ 
+2. THE CENTRAL REACH:
+   - The waist of the sea, where the Erevanian mountain belts come down to
+     the water. It links the two basins.
+   - Character: cliffed shores, few landings, strong local winds off the
+     ranges.
+ 
+3. THE EASTERN BASIN & SOUTHERN ARM (~10°N to ~12°S):
+   - The equatorial half. Hot, humid and heavy-aired, though tempered by the
+     cooler sun. Never cold.
+   - The equatorial rain belt passes over this basin twice a year, around the
+     equinox months (Greenleaf and Leafbare). It brings squall lines, slack
+     calms and sudden downpours.
+   - The southern arm reaches deep into Solvastia's eastern lobe. It is the
+     only deep-water road into that interior.
+   - Character: long open crossings. Rowing and towing matter in the calms.
+ 
+--------------------------------------------------------------------------------
+SAILING SEASONS (Cross-ref: World_Calendar.txt)
+--------------------------------------------------------------------------------
+Two climates on one trade route. Proposed hooks for the GM and the rules:
+ 
+- WESTERN BASIN: Open season Thaw through Harvest. Longnight is the closed
+  sea: winter gales, short days, ports shut to all but coasters and the
+  desperate. Insurance and freight rise sharply from Frostfall.
+- EASTERN BASIN: Open year-round, with two squall seasons (Greenleaf, Leafbare)
+  as the rain belt passes. Calms rather than gales are the hazard. Water and
+  stores ration first.
+- THROUGH-TRADE: A full west-to-east run is planned around both: leave the
+  west in Thaw, avoid the eastern squall months, return before Frostfall
+  closes the western sea. A cargo that misses the window winters in the
+  east.
+ 
 --------------------------------------------------------------------------------
 PLANETARY HISTORY & STRATEGIC HYDRAULIC VALUE
 --------------------------------------------------------------------------------
 1. THE PRE-FALL LOGISTICAL DESIGNATION:
-   - During the first planetary survey, the Pionari automated scans locked this 
-     9-million-square-mile body of water as the primary structural axis for 
-     global planet-side deployment, cargo looping, and population movement.
-   - The Shield-Line Pipeline: When the catastrophic civil war erupted, the outgunned 
-     settler coalition used this internal sea lane as the literal supply spine of 
-     their continental fortress, running continuous military cargo barge fleets 
-     to sustain their isolated mountain and forest redoubts.
-
+   - During the first planetary survey, the Pionari automated scans locked this
+     sea as the primary structural axis for planet-side deployment, cargo
+     looping, and population movement.
+   - The Shield-Line Pipeline: When the catastrophic civil war erupted, the
+     outgunned settler coalition used this inland sea lane as the supply spine
+     of their continental fortress. Continuous military cargo-barge fleets ran
+     along it to sustain their isolated mountain and forest redoubts.
+ 
 2. THE MODERN MACRO-ECONOMIC LIFELINE:
-   - Because crossing the massive interior trans-continental steppes or rugged mountain 
-     ravines via land vehicles is logistically exhausting, The Axian Sea functions 
-     as the primary cardiopulmonary engine for modern civilization on Virath.
-   - It acts as an open, friction-free trade highway allowing heavy transport 
-     barges to link diverse regional markets, moving massive volumes of resources 
-     across thousands of miles at unparalleled speed.
+   - Crossing the trans-continental steppes or the mountain ravines by land is
+     logistically exhausting. The Axian Sea is therefore the main artery of
+     civilisation on Virath.
+   - It is an open trade highway. Heavy transport barges link regional markets
+     on two continents and move massive volumes of resources across thousands
+     of miles at unmatched speed.
+ 
 ================================================================================
 CHOKEPOINT DYNAMICS & REGIONAL TARIFF RULES (AI HELPER ENGINE MODULE)
 ================================================================================
-Because The Axian Sea pinches into narrow, cliff-walled straits as it transitions 
-toward the western rim, it creates critical geopolitical bottlenecks:
-
-1. THE EBON PENINSULA CHECKPOINTS:
-   - The western exits of the sea are heavily bounded by the rugged fingers of 
-     the Ebon Peninsula. Controlling the river inlets and coastal gates bordering 
-     this sector (such as Settlement_Isa_Muth.txt) grants total economic 
-     sovereignty over all incoming trans-continental interior cargo.
-
-2. MARITIME TRANSPORT PROFILES (Cross-ref: Vehicle_Sea_Profile.txt):
-   - Cargo Efficiency: Any resource shipment (Bulk Lumber, Dressed Stone, Grained 
-     Powder Kegs) moved across the Axian Sea zone completely bypasses land-terrain 
-     friction penalties. Heavy barges gain a mandatory 12× weight capacity 
-     multiplier compared to heavy wagons at triple the daily transit speed.
-   - The Trade Drift: Master foundries (Eirblast) and luxury monopolies (Karbēo) 
-     rely on this sea to export finished military hardware and high-value wax 
-     cargo to the deep interior empires, returning with vital raw minerals.
+1. THE SATURNIAN NARROWS (WESTERN MOUTH):
+   - Working name. The western exit to the Meridian Sea is a narrow, island-
+     strewn strait between Saturnia's southern tip and the Solvastian shore.
+   - All trans-continental cargo entering from or leaving for the west passes
+     here.
+   - Controlling Saturnia, the river inlets and coastal gates of the Ebon
+     Peninsula and its neighbours (such as Settlement_Isa_Muth.txt), and the
+     island stations of the Narrows gives economic sovereignty over incoming
+     interior cargo.
+   - The Solvastian shore of the Narrows is the counter-claim. Whoever holds
+     both banks holds the sea's western door.
+ 
+2. THE EASTERN MOUTH:
+   - Wide and open to the eastern ocean. It cannot be held by a single fortress.
+     Tolls here are collected at ports, not at a strait.
+ 
+3. MARITIME TRANSPORT PROFILES (Cross-ref: Vehicle_Sea_Profile.txt):
+   - Cargo Efficiency: Any resource shipment (bulk lumber, dressed stone,
+     grained powder kegs) moved across the Axian Sea completely bypasses
+     land-terrain friction penalties. Heavy barges get a 12× weight capacity
+     multiplier compared to heavy wagons, at triple the daily transit speed.
+   - Season Gate: Apply the sailing seasons above. Longnight voyages in the
+     western basin and squall-month crossings in the east add hazard and
+     delay. Exact modifiers to be set in the mechanics files.
+   - The Trade Drift: Master foundries (Eirblast) and luxury monopolies (Karbēo)
+     rely on this sea to export finished military hardware and high-value wax
+     cargo to the deep interior empires, and return with vital raw minerals.
 ================================================================================
+================================================================================
+GLOBAL SUBTERRANEAN REGISTRY: THE COLD VEINS (THE UNDER-STONE)
+================================================================================
+Original Survey Key : LTH-VEIN_NET-10 (Lithic Vein Network 10)
+Current Taxonomy    : The Cold Veins / The Under-Stone / The Cave-Nets
+Extent              : Global. Regional networks run under every continent;
+                      some are vast. Whether they all connect is unlocked.
+Formation           : Natural. Carved in Virath's violent early age: fossil
+                      lava tubes, emptied magma chambers, fault-chambers, and
+                      karst dissolved out by water.
+Profile             : Cold, wet, lightless, and mostly fossil. Heat is local.
+--------------------------------------------------------------------------------
+NAMING & FORMATION
+--------------------------------------------------------------------------------
+1. THE SURVEY DESIGNATION:
+   - The Pionari survey mapped the cave-systems under the continents as one
+     network class and logged them as veins in the rock. The halls kept the
+     word, and added the one thing everyone who goes down learns first: they
+     are cold.
+
+2. THE FOUR KINDS OF VEIN:
+   - Lava Tubes: long, smooth-walled tunnels left by old flows. The easiest
+     travel, and the longest runs. Common under the Ebon Peninsula (Cross-
+     ref: Geographic_Region_Ebon_Peninsula.txt, Local_Region_Ardairn_Valley.txt).
+   - Emptied Chambers: great domed voids where magma drained away. Halls of
+     stone large enough to hold a town.
+   - Fault-Chambers: tall, narrow rifts along the old fault-walls. Steep,
+     unstable, and deep.
+   - Karst: water-cut caves in limestone country. Wet, branching, and full
+     of rivers, sumps, and dripstone.
+   - Live heat exists only near the few active arcs (Dauðavík). There the
+     Veins run warm, sulphurous, and dangerous. Everywhere else they are fossil
+     plumbing.
+
+--------------------------------------------------------------------------------
+CONDITIONS
+--------------------------------------------------------------------------------
+1. TEMPERATURE:
+   - Below the frost line a Vein holds the year-round average temperature of
+     the land above, summer and winter. On a world under Solin's weaker light
+     that is cold: around 8–10°C under the Ebon lowlands, near freezing under
+     Kannavald and the north, cool even under Solvastia.
+   - Deeper down, the rock warms slowly with depth. Few reach that far.
+
+2. WATER:
+   - The Veins are wet. Drip, standing pools, underground rivers, and sumps
+     (flooded passages) are everywhere. Karst floods fast in Thaw and after
+     heavy rain.
+   - Damp and cold together are the real killers: hypothermia takes more
+     explorers than anything with teeth.
+
+3. AIR & LIGHT:
+   - Lightless. Every hour underground costs lamp-oil, tallow, or torch.
+   - Air pools in low passages. Foul air (choke-damp) gathers in dead ends and
+     old workings, and puts out lamps before it kills men.
+
+--------------------------------------------------------------------------------
+THE BREACHES: WHERE THE VEINS MEET THE DEEPS
+--------------------------------------------------------------------------------
+   - The Deeps (the Throats) cut through the Veins wherever they meet. At each
+     breach the raw cave rock ends in a clean edge against the satin-matte
+     stone of the shaft (Cross-ref: Prehistoric_Megastructures.txt).
+   - These breaches are the only known side-entrances to a Deep.
+   - The Draught: a cold, irregular wind runs through the Veins toward every
+     breach, drawn into the shaft's Disrupted Breath. Cavers follow it to find
+     a Deep, and flee it to avoid one. On False Moon nights the draught grows
+     strong enough to pull a lamp-flame flat.
+   - The Dry Edge: water that runs toward a breach never crosses it. Rivers
+     and drip reach the clean edge and are gone, without a fall, a pool, or a
+     sound. Cavers call a passage that goes suddenly dry "a throat ahead".
+
+--------------------------------------------------------------------------------
+LIFE & USE
+--------------------------------------------------------------------------------
+1. FAUNA:
+   - Cave-mouths and the first chambers hold the bats, blind fish, and pale
+     crawlers of any cold underworld.
+   - Unveiling strains hold the deeper and higher holes: Deepwights in cavern
+     and dead mine, Pale Lurkers at cold cave-mouths, Rock Trolls denning in
+     sheltered caves (Cross-ref: Bestiary).
+
+2. HUMAN USE:
+   - Refuge: every people has a story of the time they lived under the stone.
+     Many Dark Age remnants survived the Fall in the Veins.
+   - Solvastia's canyon sietches and Erevania's southern bunker vaults are
+     built into or beside Vein systems.
+   - Saltpetre: bat-guano and cave-earth are a primary source of saltpetre
+     for powder-makers (Cross-ref: Siege_Volatiles.txt).
+   - Mining: Veins expose ore-bodies that would take years to reach from the
+     surface. Miners break into old Veins, and old Veins break into mines.
+   - Cold storage, ice-caves, smugglers' roads, and hidden shrines.
+
+================================================================================
+NAVIGATION & HAZARDS (AI HELPER ENGINE MODULE)
+================================================================================
+   - Getting Lost: no sun, no stars, no landmarks that look different by
+     lamplight. Mapping, cord-lines, and chalk marks are survival tools.
+   - Flood: sumps rise with rain and Thaw. A passage walked in the morning can
+     be under water by night.
+   - Collapse: fault-chambers and old workings shed rock without warning.
+   - Cold & Wet: apply exposure rules underground as on a winter night, even in
+     Highsun.
+   - Foul Air: lamps gutter first. A lamp that dies in a still, low passage is a
+     warning, not an inconvenience.
+   - The Draught: a strengthening wind underground means a breach is near. On
+     False Moon nights, treat every breach as a Deep's mouth.
+================================================================================
+
 GENERAL TONE OF THE WORLD
 Virath is a hard, lived-in world of steel, blood, trade, faith, and weather. The supernatural exists but remains mostly at the edges — rare, feared, and poorly understood. Most days are governed by the same concerns that have always ruled human life: harvest, winter, war, honour, debt, and survival.

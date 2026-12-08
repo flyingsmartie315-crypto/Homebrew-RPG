@@ -1,11 +1,76 @@
 Prehistoric_Megastructures.txt
 Prehistoric Megastructure Remnants
-Scattered across Virath lie the ruins of structures so vast and ancient that no scholar, priest, or shaman has ever been able to name their builders or purpose. They predate any written record, the Unveiling, and every known people by untold ages. Most appear as immense vertical abysses, half-buried spires, or sunken shafts that plunge deep into the earth. Locals simply call them “the Deeps,” “the Ash Pits,” or “the Silence Below.” No inscriptions, tools, or bones of their makers have ever been recovered. They feel almost alive — some explorers swear the stone shifts when no one is looking, and the fine grey ash that fills them never quite settles.
+Scattered across Virath lie the ruins of structures so vast and ancient that no scholar, priest, or shaman has ever been able to name their builders or purpose. They predate any written record, the Unveiling, and every known people by untold ages. Most appear as immense vertical abysses, half-buried spires, or sunken shafts that plunge deep into the earth. Locals simply call them “the Deeps,” “the Ash Pits,” or “the Silence Below.” No inscriptions, tools, or bones of their makers have ever been recovered. They feel almost alive — some explorers swear the stone shifts when no one is looking, and the fine grey ash that rises from them never quite settles.
 Physical Characteristics
-The megastructures are built from a dark, porous stone unlike any native rock on Virath. Exposed sections show colossal pillars, narrow ledges, broken bridges, and spiraling ramps that descend thousands of meters. Entire chambers and corridors lie choked with layers of fine grey ash that drifts upward in slow, unnatural currents. Sound behaves strangely inside voices echo too far or vanish completely. The air is always cold and carries a faint scent of burnt bone and old lightning.
+The megastructures are built from a dark, porous stone unlike any native rock on Virath: a satin-matte stone-alloy that carries the heavy, muted patina of epochs, yet shows no erosion at all. Millions of years of wind, water and seismic shear have not pitted a single edge. No tool of the present age has ever scratched, scored, or taken a sample from it.
+Exposed sections show colossal pillars, narrow ledges, broken bridges, and spiraling ramps that descend thousands of meters. Their architecture is self-similar: every great form repeats in miniature, and again smaller, down past the limit of sight.
+Sound behaves strangely inside: voices echo too far or vanish completely. The air is always cold and carries a faint scent of burnt bone and old lightning.
 The Grey Ash
-Every megastructure is filled with the same fine, weightless grey ash. It clings to skin, cloth, and metal and is almost impossible to wash away completely. Those who spend too long inside often report vivid nightmares, whispers in unknown tongues, or an unshakable feeling of being watched.
+Every megastructure gives off the same fine, weightless grey ash. For most of Virath's cycle the air inside is stark and clear. The ash rises from below only while the False Moon is above the horizon, and stops as abruptly when it sets. It clings to skin, cloth, and metal and is almost impossible to wash away completely. Those who spend too long inside often report vivid nightmares, whispers in unknown tongues, or an unshakable feeling of being watched.
+Origin and Distinction (GM-only)
+These structures are pre-human. They stood on Virath before the Pionari explorator vessel arrived, and they were part of what made the world strange from the first survey. The Pionari logged each one as an anomaly (survey keys beginning with an ANOM tag) and could read no purpose in any of them. Their design is non-sensible: forms that suggest function without ever resolving into one.
+Do not confuse them with the human remnants of the Pionari and Ingenari age: dams, highways, factories, power plants, the space-elevator stumps, the sietch-works of Solvastia. Those ruins are vast too, but their purpose is legible to anyone who knows what to look for. They are not catalogued here.
+Material (GM-only): observation confirms that the False Moon is made of the same porous, unyielding stone-alloy as the megastructures. This does not contradict The_Unveiling.txt: the False Moon is not a natural body, and it shows itself as the barrier thins. How the two are linked is unlocked.
+The halls do not draw this line. To most people every great ruin is "the old work" or "the giants' work". Telling the two apart is a scholar's skill, and a dangerous one.
+ 
 Interaction with the False Moon
 On nights when the second moon rises, the megastructures become far more active. Ash drifts upward in glowing spirals, spectral lights move along the ledges, and the veil between worlds grows dangerously thin.
+Forms of Megastructure
+ 
+THE DEEPS (THE VERTICAL ABYSSES)
+Also called: Dry Wells, the Throats, the Cold Kilns; in older tellings the Ash Pits and the Silence Below.
+- Location: scattered across the globe, along fault-lines, in desert basins, and on deep jungle floors.
+- Form: cylindrical shafts up to a hundred yards wide, plunging straight down into Virath's lower crust. Their walls are lined with massive, dark, satin-matte rings, cantilevered cross-beams, and stepped galleries that cut cleanly through the surrounding rock strata. No expedition has ever reached the bottom of a Deep.
+- Material and Antiquity: ancient beyond reason, with the patina of epochs predating Virath's cooling, yet wholly immune to erosion. Millions of years of wind and seismic shear have failed to pit a single edge. No tool of the present age has ever scratched, scored, or sampled the surface.
+- Fractal Architecture: every massive cross-beam and circular gallery repeats in miniature along the shaft's perimeter. Cyclopean spans give way to human-sized walkways, which step down into narrow ribs and hairline grooves.
+- Hydrological Anomaly: no body of water, trickle of groundwater, or standing condensation has ever been recorded inside a Deep. Even where shafts pierce soaked jungle floors or waterlogged karst, the interior is bone-dry. Rain blown over the rim vanishes into the updraft, or disappears without leaving a wet mark on the stone.
+- The Updraft ("the Disrupted Breath"): a column of air rises continuously from the bottomless dark. Unlike a steady thermal chimney, it surges and falters irregularly: gasping, stalling, and lurching upward like disrupted breathing.
+- The Ash-Rise: for most of the cycle the air inside a Deep is stark and clear. Grey ash rises from the abyss only when the False Moon climbs above the horizon. It drifts upward on the erratic breath until the moon sets, then stops as abruptly as it began.
+- The Cold Veins: the Deeps are known to intersect the Cold Veins, Virath's vast network of natural caverns. Where a shaft breaks through a Vein, the satin stone ends in a clean edge against raw cave rock. These breaches are the only known side-entrances to a Deep, and the only places where a Deep's breath can be felt in the caverns: a cold, irregular draught, drawn toward the shaft.
+ 
+Hall-lore and Traversal Hazards
+- Unmarkable Stone: pitons, bolts, and anchor spikes cannot bite. Hammering a piton only flattens the steel. Explorers rely on tension rigging, friction-clamps, or lines looped around structural beams, and leave no trace of past expeditions.
+- Erratic Gusts: the breath surges without warning. A surge can lift a climber off a ledge, swing a rope wide, or spin a hanging man against the beams. A stall drops the weight back onto the line. Experienced descenders move between breaths and lash themselves in when the draught falters.
+- Ash-Choke: descending during a False Moon rise cuts visibility to inches as dry grey particulate boils up from below. It clogs cloths and masks, and coats the unmarkable ledges in dry slip-dust.
+ 
+Origin (GM-only)
+Pre-human. The False Moon is made of the same porous, unyielding stone-alloy used in the Deeps' fractal lattice. Whether the Deeps are venting, breathing, or exchanging matter or resonance with the moon overhead, and what lies at their unplumbed floors, is unlocked.
+ 
 Famous Megastructures of Virath
 The following are the most well-known and feared examples. Depths are scholarly estimates based on survivor accounts and rope measurements; no one has ever reached the true bottom of any.
+ 
+1. THE MARROWS (THE ROUND BAY)
+Location: North-western Solvastia (~2°N to ~10°N), facing the Meridian Sea, ringed by the Black Wood (the Green Hell). Cross-ref: World_Fundamentals.txt, Solvastia.
+Survey Key: MRW-ANOM_STR-01 (Marrow-form Anomalous Structure 01). The Pionari surveyors named it for its likeness to spongy bone, where large cavities branch into microscopic pores. The halls kept the word.
+Other names: The Comb, the Sieve (sailors); the Thousand Eyes (forest peoples); the Breathing Bay.
+Scale: A near-perfect circular basin about 500 miles across, flooded by the sea. Its rim rises in sheer, high walls.
+Depth: Unknown. The caverns continue below the waterline further than any line or diver has followed. Scholars do not offer a figure.
+ 
+The Walls
+The rim is riddled with self-similar geometric caverns of the same dark, porous stone as every other megastructure. Huge, cathedral-sized openings are lined with tighter clusters of smaller chambers. Their walls are pitted with hand-sized shafts, which branch in turn into pinhole lattices. The same seed-head pattern repeats down past the limit of human sight. Looking too long brings on vertigo and nausea: the eye finds no flat surface to rest on.
+ 
+The Descent
+The ranked caverns run from the forested heights to the waterline, and down into the black water. Because the surface area is effectively infinite, the cliffs drink the sea. Tides surge deep into the micro-channels, creating lethal undertows against the rock face and forcing trapped air through millions of tuned pinhole flutes.
+ 
+The Ash
+Like the Deeps, the Marrows are clear for most of the cycle. Under the False Moon, ash rises out of the upper, dry caverns and sifts from the pores on the wind. What falls back lies as slip-dust on the dry ranks until rain or spray takes it. Below the waterline there is no ash at all. Divers who reach the first drowned ranks report that the water there is perfectly clear and perfectly still, whatever the tide is doing outside.
+ 
+The Chorus
+Sailors who shelter in the bay report the walls "breathing" with the tide. It is a many-layered chorus: sub-audible bass groans in the great vaults, up to needle-thin whispers and voices piping out of the pinhole pores at night.
+ 
+Under the False Moon
+The chorus swells until it can be heard far out to sea. Ash rises from the upper caverns in glowing spirals, and lights are seen moving in the drowned ranks below the surface, deeper each time. The veil along the inner shore becomes dangerously thin.
+ 
+Dangers
+- Undertow and tidal surge against the walls: lethal to boats and swimmers.
+- Vertigo and nausea from looking at the walls; worse inside the caverns.
+- The Green Hell at its worst on the inner shore: the canopy grows over the upper walls and into the caverns.
+- Ash exposure in the dry ranks: nightmares, whispers, the feeling of being watched.
+- What answers in the chorus.
+ 
+Hall-lore
+No settlement holds on the rim, and forest peoples will not hunt within earshot of the cliffs. Ships shelter in the bay only when the alternative is drowning.
+ 
+GM notes
+Origin: pre-human, purpose unreadable. Its fractal architecture gives it an impossibly vast internal surface area. Heat exchange, filtration, computation and storage have all been proposed, and none fits. Most of it lies below the surface. How deep the recursion goes is unlocked.
+ 

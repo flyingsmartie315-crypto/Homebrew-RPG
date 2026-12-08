@@ -1,0 +1,399 @@
+# First_Men_Megastructures.txt
+# The great works of the first men: the Pionari, the Ingenari, and those who
+# came with them. These are human-built ruins of the age before the Fall.
+# Counterpart to Prehistoric_Megastructures.txt, which holds the pre-human
+# works.
+# Entries: The Endless Spire / The First Roads (with the Strides) / The Stígarborg Dam /
+#          The Eisenberg Reserve
+ 
+================================================================================
+GROUND RULES: HOW FIRST MEN WORKS DIFFER FROM THE MEGASTRUCTURES
+================================================================================
+1. THEY WEAR.
+   - Ingenari materials (high-grade composites, basalt-fibre stone, ceramic-
+     faced ferrocrete) far outlast anything the halls can make, but they are not
+     eternal. Thousands of years have cracked, spalled, rusted, and buried them.
+   - The pre-human megastructures show no wear at all. First Men works do. An
+     expert can tell the two apart at a glance: if it weathers, men made it.
+ 
+2. THEY CAN BE WORKED.
+   - The stone can be broken, quarried and re-set. The reinforcing bars inside
+     are good iron. Rust-mining, cutting rebar out of ruins, is a real trade.
+   - Patching is possible. Restoring is not. Nobody knows how the original was
+     made, and every patch is weaker than what it replaces.
+ 
+3. THEIR PURPOSE IS LEGIBLE.
+   - A road is plainly a road; a dam is plainly a dam. What is lost is scale and
+     method, not meaning. Peasants can read them; nobody can build them.
+   - The halls do not draw the line between these works and the pre-human
+     megastructures. To most people every great ruin is "the old work" or "the
+     giants' work". Telling the two apart is a scholar's skill.
+ 
+4. SURVIVAL FOLLOWS CLIMATE.
+   - Dry steppe, desert and cold highland preserve. Jungle, wet coast and
+     flood-plain devour. The best-kept works sit in the driest country.
+ 
+5. NAMING.
+   - Ingenari works carried engineering designations. The halls wear them down
+     the same way they wore the Pionari survey names (AXIAL → Axian).
+ 
+================================================================================
+FIRST MEN REGISTRY: THE ENDLESS SPIRE (SOLVASTIAN EQUATORIAL ANCHOR)
+================================================================================
+Original Designation : ASC-EQ_ANCH-01 (Ascent Equatorial Anchor 01)  [proposal]
+Current Taxonomy     : The Endless Spire / [hall-name unlocked]
+Location             : Solvastia's northern coast, on the equator: the
+                       western shore of a gulf off the Axian's eastern basin.
+                       Dry salt and clay flats inland to the west.
+Height               : 30 miles (to the top of the sheared spike).
+Form                 : A mountain-sized pyramid with a short broken spike at
+                       its crown. A fallen tether lies heaped around its base
+                       and trails east along the equator.
+Era                  : Pionari/Ingenari. Human-built. It weathers, and its
+                       purpose can be read.
+--------------------------------------------------------------------------------
+THE STRUCTURE
+--------------------------------------------------------------------------------
+1. THE PYRAMID:
+   - From any distance it reads as a mountain: a vast, regular, four-faced
+     pyramid rising from the flats, too even to be natural, too large to be
+     believed. Clouds drift around its flanks and pile against its faces.
+     On most days its upper reaches stand above the weather.
+   - Its faces are scarred, cracked and stripped. Galleries, vents, and the
+     straight scars of old climber tracks run up them.
+   - It stands under its own weight, like the mountain it resembles. It needs
+     no power and no tending, and it has had neither for thousands of years.
+ 
+2. THE SHEARED SPIKE:
+   - At the crown the pyramid narrows into a short spike, broken off clean. That
+     is where the cable to orbit was anchored. It is now the highest human-made
+     point on Virath.
+   - From 30 miles up, the spike is visible about 500 miles away, above the
+     curve of the world: a dark notch on the horizon long before anything
+     else of the Spire can be seen.
+ 
+3. THE SPOOL & THE FALLEN THREAD:
+   - When the tether was severed in the Fall, its lower length came down.
+     The lowest parts fell almost straight and heaped around the base. The
+     cable and its guide-track lie in vast, messy loops for many miles: the
+     Spool. It is a tangled ridge-country of cable, housing, and torn track,
+     drifted over with sand.
+   - From the Spool, the Thread trails EAST along the equator. Virath turns
+     west to east, like Earth. Every part of the cable above the ground was
+     moving east faster than the ground beneath it, so as it fell it raced
+     ahead. The higher the piece, the further east it came down.
+   - The known run (about 1,944 miles):
+     - THE SPOOL: heaped around the Spire's foot on the western shore of the
+       gulf.
+     - THE GULF: the Thread drops into the gulf east of the Spire. In the
+       shallows it shows from the cliffs as a dead-straight dark line on the
+       sea floor. It snags anchors and nets, and reef and weed grow along it.
+     - THE PENINSULA: it comes ashore and crosses the peninsula between the
+       gulf and the eastern basin as a long, straight, raised ridge, a
+       causeway of drifted cable and track. Locals walk and drive it as a road.
+     - THE EASTERN BASIN: it dips back into the eastern Axian and runs on
+       under the water. About 1,944 miles from the Spire, the known line ends.
+       Past that point no diver, sounding line, or shoal has found it.
+   - Beyond the known run: if the Thread continues due east, its next landfall
+     is the far shore of the eastern basin, about 3,500 miles from the Spire.
+     [Unlocked: whether anything of it is found there, and how much further
+     the Thread runs.]
+   - The Line: the Thread lies along the equator itself, so sailors treat it
+     as the world's zero line. Crossing the Thread is a sailor's rite, and
+     "south of the Thread" / "north of the Thread" is common speech on the
+     eastern Axian.
+ 
+--------------------------------------------------------------------------------
+THE CLIMB
+--------------------------------------------------------------------------------
+Inside the pyramid: service shafts, ladders, stair-cores, walkways, and the
+empty runs of the old climber tracks. The structure is sound. The air is not.
+ 
+  ~2 miles   Thin air. Lived-in galleries, monasteries, salvage camps.
+  ~3.5 miles Half the air of the ground. The limit for most.
+  ~5 miles   The death zone. Acclimatised climbers fail by the hour. Bitter
+             cold inside the walls day and night.
+  ~6 miles   Minutes of consciousness without bottled air. No present people
+             has it.
+  6–30 miles Unknown to the living. The shafts go on: four-fifths of the
+             Spire has never been seen from inside.
+ 
+Proposed tiers: the Foot, the First Stair, the Weary Stair, the Gasping Gallery,
+the Quiet (the cold-preserved dead of those who went higher, still where they
+stopped).
+ 
+--------------------------------------------------------------------------------
+THE BASE ZONE
+--------------------------------------------------------------------------------
+- The densest field of human remnants on Virath: Grey Ways converging from every
+  direction, rail embankments and viaducts, and the great harbour-works on the
+  Axian coast. All are preserved by the dry flats.
+- The Axian Sea's role as "the primary structural axis" in the Pionari survey
+  follows from the Spire. The sea was the road to the elevator.
+- Present day: a city or city-state built into the base. Rich on trade, salvage,
+  and pilgrims; short of water; draws from the Axian and deep wells.
+  [Unlocked: name, rulers, peoples.]
+================================================================================
+ 
+================================================================================
+FIRST MEN REGISTRY: THE FIRST ROADS (THE GREY WAYS)
+================================================================================
+Original Designation : TRUNK-series corridors  [designations unlocked]
+Current Taxonomy     : The First Roads / the Grey Ways / the Trunk (main lines)
+                       / the Stilt-Line or the Spine (the monorail columns)
+Extent               : A continent-spanning corridor network. About 15,000+
+                       miles still visible.
+Hubs                 : The Endless Spire (Mile Zero) and the Saturnian
+                       bridgehead.
+Era                  : Pionari/Ingenari. Human-built.
+--------------------------------------------------------------------------------
+THE CORRIDOR
+--------------------------------------------------------------------------------
+Every First Road was built to one standard cross-section. Where anything
+survives, it survives in this order, side by side:
+ 
+  [ PYLON LINE ]  [ HIGHWAY ]  [ MONORAIL ]  [ HIGHWAY ]  [ PYLON LINE ]
+ 
+1. THE HIGHWAY:
+   - Multi-lane: four lanes each way plus shoulders, about 150 ft across
+     including the median. Carried on raised embankments, cut straight through
+     hills, and bridged over water.
+   - Today: one or two lanes kept by whoever holds the stretch; the rest
+     grassed, cracked, and used as drove-strips.
+ 
+2. THE MONORAIL (centre of the median):
+   - A single elevated beam on T-shaped columns, about every 100 ft.
+   - Today: the beam has mostly fallen in sections. The columns stand. From a
+     distance, a corridor reads first as a line of identical pillars marching
+     to the horizon: the Stilt-Line.
+   - Fallen beam sections are reused as bridges, roofs, walls and troughs.
+ 
+3. THE PYLON LINE (both outer edges):
+   - Transmission pylons that carried power along the corridor. Steel pylons
+     are long gone. Ingenari composite masts survive in dry country, and their
+     footings survive everywhere.
+   - Spacing is exact and never varies. This makes the corridors the world's
+     rulers:
+       THE POSTS: a pylon every quarter-mile. Four posts make a mile. "Six
+                  posts on" is everyday speech on any First Road.
+       THE TOWERS: a great tower about every 6 miles: taller, broader, braced,
+                  and numbered. [Unlocked: 6 miles (an Ingenari ten) or 5.]
+   - The numbers: every great tower carries a cast or cut number counting
+     outward from a hub. On the network centred on the Spire, the count runs
+     from the Spire's foot, Mile Zero. Anyone who can read the numerals knows
+     exactly how far they are from the Spire.
+ 
+--------------------------------------------------------------------------------
+BUILT TO A RULE
+--------------------------------------------------------------------------------
+   - Corridors run dead straight for hundreds of miles. They change direction
+     only at a few fixed angles (multiples of 15°), on huge, even curves.
+   - Terrain was not avoided. It was cut, filled, tunnelled or bridged.
+   - On any map the First Roads look ruled on with a straight-edge, and nothing
+     else on Virath does. Even where the road is gone, a straight line of pylon
+     footings across wilderness can only be one thing.
+ 
+--------------------------------------------------------------------------------
+THE NETWORK
+--------------------------------------------------------------------------------
+A. THE WESTERN TRUNK: Saturnia → the Strides → the Spire  (~3,800 mi)
+   - Leaves the Saturnian hub, crosses the Saturnian Narrows on the Strides,
+     lands in north-west Solvastia, and runs south-east across the dry north
+     in long straight legs to the Spire.
+   - Survival: excellent across the Solvastian desert. Pylon masts stand in
+     unbroken lines for days of travel.
+   - The busiest land route in the world. It joins the Ebon Peninsula and
+     Valenidia to the Spire.
+ 
+B. THE NORTHERN TRUNK: Saturnia → north-east into Erevania  (~2,700 mi known)
+   - From the Saturnian hub up through the Erevanian interior toward the
+     central steppes. [Unlocked: its full run.]
+   - Survival: fair. Grassed embankments and footings in the wetter west;
+     clearer on the steppe.
+ 
+C. THE SOUTHERN LINE: the Spire → south through Solvastia  (~3,200 mi)
+   - Runs south through the canyon plateaus toward the temperate heartlands.
+   - Survival: good in desert and plateau, poorer in the wetter south.
+ 
+D. THE GULF ROAD: the Spire → east to the peninsula junction
+   - Rounds the gulf's southern shore to the peninsula, roughly parallel to the
+     Fallen Thread. At the peninsula one arm runs on east along the Solvastian
+     shore; the other turns north.
+ 
+E. THE AXIAN CROSSING: the peninsula → north into Erevania
+   - Crosses the Axian's central reach on a second great bridge. Like the
+     Strides, it is now a line of piers, island stations and toll-towers.
+     [Unlocked: name and designation.]
+ 
+F. THE SHORE ROAD: along Erevania's southern coast → east  (~4,200 mi)
+   - Runs east along the northern shore of the Axian's eastern basin to the far
+     eastern coast. Branches drop south to the coast and climb north-east into
+     the interior.
+   - Survival: good on the southern arid flank.
+ 
+--------------------------------------------------------------------------------
+THE STRIDES (THE SATURNIAN NARROWS BRIDGE)
+--------------------------------------------------------------------------------
+Original Designation : SPAN-AX_W-01 (Axian West Span 01)  [proposal]
+Hall-names           : The Strides (Erevanian shore) / the Stilts (sailors) /
+                       the Giants' Stair (inland)
+   - The Western Trunk's crossing of the Saturnian Narrows, from Saturnia's
+     southern tip to the Solvastian shore.
+   - What remains: a line of colossal piers marching across the strait from
+     island to island. The deck is long gone. A few piers still carry broken
+     stubs of roadway hanging in the air. Fallen piers lie as reefs; ships
+     know exactly which gaps are deep.
+   - Present use: the piers are the "island stations of the Narrows" named in
+     World_Fundamentals.txt (Axian Sea). They have been rebuilt on top into
+     toll-towers, lighthouses, signal posts and pirate nests. The bridgeheads
+     on both shores are fortified towns built into the abutments.
+   - The Chain: in war, a chain-boom can be strung between two piers to close
+     a shipping gap. Whoever holds the right pair can shut the Axian's western
+     door.
+ 
+--------------------------------------------------------------------------------
+LIFE ON THE FIRST ROADS TODAY
+--------------------------------------------------------------------------------
+   - Still the best roads on Virath. Armies, caravans and pilgrims use nothing
+     else if they can help it.
+   - Patchwork upkeep: each road-lord, town or order mends its own stretch in
+     its own way. Cobble, timber trestle and rubble fill show whose land you
+     are on.
+   - Tolls: whoever holds a stretch charges for it. Road-lords, road-towns and
+     whole road-kingdoms exist because they sit on a working stretch. Tolls are
+     set between numbered towers.
+   - Old interchanges ("Changes") and pylon-yards are fortified road-towns;
+     surviving overpasses are fortified bridges and watch-posts.
+   - Service plazas, a day's travel apart, are caravanserais and markets.
+   - Pylon footings are quarried for stone and every metal remnant is
+     rust-mined. Taking a numbered tower is a crime almost everywhere the roads
+     matter.
+ 
+Hooks
+   - Two towers with the same number: someone moved one, or the count was never
+     what the halls assume.
+   - A road-order that walks one corridor end to end, keeping the count.
+   - Pylon masts that hum on False Moon nights, with no lines left to carry
+     anything.
+================================================================================
+ 
+================================================================================
+FIRST MEN REGISTRY: THE STÍGARBORG DAM (THE ONE-POUR WALL)
+================================================================================
+Original Designation : [unlocked]
+Current Taxonomy     : The Stígarborg Dam / the Wall
+Location             : Head of Daelsteig Valley, Ardairn Valley, Ebon
+                       Peninsula. 30 miles north-east of Osricford, between
+                       Arnmont (west) and the Dalhamar foothills (east).
+                       Cross-ref: Settlement_Stígarborg.txt
+Era                  : Pionari/Ingenari. Human-built.
+--------------------------------------------------------------------------------
+THE STRUCTURE
+--------------------------------------------------------------------------------
+   - A single-pour dam wall. No joint a man can put a knife in. It crosses the
+     head of the vale where the rock is worst and the melt is heaviest.
+   - The face is sheer, and thicker than any curtain wall the marks have
+     raised. Its footing sits in a notch that would have taken years to cut
+     with iron and timber. No quarry road leads to it. No living wright claims
+     the pour.
+   - It holds Laufirn, the artificial reservoir behind it, filled by melt off
+     the Bergon Massif and the moisture-trap of the Horns. Below it lies the
+     175-square-mile vale of Daelsteig.
+   - It has stood longer than anything built on it. The Isernvolk did not cut
+     its courses. They found them, and raised Stígarborg keep on the crest.
+     The living works on the crest are ordinary mark masonry. The wall
+     beneath them is not.
+ 
+--------------------------------------------------------------------------------
+PRESENT USE
+--------------------------------------------------------------------------------
+   - Water: Laufirn feeds the Flōdweg, a 45-mile aqueduct to Osricford. The
+     capital drinks from this wall. If the stone fails, the city drinks the
+     Värdå.
+   - Control: the Crown's / Zonarch water-wrights and a resident keep-lord.
+   - The dam is its own defence and its own hostage. Destroy it and you murder
+     a city.
+ 
+--------------------------------------------------------------------------------
+GM NOTES (UNKNOWN TO INHABITANTS)
+--------------------------------------------------------------------------------
+   - Purpose: a First Men hydro dam. It held water for power as well as supply.
+   - The "hollow places" rumoured in the wall are real: inspection galleries,
+     drainage shafts, and the intakes of the old power works, sealed or
+     silted. Below the face, a turbine hall lies buried under the vale's head.
+     [Unlocked: how much of this is reachable, and what survives inside.]
+   - Learned men who walk the crest and leave with less said than they arrived
+     with know, or suspect, what the wall is. The Archon receives them.
+   - Hooks (from the settlement file): a crack in winter ice; a man who can shut
+     the city off; a melt-year when the mere climbs the wall.
+================================================================================
+ 
+================================================================================
+FIRST MEN REGISTRY: THE EISENBERG RESERVE (THE BURIED HOARD)
+================================================================================
+Original Designation : [unlocked]
+Current Taxonomy     : Eisenberg / Das Isern-Zentralrevier
+Location             : Ardairn Valley, Ebon Peninsula. Southern base of the
+                       Dalhamar Foothills. Ores processed at Eirblast.
+                       Cross-ref: Local_Region_Ardairn_Valley.txt,
+                       Settlement_Eirblast.txt
+Era                  : The Fall. A Pionari/Ingenari coalition strategic reserve.
+--------------------------------------------------------------------------------
+HOW THE FIRST MEN GOT THEIR METAL
+--------------------------------------------------------------------------------
+   - The first men did not dig for metal if they could avoid it. The Solin
+     system has an ample asteroid belt, and it fed nearly all their mineral
+     needs.
+   - Asteroids were caught, broken, and refined in the void. The finished
+     product (iron, steel, and alloy stock) came down to the planet for
+     manufacture, by the Spire and by drop-cask: refined metal cast inside
+     heat-shielded shells and dropped onto designated depot-fields.
+   - Mining the ground was slower, dirtier, and needless. Virath's own ore-
+     bodies were largely left alone. Many of the "virgin" ore-bodies the halls
+     work today were never touched by the first men.
+ 
+--------------------------------------------------------------------------------
+THE RESERVE
+--------------------------------------------------------------------------------
+   - When the civil war came, the coalition (Pionari, Ingenari, and the first
+     Ordinari) stockpiled metal against the loss of orbit. Eisenberg was one of
+     its strategic reserves in the Erevanian redoubt: a depot-field, foundries,
+     and buried stock to keep the war-works fed when nothing more could come
+     down.
+   - The foundries are virtually gone. Only their foundations remain: broad,
+     dead-level platforms and footing-lines under the quarry benches.
+   - The stockpiles remain. Thousands of years buried, the stacked stock has
+     rusted through into a crust of iron oxide richer than any natural ore. In
+     places the cores of the larger blocks are still sound steel.
+ 
+--------------------------------------------------------------------------------
+WHAT THE HALLS SEE (AND DO NOT KNOW)
+--------------------------------------------------------------------------------
+   - The Isernvolk know Eisenberg as the richest high-yield iron ore of the
+     peninsula: vast open pits, stepped quarries, deep mines. They do not know
+     that much of what they dig is not ore at all. It is the coalition's
+     rusted hoard.
+   - Why the yield is so high: rust-crust is near-pure iron oxide. Eirblast's
+     furnaces run on the best "ore" in the world because it was refined once
+     already, in the void.
+   - The Dalhamar Sinks and the Slate-Wall Terraces: the quarries follow the
+     buried stock, not the geology. The stepped benches sit where the depot
+     rows and foundry platforms lay. Too level, too regular, and too square
+     to the compass for ore-bodies. Miners notice this; scholars argue about
+     it.
+   - Sound-steel finds: now and then a pick strikes a block that has not
+     rusted through. It is bright, dense, and too regular, with stamped marks no
+     one can read. By law it belongs to the Kaiserarch like all Eisenberg
+     iron. By practice it is the most stolen thing in the Westmark.
+ 
+GM notes
+   - [Unlocked: how much hoard remains, and how deep.]
+   - Unopened drop-casks may still lie in the old depot-field: sealed shells of
+     alloy stock that never rusted. One cask would be worth a lord's ransom.
+   - Optional link (not locked): the first men's orbital works and stock were
+     abandoned in the Fall. Decaying orbits could still bring refined metal down
+     as falling stars, and the halls already prize metal that falls from the
+     sky (veil-drop). Some "veil-drop" may be coalition stock, not Unveiling
+     metal. This would also explain why veil-drop can be worked in a forge when
+     the False Moon's own alloy cannot be marked at all.
+================================================================================

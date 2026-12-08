@@ -113,18 +113,6 @@ Prerequisite
   an Affliction) does not remove the Talent.
   A Talent with no Prerequisite line has none.
 
-Tier
-  The XP price of a bought Talent. Written on the entry
-  as Tier: N.
-    Tier 1    50 XP
-    Tier 2    100 XP
-    Tier 3    150 XP
-  An entry with no Tier line is Tier 1 (50 XP) as a
-  placeholder until a Tier is set. A Talent
-  gained at creation or by story is not bought and has no
-  price. Polyglot and Lettered Mind also change the price of
-  Skills (section 7b).
-
 Category
   Every Talent is one of:
     Innate
@@ -200,8 +188,8 @@ How it is gained
   entry says. Section 7 is the catalogue.
   Entries outside it are written on the Entity that
   needs them. Do not batch-write a list into this file.
-  Cost in XP is the entry's Tier (§0). With no Tier
-  line, the Core_EXP.txt default applies.
+  Cost in XP is Core_EXP.txt (the default basic
+  Talent price, unless the entry names one).
 
 Worked form — Hearing (Talent)
   Names on the sheet, pick one:
@@ -285,17 +273,14 @@ Worked form — Outdoorsman (Biome)
 
 Worked form — Alley Cat
   Category: Background.
-  Tier: 1 (50 XP). Placeholder.
   Talent. (10) fixed. No bracket.
   Name on the sheet: Alley Cat
   At home on the streets.
   Trigger: Concealment and Silent Move,
-  in an urban place (7a): the built-up area
-  of a town or city, its streets, lanes, and
-  alleys. A fort, keep, or camp takes the class
-  of the settlement it stands in. Not a village
-  or hamlet. Not the tree line. Not open field.
-  Not a wild cave.
+  in an urban place — town, city, village
+  streets and alleys, a fort or camp that
+  has lanes. Not the tree line. Not open
+  field. Not a wild cave.
   Rank on those tests:
     Unknown — full Skill Base, not Base ÷ 2.
     No +10 on top.
@@ -501,7 +486,7 @@ written so far. Do not generate further entries here.
 7b  Talents (10). Background and Innate.
 7c  Character Talents (5). Temperament and habit.
 Quirks (flavour only, no mechanics) are not Talents.
-They live in NPC_Generation_Protocol.txt (QUIRKS).
+They live in Format_NPC_Profile.txt.
 
 --------------------------------------------------
 7a. URBAN AND RURAL
@@ -529,7 +514,8 @@ Rules
   Wilderness beyond the settled land is neither. It is
   Outdoorsman's ground.
   A person in a place is in one class at a time.
-  Alley Cat uses this definition (town and bigger).
+  Alley Cat keeps its own wording (lanes, including
+  village streets). It does not use this definition.
 
 --------------------------------------------------
 7b. TALENTS (10)
@@ -541,7 +527,6 @@ the Talent does not change the Characteristic.
 
 Gallows Humor (10)
   Category: Background.
-  Tier: 2 (100 XP).
   Trigger: Fellowship tests made to steady, rally, or
   share company with others during an ordeal: a siege,
   a hard march, a hungry winter, a field after a fight,
@@ -552,7 +537,6 @@ Gallows Humor (10)
 
 Unflinching (10)
   Category: Background.
-  Tier: 3 (150 XP).
   Prerequisite: Willpower 40 or more.
   Trigger: Willpower tests against Fear (Core_Fear.txt
   §0), and Willpower tests to snap out of Shock (§2).
@@ -563,7 +547,6 @@ Unflinching (10)
 
 Dead-Eyed (10)
   Category: Background.
-  Tier: 2 (100 XP).
   Prerequisite: the character has survived something
   traumatic. The GM decides if it was enough. Any one of:
     a Fear test failed by 4 or more Degrees (so they have IP)
@@ -579,17 +562,12 @@ Dead-Eyed (10)
   Trigger B: Fellowship tests that run on being wanted
   in the room (Charm, and similar).
   Effect B: -10.
-  Trigger C: Intimidate tests the holder makes.
-  Effect C: +10. A flat stare that has seen worse than
-  the threat. Does not help an Intimidate test made
-  against the holder.
   Double-edged, one entry, as Looks is. The flat stare
   makes people uneasy. Does not affect Gossip, Haggle,
   or Evaluate.
 
 Axiomatic (10)
   Category: Background.
-  Tier: 3 (150 XP).
   Prerequisite: Intelligence 45 or more.
   Trigger: a test of one of these Skills where the work is
   counting, weighing, measuring, ciphering, or fitting
@@ -600,7 +578,7 @@ Axiomatic (10)
     Trade, for building or layout: masonry, carpentry,
     shipwright, surveying, fortification, mill and works
     design. Not craft by hand, such as a smith's feel for a heat.
-    Read/Write (any script), only to keep or audit accounts
+    Read/Write, only to keep or audit accounts
   Effect: +10.
   Not: Haggle, Gossip, Charm, Awareness, Search, Heal,
   Surgery, or combat tests.
@@ -609,7 +587,6 @@ Axiomatic (10)
 
 Masked Intent (10)
   Category: Background.
-  Tier: 3 (150 XP).
   Prerequisite: Fellowship 40 or more.
   Trigger: a social Fellowship test where the holder's aim is
   to hide what they think, mean, or hold while someone
@@ -630,7 +607,6 @@ Masked Intent (10)
 
 Kindred Spirit (10)
   Category: Innate.
-  Tier: 1 (50 XP). Placeholder.
   How gained: rolled at creation, 1d100, a result of 01.
   The roll is made only for a character whose upbringing
   was in a wilder or animal-husbandry context (herding,
@@ -671,7 +647,6 @@ Kindred Spirit (10)
 
 Cold Spine
   Category: Innate. Special instruction, no (X).
-  Tier: 1 (50 XP). Placeholder.
   How gained: innate only. 1 in 500. Roll 1d1000 at
   creation. A result of 001 or 002 gives the Talent.
   Not bought and not taken by story.
@@ -733,7 +708,6 @@ Cold Spine
 
 Streetwise (10)
   Category: Background.
-  Tier: 2 (100 XP).
   Prerequisite: at least 5 years living or working in an
   urban place (7a), counted from birth. Childhood counts.
   The years need not be consecutive. The time is named in
@@ -750,7 +724,6 @@ Streetwise (10)
 
 Parish Wise (10)
   Category: Background.
-  Tier: 2 (100 XP).
   Prerequisite: at least 5 years living or working in a
   rural place (7a), counted from birth. Childhood counts.
   The years need not be consecutive.
@@ -765,7 +738,6 @@ Parish Wise (10)
 
 Polyglot
   Category: Background. Special instruction, no (X).
-  Tier: 1 (50 XP). Placeholder.
   Trigger: spending Experience on Speak Language.
   Effect: the cost of a language follows the order the
   character first buys it with Experience:
@@ -794,7 +766,6 @@ Polyglot
 
 Lettered Mind
   Category: Background. Special instruction, no (X).
-  Tier: 1 (50 XP). Placeholder.
   Trigger: spending Experience on Read/Write.
   Effect: the same ladder as Polyglot, by script. The first
   additional script costs 25%, the second 50%, the third
@@ -803,9 +774,10 @@ Lettered Mind
   childhood (up to age 18) do not count.
   Prices as the Polyglot table. The two ladders are separate.
   A character may hold both.
-  Read/Write is a per-script Skill, Read/Write (script),
-  each script its own Rank (Core_Characteristics_Skills.txt).
-  The ladder counts scripts, not tongues.
+  NEEDS: Read/Write as a per-script Skill, Read/Write
+  (script), each its own Rank. Until
+  Core_Characteristics_Skills.txt is amended, the Talent
+  cannot be applied.
 
 --------------------------------------------------
 7c. CHARACTER TALENTS (5)
@@ -818,7 +790,6 @@ the tens rule in §0.
 Form
   Name (5)
   Category: Background or Innate
-  Tier: 1 (50 XP)
   Gain:   trigger, +5
   Cost:   trigger, -5 (optional)
   Note:
@@ -859,7 +830,6 @@ Combat, Grit and Physicality
 
 Iron-Bellied (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain:  +5 Toughness tests against foul rations, rot, spoiled water, and food-borne
         agents (Pathogens_Poisons_Curses.txt).
   Cost:  -5 Evaluate tests that judge food or drink by taste or smell. A numb palate.
@@ -867,7 +837,6 @@ Iron-Bellied (5)
 
 Heavy-Handed (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain:  +5 WS on melee attacks with a weapon that has Pummelling (x) or is two-handed.
         Also +5 WS on Strike to Stun and on the opposed test to Disarm a shield.
   Cost:  -5 WS with a weapon that has Fast (x). Weight, not finesse.
@@ -876,7 +845,6 @@ Heavy-Handed (5)
 
 Cat-Footed (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain:  +5 Agility and Athletics tests to keep balance on narrow, slick, or unsteady
         ground: a ledge, wet cobbles, a roof, a plank (Hazards.txt, the ledge entries).
   Cost:  -5 on opposed Strength tests to resist being shoved or pinned. A light frame.
@@ -885,7 +853,6 @@ Cat-Footed (5)
 
 Rat-Cornered (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain:  +5 WS and +5 Dodge while the character cannot retreat, is outnumbered 2 to 1 or
         worse, or is at half Wounds or less.
   Cost:  -5 Willpower tests to break off, accept surrender, or stay their hand once the
@@ -894,7 +861,6 @@ Rat-Cornered (5)
 
 Shield-Brother (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain:  +5 WS and +5 Parry while an ally is adjacent and fighting the same foe or
         holding the line beside them.
   Cost:  -5 WS and Parry when the character has no ally within 2 yards.
@@ -902,7 +868,6 @@ Shield-Brother (5)
 
 Dirty Brawler (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain:  +5 WS with unarmed attacks and with improvised weapons (Weaponry.txt, Improvised),
         and +5 WS on a Called Shot to a soft spot (eye, knee, groin).
   Cost:  -5 Fellowship tests with those who prize honour (a knight, a magistrate, a guild
@@ -911,7 +876,6 @@ Dirty Brawler (5)
 
 Second Wind (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain:  +5 Toughness on the Tired test and on tests to avoid gaining Fatigue
         (Core_Fatigue.txt, Tired Hours; forced march).
   Cost:  none.
@@ -919,7 +883,6 @@ Second Wind (5)
 
 Cold-Blooded (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 BS when firing from or into a melee, and +5 BS or WS on the first Round of a
         fight when the character has not been surprised.
   Cost: -5 Charm tests to comfort, reassure, or befriend. A cold manner.
@@ -928,7 +891,6 @@ Cold-Blooded (5)
 
 Thick-Skinned (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Toughness tests against weather and exposure (cold, heat, rain, wind) and
         against the pain of minor harm (scrapes, bruises).
   Cost: -5 Perception tests to notice their own minor injury or illness before it worsens.
@@ -936,7 +898,6 @@ Thick-Skinned (5)
 
 Hair-Trigger (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Initiative (Agility + 1d10) on the first Round of a fight, and +5 Dodge against
         the first attack of a fight that starts by surprise.
   Cost: -5 Willpower tests to hold back or not react when provoked or startled.
@@ -944,7 +905,6 @@ Hair-Trigger (5)
 
 Bull-Necked (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Strength tests in a Clinch, against being shoved or tackled, and to power
         through a tackle or carry a heavy load.
   Cost: -5 Athletics tests for jumps, leaps, and anything needing a quick, light body.
@@ -952,7 +912,6 @@ Bull-Necked (5)
 
 Grim-Jawed (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Willpower tests against the effects of pain and Shock from wounds, and to stay
         on their feet when badly hurt.
   Cost: -5 Heal tests made on them. They hide how hurt they are, so a healer is slower to
@@ -962,7 +921,6 @@ Grim-Jawed (5)
 
 Wolf-Paced (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Toughness and Athletics tests on a long steady run or jog over rough country,
         for hours (travel, pursuit, a message-run).
   Cost: -5 Athletics for a short sprint or a burst of speed. Steady, not quick.
@@ -970,7 +928,6 @@ Wolf-Paced (5)
 
 Knuckle-Scarred (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 WS with unarmed attacks, and +5 Toughness tests against harm to the hands
         (a hot handle, a rope burn, a bite on the fist).
   Cost: -5 Sleight of Hand and other fine-handwork tests. Thick, stiff fingers.
@@ -979,7 +936,6 @@ Knuckle-Scarred (5)
 
 Mule-Stubborn (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Toughness and Willpower tests against hunger, thirst, lack of sleep, and
         long deprivation.
   Cost: -5 Charm tests to concede, compromise, or patch a quarrel. They will not give way,
@@ -989,7 +945,6 @@ Mule-Stubborn (5)
 
 Saddle-Born (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Ride tests, and +5 WS and BS while mounted.
   Cost: -5 Athletics tests and -5 WS on foot. More at home on a horse.
   Note: Ride is a different test from Kindred Spirit (+10 Ride on a beast of that kind).
@@ -997,7 +952,6 @@ Saddle-Born (5)
 
 Sea-Legged (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Agility and Athletics tests on a pitching deck, a slick gangplank, or rigging,
         and +5 Toughness tests against seasickness.
   Cost: none.
@@ -1005,7 +959,6 @@ Sea-Legged (5)
 
 Close-Quarters (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 WS in a cramped space (a corridor, a door, an alley under 2 yards wide, a
         stair) with a short weapon (Reach 0.5 or less) or unarmed, and +5 on Clinch tests.
   Cost: -5 WS in the open with a weapon of Reach 2 or more.
@@ -1014,7 +967,6 @@ Close-Quarters (5)
 
 Merciless (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 WS and BS against a foe who is Prone, Stunned, helpless, or beginning to
         yield, and +5 Willpower tests to press on and not hesitate.
   Cost: -5 Fellowship tests with those who value mercy once the habit is known.
@@ -1023,7 +975,6 @@ Merciless (5)
 
 Hard-Bitten (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Toughness tests to stay conscious, to resist being Stunned or knocked down,
         and to resist the lasting harm of an injury (Core_Injury.txt).
   Cost: -5 Agility tests in cold or wet weather. Old breaks that ache.
@@ -1042,7 +993,6 @@ Mind, Lore and Perception
 
 Room Reader (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Awareness and Gossip tests to read a gathering: who stands with whom, where the
         tension lies, who really ranks.
   Cost: none.
@@ -1052,7 +1002,6 @@ Room Reader (5)
 
 Sceptic (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 on tests to see through, or resist, a lie, a scam, a tall tale, or a false
         promise (the test opposed to the deceiver's Charm, Haggle, or Disguise).
   Cost: -5 on the first Fear test of a scene against a genuinely unnatural sight.
@@ -1062,7 +1011,6 @@ Sceptic (5)
 
 Magpie Memory (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Gossip and Common Lore tests, and Intelligence tests to recall a rumour, a name,
         or a fact heard before.
   Cost: -5 Academic Knowledge tests. A wide, shallow store.
@@ -1070,7 +1018,6 @@ Magpie Memory (5)
 
 Well-Read (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Academic Knowledge and Common Lore (History, Religion, Regions) tests, and
         Read/Write tests to find or follow a source.
   Cost: -5 Outdoor Survival and Track tests. Book learning, not field learning.
@@ -1080,7 +1027,6 @@ Well-Read (5)
 
 Light Sleeper (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Awareness and Perception tests to wake to, or notice, a noise or movement
         while asleep or resting.
   Cost: -5 on the Tired test after a rest broken by noise or in a shared or noisy place.
@@ -1091,7 +1037,6 @@ Light Sleeper (5)
 
 Navigator's Instinct (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Navigation and Outdoor Survival tests to keep direction, including underground,
         at sea, in fog, or at night.
   Cost: -5 Navigation tests that must follow a map or another's directions.
@@ -1100,7 +1045,6 @@ Navigator's Instinct (5)
 
 Incorrigible Pedant (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Awareness, Search, and Evaluate tests to catch errors: a misspoken word, a flawed
         clause, a false weight, a forged mark. Also +5 Academic Knowledge (Law) to find a
         technicality.
@@ -1110,7 +1054,6 @@ Incorrigible Pedant (5)
 
 Cold Logic (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 on Intelligence skill tests (Heal, Surgery, Navigation, Evaluate, Trapping, and
         similar) made under stress, time pressure, or in a crisis.
   Cost: -5 Charm tests to console, share feeling, or win a person over with warmth.
@@ -1120,7 +1063,6 @@ Cold Logic (5)
 
 Superstitious (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Common Lore (Unveiling, Religion, Monsters) tests about omens, charms, salt-lines,
         wards, and the old rules. +5 Willpower tests against the unnatural while a ward or
         charm the character trusts is in place.
@@ -1131,7 +1073,6 @@ Superstitious (5)
 
 Tinker's Touch (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Trade tests to repair, patch, or improvise from scrap (wire, leather, wax, wood).
   Cost: -5 Trade tests to make a new piece to a high standard (fine or original work).
   Note: Trade is Advanced and cannot be attempted at Unknown. Open: should the Talent
@@ -1139,7 +1080,6 @@ Tinker's Touch (5)
 
 Grave-Wise (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Heal, Search, and Common Lore (Religion) tests at a corpse or burial: cause of
         death, signs of an unnatural death, funerary rites. +5 Toughness against corpse-
         borne disease (Pathogens_Poisons_Curses.txt).
@@ -1149,7 +1089,6 @@ Grave-Wise (5)
 
 Weather-Wise (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Outdoor Survival and Navigation tests to forecast weather, frost, and wind
         from cloud, animals, and joint-ache. On a success the GM gives the next day's
         weather in a line. 3 or more Degrees of Success: the next two days.
@@ -1162,13 +1101,11 @@ Social, Intrigue and Reputation
 
 Silver-Tongued (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Charm tests to smooth over an insult, give a plausible excuse, or flatter an ego.
   Cost: -5 Intimidate tests. A smooth voice is not a threatening one.
 
 Cut with a Smile (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Charm and Intimidate tests to give a barbed insult or a veiled threat politely, in
         company. The target cannot answer without looking foolish.
   Cost: -5 Charm tests to win over anyone the character has cut before.
@@ -1176,7 +1113,6 @@ Cut with a Smile (5)
 
 Face in the Crowd (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Concealment and Disguise tests to pass as nobody in a tavern, market, or street
         crowd. Observers take -5 on Awareness and Gossip tests to recall the face later.
   Cost: -5 Charm and Performer tests to stand out in a room or to be noticed on purpose.
@@ -1185,7 +1121,6 @@ Face in the Crowd (5)
 
 I Know a Guy (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Gossip and Charm tests to find or call on a contact in a settlement of village size
         or larger. On a success the GM names a contact: an old acquaintance, a creditor, a
         shady friend.
@@ -1195,7 +1130,6 @@ I Know a Guy (5)
 
 Blue-Blooded Bearing (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Charm and Intimidate tests against servants, guards, and clerks who can see the
         character's rank (dress and bearing, per the Peoples file).
   Cost: -5 Charm tests with labourers and common folk who resent the manner.
@@ -1204,14 +1138,12 @@ Blue-Blooded Bearing (5)
 
 Salt of the Earth (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Charm and Gossip tests with labourers, farmers, and common soldiers.
   Cost: -5 Charm tests with nobles, officials, and clerks, who find them rough.
   Note: Opposed to Blue-Blooded Bearing.
 
 Voice of Authority (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Leadership and Warfare tests, and +5 Intimidate and Charm
         tests to give an order to people with no strong reason to refuse: guards, hands, a
         crowd, a household.
@@ -1222,7 +1154,6 @@ Voice of Authority (5)
 
 Haggler's Instinct (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Haggle tests, and +5 Evaluate tests to spot a rigged scale, a false weight, or a
         counterfeit coin.
   Cost: -5 Charm tests to be gracious in a deal the character thinks is a poor one.
@@ -1232,7 +1163,6 @@ Haggler's Instinct (5)
 
 Cardsharp (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Sleight of Hand tests to palm, switch, or mark cards and dice, and +5 on gambling
         tests where the game is open to such play (the games note).
   Cost: -5 Charm tests with anyone who has caught them cheating.
@@ -1241,7 +1171,6 @@ Cardsharp (5)
 
 Whisper-Collector (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Gossip and Charm tests to coax secrets and confidences over a shared drink.
   Cost: -5 Willpower tests to keep their own secrets with a drink in hand.
   Note: The drink is the trigger, not an ale rule. It applies in a shared and relaxed
@@ -1249,21 +1178,18 @@ Whisper-Collector (5)
 
 Looming Presence (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Intimidate tests using height, silence, and a long stare.
   Cost: -5 Charm tests to put a stranger, a child, or a nervous person at ease.
   Note: No Stature prerequisite. The GM may rule it does not work on someone taller.
 
 Chameleon (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Disguise and Charm tests to pass as another class: speech, posture, manners.
   Cost: none.
   Note: Disguise is Advanced. The Talent is a bonus on a test the character already makes.
 
 Soft Touch (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Charm and Fellowship tests to win the trust of the desperate: beggars,
         refugees, the sick, the hungry.
   Cost: -5 Awareness and Willpower tests against a hard-luck story. They are easy to use.
@@ -1271,7 +1197,6 @@ Soft Touch (5)
 
 Well-Connected (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Charm, Haggle, and Gossip tests when showing a letter of introduction, a guild
         token, or calling in a favour with people who honour it (a guild, a house, a
         region).
@@ -1282,7 +1207,6 @@ Well-Connected (5)
 
 Tavern Troubadour (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Performer tests, and +5 Charm tests to read a hall's mood and steer it toward
         laughter, tears, or a riot.
   Cost: -5 Charm tests in quiet, formal settings (a court, a chapel, a council).
@@ -1291,7 +1215,6 @@ Tavern Troubadour (5)
 
 Double-Dealer (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Charm, Haggle, and Gossip tests to keep two conflicting loyalties from
         discovery, when both sides are present or being compared.
   Cost: -5 Fellowship tests with a party that finds the deception, from then on.
@@ -1300,7 +1223,6 @@ Double-Dealer (5)
 
 Plain-Spoken (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Charm and Haggle tests against bureaucrats and courtiers who speak in jargon,
         and +5 Awareness tests to see through double-talk.
   Cost: -5 Charm tests in a setting that needs tact: a court, a negotiation, a funeral.
@@ -1308,7 +1230,6 @@ Plain-Spoken (5)
 
 Notorious (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Intimidate and Charm tests with criminals and timid officials who know the name.
   Cost: -5 Charm and Haggle tests with honest folk, magistrates, and the watch who know it.
   Prerequisite: a notorious deed, named in the BIO (NPCs) or the Campaign_Log (PCs).
@@ -1317,7 +1238,6 @@ Notorious (5)
 
 Good Listener (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Charm and Gossip tests to draw out a confession or confidence without direct
         questions.
   Cost: none.
@@ -1326,7 +1246,6 @@ Good Listener (5)
 
 Gilded Liar (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Charm tests to tell an outrageous lie, on the holder's own test.
   Cost: -5 Charm tests to be believed when telling a plain truth to anyone who knows the
         character as a liar.
@@ -1336,7 +1255,6 @@ Gilded Liar (5)
 
 Friend of the Watch (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Charm, Haggle, and Gossip tests with guards, watchmen, and jailers: bribes,
         passwords, talking out of the cells.
   Cost: -5 Charm tests with thieves and criminals who know the connection.
@@ -1344,7 +1262,6 @@ Friend of the Watch (5)
 
 Rabble-Rouser (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Charm and Performer tests to stoke a crowd's grievances and turn them to anger.
   Cost: -5 Charm tests to calm a crowd, and -5 Fellowship with authorities who know the
         name.
@@ -1352,7 +1269,6 @@ Rabble-Rouser (5)
 
 Unassuming (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Concealment and Disguise tests to be overlooked in plain sight: harmless, tired,
         insignificant. Observers take -5 on Awareness tests to see the character as a threat.
   Cost: -5 Intimidate and -5 Charm tests to be taken seriously or given respect.
@@ -1363,14 +1279,12 @@ Temperament, Instinct and Nature
 
 Short Fuse (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Intimidate tests while the character is visibly angry (a shouted threat).
   Cost: -5 Willpower tests to hold their temper against a slight, a delay, or disrespect.
   Note: Opposed to Stoic. Hair-Trigger is a body reflex. This is a mood.
 
 Born Pessimist (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Awareness tests to notice an ambush, a trap, or a betrayal, and +5 Dodge on the
         first attack of an ambush.
   Cost: -5 Charm tests to give or win trust. They expect the worst of everyone.
@@ -1378,14 +1292,12 @@ Born Pessimist (5)
 
 Live for Tonight (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Charm, Performer, and Gossip tests at a revel: a tavern, a feast, a fair.
   Cost: -5 Willpower tests to resist a pleasure or a wager on offer: wine, song, a bet.
   Note: Not a Failing. The cost is a trigger the GM can see.
 
 Pack Rat (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: a closed list of trifles is always to hand. Twine, chalk, a bent nail, a rag, a
         scrap of wax or leather. Once per scene the character may produce one at no
         cost and without a purchase test.
@@ -1396,7 +1308,6 @@ Pack Rat (5)
 
 Iron Will (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Willpower tests to resist torture (the subject's roll, Core_Characteristics_Skills
         Torture), bribery, intimidation, and supernatural compulsion, once decided.
   Cost: -5 Charm tests to compromise, concede, or be talked round.
@@ -1406,7 +1317,6 @@ Iron Will (5)
 
 Feral Instinct (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Awareness tests that rely on smell, hearing, or the gut, and +5 Dodge against an
         attack the character did not see coming.
   Cost: -5 on Intelligence skill tests that need careful planning or long reckoning
@@ -1415,7 +1325,6 @@ Feral Instinct (5)
 
 Bleeding Heart (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Heal and Charm tests made to aid someone who is suffering.
   Cost: -5 Willpower tests to walk past suffering, and -5 Awareness against a hard-luck
         tale.
@@ -1424,7 +1333,6 @@ Bleeding Heart (5)
 
 Lone Wolf (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Concealment, Silent Move, Outdoor Survival, Track, Awareness, WS, and BS tests
         while no ally is within 10 yards.
   Cost: -5 Fellowship tests to coordinate, share, or act as one of a group.
@@ -1433,7 +1341,6 @@ Lone Wolf (5)
 
 Stoic (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Willpower tests to endure grief, humiliation, loss, and discomfort without
         showing it, and +5 Toughness tests against hunger and cold.
   Cost: -5 Fellowship tests to show warmth, console, or rally others.
@@ -1443,7 +1350,6 @@ Stoic (5)
 
 Thrill-Seeker (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Athletics and Willpower tests when the stakes are risk of serious harm: a drop,
         long odds, a dare.
   Cost: -5 on tests where there is no risk and no stakes (a dull watch, a long wait).
@@ -1451,7 +1357,6 @@ Thrill-Seeker (5)
 
 Vengeful (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 WS, Track, Gossip, and Intimidate tests against a named wrongdoer who owes the
         character a debt of blood, coin, or honour.
   Cost: -5 Willpower tests to let a grievance go or accept a settlement.
@@ -1460,7 +1365,6 @@ Vengeful (5)
 
 Restless Feet (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Toughness tests against Tired and Fatigue while travelling, and +5 Outdoor
         Survival tests on the road.
   Cost: -5 Charm and Willpower tests after more than 7 days in one town or safe house,
@@ -1469,7 +1373,6 @@ Restless Feet (5)
 
 Fey-Touched (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Charm and Animal Care tests with animals, and +5 Common Lore (Unveiling) tests.
   Cost: -5 Fellowship tests with superstitious people, who cross themselves.
   Note: The Pair note applies with Kindred Spirit. The higher bonus on animals applies.
@@ -1477,7 +1380,6 @@ Fey-Touched (5)
 
 Guarded Soul (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Willpower tests to resist being read, probed, or befriended into confidences
         (the test opposed to another's Gossip or Charm used to pry).
   Cost: -5 Charm tests to form close bonds, rally allies, or take comfort.
@@ -1486,7 +1388,6 @@ Guarded Soul (5)
 
 Meticulous (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Trade tests to maintain or inspect kit, +5 Search tests to check for flaws, and
         +5 Navigation tests made to plan a route with a fallback.
   Cost: -5 Initiative on the first Round of a fight and -5 on tests made in haste or by
@@ -1495,7 +1396,6 @@ Meticulous (5)
 
 Reckless Spirit (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Athletics tests for a leap or sudden dash, and +5 WS on a Charge Attack
         (Core_Combat.txt §3).
   Cost: -5 Awareness and Search tests to look before leaping, and -5 on tests that need
@@ -1504,7 +1404,6 @@ Reckless Spirit (5)
 
 Light-Fingered (5)
   Category: Background.
-  Tier: 1 (50 XP).
   Gain: +5 Sleight of Hand tests to take keys, coins, and small trinkets, and +5 Concealment
         to hide a small item on the person.
   Cost: -5 Willpower tests to resist taking a small thing in reach. A habit.
@@ -1513,7 +1412,6 @@ Light-Fingered (5)
 
 Shadow-Lover (5)
   Category: Innate.
-  Tier: 1 (50 XP).
   Gain: +5 Awareness, Concealment, and Silent Move tests in dim light: dim alleys, dense woods,
         and the quiet hours before dawn.
   Cost: -5 Awareness and Search tests in bright sun and open glare.
@@ -1524,8 +1422,8 @@ Shadow-Lover (5)
 8. COMBAT MANOEUVRE TALENTS
 --------------------------------------------------
 
-Prerequisite only. Every Combat Manoeuvre Talent is
-Tier 2 (100 XP). Tests and conditions are Combat §4a. Without the Talent the Action
+Prerequisite only. Cost, tests, and conditions
+are Combat §4a. Without the Talent the Action
 is not available. No Unknown attempt.
 
 Write on the sheet as Category: Combat Manoeuvre.
