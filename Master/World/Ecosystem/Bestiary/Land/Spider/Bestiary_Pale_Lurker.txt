@@ -42,12 +42,31 @@ Entity_Pale_Lurker.txt
 Overview
 Pale Lurkers are the great spiders of cold stone and of the dark the stone taught the wood. Thick grey-white fur, a span of ten to sixteen feet, eyes poor in sun. Native ground is the adit, the rift, the alpine hole. They take a boreal wood only where the firs are old enough and thick enough to rebuild that dark: sun-starved, hyper-shadowed, the canopy doing the work of a limestone roof. They do not spin the forty-foot vertical circle of an Orb-Wright. They weave a pale horizontal sheet between ancient roots, root-plates, or a low ravine, and the sheet chokes the light. They do not drop from a hub. They lumber out of a hollow root-mass, or the first bend of an adit, and drag the catch into the black. Venom does not drop a man in a breath. It steals heat until the body goes the way of the cave. They are not Old Eight-Lines. They are not Deepwights.
 
+Anatomy
+Native body. Not a Terran spider made large. At 300 kg a Terran spider folds under its own weight and suffocates on its own air. This one does not.
+
+Frame. A keel of dark mineral spars runs the length of the body, fore-body and abdomen, joined at the waist by a braced pedicel thick as a man's wrist. Each leg carries an inner rod through the two upper segments. The grey-white plate over it is armour, not the frame. It grows at its edges and is never moulted. Ring-lines in the plate give the age.
+
+Legs. Driven by muscle both ways, not by blood-pressure. The upper segments are columns; the feet are padded. On the sheet the legs splay and the silk takes the weight. On open ground they draw in under the body and it lumbers. It is built to be held up. Off the silk it is slow because its body expects the web.
+
+Lungs. Two great bellows-lungs in the abdomen, pumped by a muscle wall, drawing through slit-vents low on each flank. At rest it breathes slow and deep: a long draw, a pause, a long sigh, like a sleeping horse. After the haul it is blown. The breath goes ragged and loud and can be heard twenty yards into the trees. In the cold the vents steam.
+
+Heart and blood. A true heart, closed vessels. Green-black blood, smelling of copper.
+
+Heat. Warm-bodied in part. The pile of fine grey-white bristles holds the heat in. That is how it keeps a cold hole.
+
+Endurance. It is an ambusher because it must be. The rush and the haul spend its air. After them it must stop and breathe. A man who lives through the first rush will hear it heaving in the dark.
+
 Signs
 - A pale horizontal sheet across roots, a root-plate, or a low ravine
 - Thick sheet-silk across a shaft, adit, or rift, pale as limestone
 - Fur-rub on wet stone or on the bark of the den-tree, grey-white
 - Bats, goat, or a man drawn in and wrapped, cold to the touch
 - Slow drag-marks into the dark, or into the hollow root
+- Breathing from a hollow root-mass or the first bend of an adit: slow, deep, too big for a bear
+- Steam from the root-mouth on a cold still night
+- A dead one lies with its legs stiff and spread, not curled
+- A smell of copper at the sheet's edge
 - A working that the clickers will not use
 - On a False Moon, a pale bulk at a cave-mouth or a root-mouth after dusk
 
@@ -63,6 +82,7 @@ Young scatter down side-rifts or along the dark under the firs. Most die on a De
 Encounter
 One. The sheet is the encounter, not a duel in a hall.
 Cutting silk or pushing past it starts the haul (Harm 6).
+After the haul it is blown. A few rounds of heavy breathing, slower, a worse reach. That is the window.
 Open ground: slow and half-blind. Do not give it a ride or a logged fringe.
 Boreal floor only under the old canopy, Flora 4–5, Temperature 0–2. The sheet is horizontal. The haul comes out of the root, not down from a hub.
 False Moon: a mouth-watch on the scree, or at the sheet’s edge. Same Harm, worse nerve.
@@ -72,6 +92,9 @@ Notes
 - Trait: Wall-Runner. Core_Traits.txt §13.
   The sheet, the bole, and the rift are
   flat ground. No Athletics to cross silk.
+- Type Native. In-world belief: Unveiling-born. GM truth: native to Virath, older than the first men.
+- Anatomy law: internal spars, plate as armour, no moult, muscle-driven legs, bellows-lungs, closed blood. The heaving breath is the sign. Do not run it as a Terran spider made large.
+- Injury: Injury_Tables_Spider.txt does not yet have the flank-vents or lungs. A pierced lung is a slower, louder death.
 - Domain is Land. The cave is a feature. Alpine, Boreal, Polar are the gate.
 - Boreal is the canopy-as-adit. Not every fir wood.
 - Rainfall is indifferent (—). They do not score weather on the surface.

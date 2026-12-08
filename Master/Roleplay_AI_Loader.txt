@@ -449,8 +449,6 @@ World/Ecosystem/Bestiary/Land/Beastmen/Bestiary_Minotaurs.txt
   Bestiary entry for the Minotaurs. Habits, threat, bounty hooks.
 World/Ecosystem/Bestiary/Land/Beastmen/Bestiary_Pigmen.txt
   Bestiary entry for the Pigmen. Habits, threat, bounty hooks.
-World/Ecosystem/Bestiary/Land/Beastmen/Bestiary_Somnagors.txt
-  Bestiary entry for the Somnagors. Habits, threat, bounty hooks.
 World/Ecosystem/Bestiary/Land/Crag Hart/Bestiary_Crag_Hart.txt
   Bestiary entry for the Crag Hart. Habits, threat, bounty hooks.
 World/Ecosystem/Bestiary/Land/Gryphon/Bestiary_Gryphon.txt

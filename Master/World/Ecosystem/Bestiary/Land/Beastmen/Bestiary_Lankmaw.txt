@@ -1,0 +1,155 @@
+# Bestiary_Lankmaw
+# Seventh of the cloven. Family: Bestiary_Cloven.txt
+# Placeholder. Entity sheet not written.
+# Working name: Lankmaw. Not locked.
+# Spoken: the long ones, the hungry, starve-wolves.
+# Gluttony lives here. The pigman has sloth.
+
+Type: Unveiling (Natural)
+Domain: Land
+Biome: Temperate, Boreal
+  The deep wood, the edge of it, and the
+  road at night. They come out of the trees
+  to feed and go back to them.
+
+HSI
+Temperature: 0–3 | Rainfall: 2–5 | Human Density: 0–3 | Flora: 3–5 | Fauna: 2–5 | Topography: 0–4 | Hydrology: 1–4
+
+Fauna is the lure. Where the game is thick
+they are close. Where it is gone they come
+to the pale for the stock.
+
+RHK
+Rarity: 4
+Individual Harm: 5
+Collective Harm: 7
+Knowledge: 4
+  Placeholder ranks. Not locked.
+
+Properties
+Frame: a man drawn out. Taller than a
+Horned One when it stands, 7–8 ft, and
+lighter than a big man. Every part too
+long: the neck, the fingers, the shins,
+the ribs. Joints in the wrong places.
+Runs on all fours, stands to look. Gaunt
+to the bone. The ribs and the spine show
+through the skin at every hour.
+Head: a wolf's skull pulled long. The maw
+runs back past where the ears should be.
+It opens far wider than the head is
+broad. Teeth in more rows than a wolf’s.
+Hide: grey to ash, thin fur in patches,
+skin stretched over the frame.
+Belly: loose, folded, slack. It distends
+when it feeds: swollen drum-tight, the
+skin shining, wider than the body. Then
+it empties.
+Hands: long, a man’s hand lengthened,
+black nails. It eats with its hands.
+Size: not locked. Tall and light. Hold at
+Size 4 until a weight is named.
+Weight: not named. Less than it looks.
+
+Stats
+Entity not written.
+
+Overview
+Lankmaws are the gluttony of the Cloven.
+Packs of long, starved, wolf-headed men
+with mouths too wide for their skulls and
+a hunger that does not end. The herd fears
+them more than it fears the Isern spear.
+They follow the herd the way wolves follow
+cattle, and the herd leaves them its dead
+and its weak to keep them off the rest.
+The break: what they eat does not feed
+them. A Lankmaw that has eaten a whole
+ewe is as thin as before, and hungrier.
+Eating feeds the hunger, not the body.
+
+Signs
+- A carcass eaten past the bone: marrow
+  cracked out, the skull split, licked clean
+- Stock taken whole from a fold. No drag.
+  It was eaten where it stood
+- Heaps of half-eaten meat, brought back
+  up, then fed on again
+- A print like a man’s hand, too long,
+  next to a pawprint, too long
+- A stride that is wrong. Too far between
+- Wolves and dogs gone quiet, or gone
+- On a feeding night, a sound from the
+  wood like many people eating
+
+Behaviour
+A pack is four to nine. No den worth the
+name. A lie-up in the deep wood, bones
+under it. They range far and fast.
+
+Hunger runs the pack and it is not stable.
+An empty pack hunts like wolves: patient,
+spread, the drive and the cut-off. A pack
+that has begun to feed gets worse, not
+calmer. Each mouthful makes the next
+hunger larger. The belly swells past its
+frame. It brings the meal back up and eats
+again. They do not stop because they are
+full. They stop when there is nothing left
+or when something stops them.
+
+A feeding pack turns on its own. A wounded
+Lankmaw at a kill is food. A pack can eat
+itself down to two in a bad night.
+
+They take stock, game, and men. Men are
+not a want above stock. A man is meat. A
+thrown carcass splits a pack: they fight
+over it. That is the known answer, and it
+only buys time.
+
+They do not breed as fast as the imps.
+Young are few and come out of the herd’s
+dark in ways the peninsula does not know.
+They are not men who ate men. That is the
+ghoul’s tale.
+
+False Moon: the hunger rises with it. The
+pack leaves the herd and the deep and comes
+to the pale.
+
+Encounter
+A pack is four to nine. Individual 5.
+A pack on a fold or a camp is Collective 7.
+Each kill it makes worsens the fight: the
+feeding pack is the more dangerous one.
+A thrown carcass splits it. Fire holds it
+at a distance for a while. Steel ends one.
+The ghoul is the grave. The wolf is a beast.
+This is the hunger walking.
+
+Notes
+- Working name: Lankmaw. Rename freely.
+- Family: Cloven. Not hooved. The family is
+  the herd, not the hoof. The harpy is the
+  same.
+- Type Unveiling (Natural). Base: wolf, and
+  the man-shape of the Cloven.
+  The break: food does not feed it. It does
+  not grow fat, and eating makes it hungrier.
+- Key failing: Gluttony.
+  A test to leave meat, stop eating a downed
+  foe, pass a thrown carcass, or spare a
+  wounded packmate at a kill is at −20.
+  Core_Talents_Failings_Afflictions.txt.
+  Copy onto the sheet when it exists.
+- Hunger escalation (proposal for the sheet):
+  each kill the pack feeds on raises the
+  pack's frenzy one step. Higher frenzy:
+  bolder, faster, worse at holding a line,
+  more likely to turn on its own.
+- Not the Ghoul. Not cannibal-descent. Not
+  a cursed man. Not the direwolf.
+- Entity sheet: not written.
+- No stall price. A cleared fold and a
+  missing family are the cost.

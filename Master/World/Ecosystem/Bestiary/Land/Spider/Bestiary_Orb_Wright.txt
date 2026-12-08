@@ -28,6 +28,13 @@ Entity_Orb_Wright.txt
 Overview
 Orb-wrights came thick when the Unveiling thinned the old woods. They breed true now. They are not in every copse. They hang in stretches — a ride, a ravine, a stand of ancient bole — and those stretches go quiet. The female strings a thirty-to-forty-foot orb and keeps a burrow at the root or the rock behind it. The male wanders the canopy and lays lesser silk. Venom drops a deer or a man in seconds. They wrap living and hang the bundle. They are not the water-hang and they are not the cave-sheet.
 
+Anatomy
+Native body, scaled for the hub. The female carries a keel of mineral spars and an inner rod in each upper leg. The plate is armour and grows at the edge; she does not moult. Legs are muscle-driven both ways. She sits the hub with the web taking much of her weight, and the orb silk is cable, not thread: it has to hold 90 kg and a struggling deer.
+
+Two bellows-lungs in the abdomen breathe through flank slits. At the hub she breathes slow, and the whole orb shivers with it, in and out, faint as a sail. After a drop and a fight she is blown and goes to the burrow to breathe. The male is light enough to need less of all of it: thinner spars, quick shallow breath, more like a Terran spider than she is.
+
+Green-black blood, closed heart. A dead one lies with its legs stiff, not curled.
+
 Signs
 - A span of orb across a ride, ravine, or between two oaks, easy to miss until the dew is on it
 - Sap-sticky silk; moth-husk and small game in the lower lines
@@ -35,8 +42,10 @@ Signs
 - Grey-brown bulk flush to a trunk above the hub
 - A dark hole at the root-plate or the bank behind the web, silk at the lip
 - Thin canopy-lines and a smaller bird moving high, no great orb
-- On a False Moon, the big orb takes a faint light
+- On a False Moon, the female off the hub and on the lower lines, nearer the path
 - A path the deer have learned to go around
+- The great orb trembling in still air, slow and even, as if it breathed
+- From the burrow-mouth at the root, a slow heavy breath after dark
 
 Behaviour
 They infest a stretch. They do not garden the canopy. Under the orb the small game goes. Deer and boar learn the ride and leave it. That can sit a country at Fauna 2 without a blight.
@@ -47,16 +56,19 @@ The male does not build the killing-circle. He wanders. He fashions travel-lines
 
 Destroy the orb and the female goes to the burrow or climbs. She will not stand a prepared line in the open. She will throw another span in days if the boles still stand.
 
-False Moon puts light in the great web and hunger in the sit. Ordinary nights the orb is the only engine.
+False Moon puts hunger in the sit. She comes down off the hub and works the low lines, nearer the path. Ordinary nights the orb is the only engine.
 
 Encounter
 One great orb, one female. The burrow is behind it, not a second monster.
 A smaller bird in the leaves, silk in the high branches, is a male.
-Walking the big silk is the start (Harm 5). Fire and cutting poles drop the trap.
-False Moon: the orb shows from a long way, and so do you.
+Walking the big silk is the start (Harm 5).
+After the drop and the bite she is blown. She retreats to the burrow to breathe. Following her in is a fight in her air. Fire and cutting poles drop the trap.
+False Moon: she is lower and bolder. Same Harm. The silk does not show.
 Infested stretch, not every wood. Kannavald floor can hold them. Ebon Spire sheet is Pale Lurker. Kolvatn hang is Old Eight-Lines.
 
 Notes
+- Type Native. In-world belief: Unveiling-born. GM truth: native to Virath.
+- Anatomy law: internal spars, plate as armour, no moult, bellows-lungs. Female built for the hub; male lighter. The breathing orb is the sign.
 - Locked name: Orb-wright. Spoken: the circle, the hanging-oak.
 - Unveiling-thinned woods. Breed true. Infestation is local, not a worldwide plague.
 - They thin the path. They do not shape the forest.

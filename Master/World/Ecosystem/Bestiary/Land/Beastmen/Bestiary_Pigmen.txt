@@ -1,8 +1,9 @@
 # Bestiary_Pigmen
 # Sixth of the cloven. Family: Bestiary_Cloven.txt
 # Placeholder. Entity sheet not written.
-# Locked name: Pigman. Spoken: the maw, the rooter.
-# Gluttony lives here. The centaur does not have it.
+# Locked name: Pigman. Spoken: the wallow, the heap.
+# Sloth lives here. Gluttony is the Lankmaw.
+# The Somnagor is retired. Its role is this page.
 
 Type: Unveiling (Natural)
 Domain: Land
@@ -12,14 +13,15 @@ Biome: Temperate, Boreal, Steppe
   the harpy.
 
 HSI
-Temperature: 1–4 | Rainfall: 2–5 | Human Density: 0–3 | Flora: 3–5 | Fauna: 2–4 | Topography: 0–3 | Hydrology: 2–4
+Temperature: 1–4 | Rainfall: 2–5 | Human Density: 0–3 | Flora: 3–5 | Fauna: 2–4 | Topography: 0–2 | Hydrology: 3–5
 
-A midden and a wet wood are the lure.
-Density 3 is the hamlet’s waste, not a den.
+A wallow is the den. Standing water, soft
+mud, and shade. A dry ridge is a bad den.
+Density 3 is the hamlet’s midden, not a den.
 
 RHK
 Rarity: 6
-Individual Harm: 5
+Individual Harm: 4
 Collective Harm: 5
 Knowledge: 4
   Placeholder ranks. Not locked.
@@ -28,14 +30,14 @@ Properties
 Frame: shorter than a Horned One. Wider.
 Fat over thick bone. A hump of muscle
 on the upper back. Belly low, bloated,
-sagging. Low centre.
+sagging, dragging. Low centre.
 Head: a boar. Wedge skull. Flat wet snout.
 Square grinders. Four tusks up from the
-lower jaw. Throat wide. A chunk goes down.
+lower jaw. Eyes small, half-shut, crusted.
 Hide: mottled pink-grey, leather-thick,
-caked in mud, filth, and old blood.
-Black bristle on the spine. It stands
-when the scent is food.
+caked in mud, dung, and old wallow-filth
+that has dried in layers. Black bristle
+on the spine, matted flat. Flies.
 Legs: short, thick, bowed. Wide cloven
 hooves. Soft floor carries the bulk.
 Size: not locked. Shorter than the brute,
@@ -47,62 +49,97 @@ Stats
 Entity not written.
 
 Overview
-Pigmen are the gluttony of the Cloven.
-The centaur page used to carry that.
-It does not. This body eats. The herd
-treats them as dangerous livestock.
-A brute stays clear of a feeding frenzy.
-A starving pigman takes an imp and does
-not notice which kin it was.
+Pigmen are the sloth of the Cloven. Boar-
+headed, fat, slow, and lying in their own
+filth. They do not hunt. They do not
+work. They wallow, and what comes within
+reach of the wallow gets eaten because it
+is there, not because it was wanted. The
+herd despises them and uses them. Before
+a fight the brutes prod them out of the
+mud with spears and drive them at the
+line. A wall of fat that does not flinch.
+Arrows and the first charge go into the
+heap.
+The break: a pigman does not starve and
+does not sicken in filth that would kill
+a boar. It lies in the same mud for a
+season and does not waste.
 
 Signs
-- Rooted ground, logs flipped, a boulder turned
-- A wide cloven print, short stride, deep
-- Wallow-stink and old blood, not the centaur’s musk
-- Cleavers, not a matched pair of axes
-- An imp missing after the feed, no fight-sign
-- High squeal, then the wet chew
+- A wallow fouled black, stinking, flies
+  over it like smoke
+- A heap of mud in the wallow that breathes
+- A wide cloven print, short stride, deep,
+  and the drag-furrow of the belly between
+- Dung on the wallow-edge, never carried off
+- An imp-camp that walks wide of a wet ditch
+- Men who passed it and did not see it was alive
 
 Behaviour
-Not charging, they trot. Snout in the dirt.
-Neck flips a log or a stone for anything
-under it. The charge is the other gait.
-Snout down. Low. They do not turn and they
-do not stop. The skull and the snout take
-the shield wall. Wood splits. Bone goes.
+It lies. A wallow is the whole range. It
+stays for weeks, sunk to the shoulder,
+breathing slow. It eats what roots up
+under its snout, what falls in, what the
+herd throws. It does not rise for food
+it can see. It rises for food it can
+reach.
 
-The fat reads as slow. The lunge is not.
-Short limbs, a snake-shut of the jaw on
-a body that walked past.
+Travel is a waddle, belly low. It stops
+at once and lies down where it stopped.
 
-The tool is a cleaver, a spiked tenderizer,
-a stone mallet. Armour is smashed until
-the piece fits the mouth. In the fight
-they pin with a hoof, open with a tusk,
-and eat while it is still going. Squeal,
-chew, snap. Intimacy, not a duel.
+Pain is dull. An arrow or a cut gets a
+slow grunt. It does not dodge. It does
+not flinch. The energy is not spent.
 
-False Moon: the raid is a trough. They
-do not drum. They follow the blood and
-the midden.
+Driven, it charges. Snout down, low. It
+does not turn and it does not stop. That
+is not will. It is weight that has started
+moving. The skull and the snout take the
+shield wall. Wood splits. Bone goes. Then
+it stops where the line was and lies on
+what is under it.
+
+The strike is one: a tusk-heave or the
+lean. A miss and it often does not swing
+again. It leans. It pins. The weight and
+the filth do the rest. A man under a
+pigman drowns in mud and fat. A wound it
+opens festers: the filth goes in with the
+tusk. Name the fester when a disease page
+exists.
+
+False Moon: it does not drum. It does not
+rise. The herd drags it to the raid as
+the face that does not care.
 
 Encounter
-One is Harm 5. It roots, or it comes
-through a door. A feed is Collective 5.
-Do not stand between it and meat.
-The brute’s pride will not parley with
-a hungry maw. The imp’s envy does not
-matter once the jaw is open.
+One is Harm 4 if it is roused. Most
+encounters are a heap in the mud that
+turns out to be alive.
+A driven line is Collective 5. They take
+the first volley and break the first rank.
+They do not chase.
+Do not give it a bow. That is the ditch-
+imp. Do not give it pride. That is the
+brute. Do not give it hunger. That is the
+Lankmaw.
 
 Notes
 - Locked name: Pigman. Family: Cloven.
-- Key failing: Gluttony.
-  A test to leave meat, stop eating a
-  downed foe, or spare an imp in a
-  frenzy is at −20. The chew continues.
-  Not Lust. The centaur has that.
+- Type Unveiling (Natural). Base: boar.
+  The break: it does not waste, starve, or
+  sicken. Sloth with no cost to the body.
+- Key failing: Sloth.
+  A test to rise, pursue, swing a second
+  time, or leave a pin is at −20. It
+  stays. Pain does not move it.
   Core_Talents_Failings_Afflictions.txt.
   Copy onto the sheet when it exists.
+- Not Gluttony. It eats what is in reach,
+  and stops. The Lankmaw has gluttony.
+- Wounds fester. The disease file is not
+  written. Name it when it is.
 - Entity sheet: not written.
-- No stall price. A rooted field and a
-  missing sentry are the cost.
+- No stall price. A fouled pond and a
+  broken first rank are the cost.

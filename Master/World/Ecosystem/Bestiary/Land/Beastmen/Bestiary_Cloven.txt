@@ -4,6 +4,12 @@
 # Each caste is its own bestiary page and, later,
 # its own entity sheet.
 
+Family type: Unveiling (Natural).
+Each caste is a perversion of a Terran beast
+in the shape of a man. The family is the
+herd, not the hoof: the harpy and the
+Lankmaw are Cloven and not hooved.
+
 Locked family: Cloven. Spoken: beastmen,
 the herd, the horned, when a speaker does
 not know the caste.
@@ -87,18 +93,23 @@ Written
     Key failing: Greed.
     Placeholder. Entity not written.
   Bestiary_Pigmen.txt
-    The maw. Shorter than the brute, wider.
-    Hold Size 5. Snout-charge. Eats in the fight.
-    Spoken: the rooter. Individual 5.
-    Collective 5. Key failing: Gluttony.
+    The wallow. Shorter than the brute, wider.
+    Hold Size 5. Lies in its own filth. Driven
+    at the line as a wall that does not flinch.
+    Spoken: the wallow, the heap. Individual 4.
+    Collective 5. Key failing: Sloth.
     Placeholder. Entity not written.
-  Bestiary_Somnagors.txt
-    The log. Imp-scale, slouched, no horns.
-    Hold Size 4. Moss in the coat. One swipe,
-    then the lean. Spoken: the moss.
-    Individual 3. Collective 4.
-    Key failing: Sloth.
+  Bestiary_Lankmaw.txt
+    The hunger. Working name. Long, gaunt,
+    wolf-headed, the maw past the ears. Packs.
+    Eating makes it hungrier. Hold Size 4.
+    Spoken: the long ones. Individual 5.
+    Collective 7. Key failing: Gluttony.
     Placeholder. Entity not written.
+
+Retired
+  Bestiary_Somnagors.txt. Sloth moved to the
+  pigman. Do not use the Somnagor.
 
 Not written
   A shaman, a giver of the stone, or a

@@ -28,11 +28,15 @@ Entity_Skitterling.txt
 Overview
 Skitterlings are the small pest-spiders of ruin, cellar, sewer, tower-stair, and the cracked edge of town. Mottled to the local dust. Trip-lines in doorways and corners. Venom is a paralytic that takes a limb or a child, not a stag. One is a fright. A nest in an old keep is a clearing job. They eat rat and insect and then they eat the store. They are not Old Eight-Lines, not Orb-wrights, not Pale Lurkers.
 
+Anatomy
+Native body at the small end. At 3–8 kg the shell still does most of the work, but there are thin spars inside it and the plate grows at the edges; no moult. Lungs are small bellows behind flank slits. The breath is quick: a dry ticking pant in a dark corner, faster when it is afraid. Green-black blood. A dead one lies stiff-legged.
+
 Signs
 - Fine trip-silk across a jamb, stair, or drain-mouth
 - Dust-coloured bulk in a high corner
 - Rat-husks and fly-wrap in the same turn
 - Many small lines, no thirty-foot orb, no cave-sheet
+- A quick ticking in a high corner that stops when the lamp turns
 - A cellar that goes quiet of mice and then of men
 
 Behaviour
@@ -53,6 +57,8 @@ They will be where men store grain and dump slops. Deepwood floor without a hut 
 Do not run a 2–4 ft bird as a 10 ft cave-sheet.
 
 Notes
+- Type Native. In-world belief: Unveiling-born. GM truth: native to Virath.
+- Anatomy law: the light version. Thin spars, no moult, small bellows-lungs.
 - Locked name: Skitterling.
 - Span is 2–4 ft. Do not write 7 ft. That size is another file.
 - Biome Any. Human Density is the real gate. Rainfall indifferent.
