@@ -9,34 +9,27 @@ Prices can fluctuate significantly (±50% or more) based on rarity, condition, l
 
 Since the Unveiling, hunters, vermin-slayers, and coastal raiders harvest monstrous beasts. Guilds in border towns buy raw materials cheaply, process them, and sell refined products at a premium.
 
----
+STRUCTURE
+Goods are grouped by the creature they come from.
+Each group names the creature's Type (Bestiary_Format.txt).
+The trade calls all of it "Unveiling goods". The Type is the GM's truth.
+Goods that come from no creature are at the end.
+DRAFT marks a proposed price or unit not yet locked.
 
-Spider Silk
-Source: Silk glands of any spider (Orb Wright, Pale Lurker, Skitterling, Weber Fisher, etc.)
-Unit: intact gland extraction or clean skein from one specimen
-Property: Universal material. Strength and use are the same; only quantity differs by species and size.
-Uses: Rope, padding, thread, lightweight work
-Notes: Only useful as a material when taken from the silk glands.
-       Web scrap, old sheet, or contaminated silk is waste or bulk.
-       Intact Unit: the full gland yield or one clean skein from that specimen.
-       Quantity scales with the beast (see Unveiling_Beasts slaughter lines).
-
-Chitin Plates
-Source: Giant beetles / stag beetles
-Unit: 1 large intact plate (≈ 3 kg)
-Border Price: 20 sc
-Uses: Hardening agents, experimental scale mail
-
-
-Mandibles & Stingers
-Source: Giant beetles, wasps, hornets
-Unit: 1 matched pair (≈ 0.8 kg)
-Border Price: 12 sc
-Uses: Surgical tools, alchemical foci
-
+Contents
+  1.  Spiders                 Native
+  2.  Hill-host (Vorax)       Native
+  3.  Earth-eater             Native
+  4.  Sky-hornet              Native
+  5.  Sea Serpent             Native   (Leviathan included)
+  6.  Scylla                  Native   (Brinehouse reef work)
+  7.  Trolls                  Wonder
+  8.  Gryphon                 Wonder
+  9.  Direwolf                Natural
+  10. Not from a creature     False Moon Shard, veil-drop
 
 --------------------------------------------------
-VENOM (SPECIMEN-DERIVED)
+VENOM RULES (all venom entries below)
 --------------------------------------------------
 No universal venom sac.
 Each venom is extracted from the named beast and has its own application.
@@ -44,6 +37,28 @@ Cross-ref: Pathogens_Poisons_Curses.txt for effect, transmission, and recovery.
 Intact unit: the full extracted yield from one adult specimen, sealed.
 Partial or spoiled yield is bulk or waste.
 Quantity scaled from the earth equivalent by body mass.
+
+- Extraction must be intact and sealed to hold the premium.
+- Spoiled, dried, or mixed venoms drop to low or zero value.
+- Applications are not interchangeable. An Orb Wright dose is not a Pale Lurker dose.
+- Pathogens_Poisons_Curses.txt is the authority for what the venom does.
+
+
+==================================================
+1. SPIDERS
+Type: Native
+Orb Wright, Pale Lurker, Skitterling, Weber Fisher
+==================================================
+
+Spider Silk
+Source: Silk glands of any spider (Orb Wright, Pale Lurker, Skitterling, Weber Fisher)
+Unit: intact gland extraction or clean skein from one specimen
+Property: Universal material. Strength and use are the same; only quantity differs by species and size.
+Uses: Rope, padding, thread, lightweight work
+Notes: Only useful as a material when taken from the silk glands.
+       Web scrap, old sheet, or contaminated silk is waste or bulk.
+       Intact Unit: the full gland yield or one clean skein from that specimen.
+       Quantity scales with the beast (see Unveiling_Beasts slaughter lines).
 
 Orb Wright Venom
 Earth equivalent: Orb weaver
@@ -72,86 +87,283 @@ Application: Not yet detailed. Bestiary notes heat-steal / slow collapse rather 
              Effect block still open in Pathogens_Poisons_Curses.txt.
 Notes: Large yield. Use remains provisional until the agent is written.
 
-Vorax Soldier Venom / Acid
+
+==================================================
+2. HILL-HOST (VORAX)
+Type: Native
+==================================================
+
+Hill-host Soldier Acid
 Earth equivalent: Giant forest ant (soldier)
-Source: Vorax Soldier
-Yield: 5–12 ml acid/venom glands intact from one soldier
-Intact Unit: one sealed extraction (or the paired glands)
+Source: Hill-host soldier (Entity_Vorax_Soldier)
+Unit: the paired glands, intact (≈ 0.6 kg), or one sealed extraction
+Yield: 5–12 ml acid/venom intact from one soldier
+Border Price: 18 sc (paired glands)
 Application: Acid burn, etching, corrosive. See bestiary acid notes.
              Distinct from spider venoms.
-Notes: Soldiers only. Workers have negligible commercial yield.
-
-General
-- Extraction must be intact and sealed to hold the premium.
-- Spoiled, dried, or mixed venoms drop to low or zero value.
-- Applications are not interchangeable. An Orb Wright dose is not a Pale Lurker dose.
-- Pathogens_Poisons_Curses.txt is the authority for what the venom does.
-
-Ant Acid Glands
-Source: Giant ants
-Unit: 1 full gland (≈ 0.6 kg)
-Border Price: 18 sc
 Uses: Etching steel, corrosive oils
+Notes: Soldiers only. Workers have negligible commercial yield.
+       Merges the old "Vorax Soldier Venom / Acid" and
+       "Ant Acid Glands" entries. One creature, one entry.
 
-Gryphon Talon / Ivory
-Source: Gryphons
-Unit: 1 intact talon (≈ 0.7 kg)
-Border Price: 2 gc 15 sc
-Uses: Daggers, arrowheads, ritual amulets
-Notes: Often illegal without proper writ. Requires padded transport.
-
-Direwolf Fangs
-Source: Direwolves
-Unit: 1 matched pair (≈ 1.2 kg)
-Border Price: 32 sc (1 gc 10 sc for alpha)
-Uses: Dagger blades, arrowheads, warding amulets
-Notes: Must be kept frozen during transport.
+Hill-host chitin and mandibles: light and small. Low yield.
+Volume from a nest only. See Economy_Unveiling_Beasts.txt.
 
 
+==================================================
+3. EARTH-EATER
+Type: Native
+==================================================
 
-False Moon Shard
-Source: False Moon fragments
-Unit: 1 fist-sized crystal (≈ 0.8 kg)
-Border Price: 50–120 sc (300+ sc for large/pure)
-Uses: Alchemical catalysts, minor enchantments
-Notes: Must be stored in lead-lined containers.
+Earth-eater Plate
+Source: Earth-eater, back plate (the old "Chitin Plates" entry)
+Unit: 1 large intact plate (≈ 3 kg)
+Border Price: 20 sc
+Uses: Hardening agents, experimental scale mail
+Notes: Native plate. Grows at the edge, never moulted.
+       Growth rings show age; old plate is thicker.
+
+Earth-eater Mandibles
+Source: Earth-eater (the ground-stag strain's horns sell separately as trophy)
+Unit: 1 matched pair (≈ 0.8 kg)
+Border Price: 12 sc
+Uses: Surgical tools, alchemical foci
+
+
+==================================================
+4. SKY-HORNET
+Type: Native
+==================================================
+
+Sky-hornet Stinger
+Source: Sky-hornet
+Unit: 1 intact stinger with its gland (the old "Mandibles & Stingers" entry)
+Border Price: 12 sc
+Uses: Surgical tools, alchemical foci
+
+
+==================================================
+5. SEA SERPENT
+Type: Native
+Bestiary_Sea_Serpent.txt. The hunt: Brinehouse.txt.
+A Leviathan is a sea serpent past 20 m. Its goods
+are the serpent's goods, at the Leviathan grade.
+==================================================
+
+Serpent scale and ivory are mineral. They do not rot,
+rust, weather, or take the shipworm. That is their value.
+Yield scales with length: a grown serpent is ~10 m and
+~1.1 t; an ancient is 15–20 m and up to ~9 t; a Leviathan
+is 20–40 m and 18–72 t.
 
 Sea Serpent Scale
 Source: Sea serpents
-Unit: 1 large intact scale (≈ 2 kg)
-Border Price: 2 gc 10 sc
-Uses: Rust-impervious armour, alchemical powders
+Unit: 1 intact scale. Peg unbroken.
+Grades:
+  Leviathan 4–8 kg    flank of a Leviathan, 20–40 m    8 gc (20+ gc high-end)
+  Large     ~2 kg     flank of an ancient, 15–20 m     5 gc
+  Common    ~0.4 kg   grown, ~10 m                     20 sc
+  Small     palm      young                            bulk, by the sack
+Property: Mineral and enamel. Iridescent: sea-green, gold, violet.
+          Needs no cure.
+Uses: Rust-impervious scale armour, shield-facing, sea-gear,
+      inlay, jewellery, panelling. Alchemical powders from broken scale.
+      Leviathan grade: shields, ship hull reinforcement.
+Notes: Count is fixed for life, 300–400; size grows with the serpent.
+       A clean kill keeps about half intact. Lifted tail to head;
+       a snapped peg is a broken scale (bulk).
+       Shed scale from the strand is legal and common in small lots.
+       Large grade raised from 2 gc 10 sc to 5 gc: a luxury from the
+       rarest serpent on the coast, priced as one.
+       Common grade 20 sc: the same 50 sc a kilogram as the large.
 
 Sea Serpent Tooth
 Source: Sea serpents
-Unit: 1 large tooth (≈ 1.5 kg)
-Border Price: 1 gc 5 sc
-Uses: Spearheads, warding amulets
-Notes: Keep in brine.
+Unit: 1 tooth
+Grades:
+  Leviathan 4–12 kg   Leviathan   3 gc 15 sc (10 gc high-end)
+  Large     ~1.5 kg   ancient     1 gc 5 sc
+  Common    small     grown       ~5 gc a set (DRAFT)
+Property: Ivory with an enamel cap.
+Uses: Spearheads, warding amulets.
+      Leviathan grade: ritual staves, siege weapons.
+Notes: Keep in brine. Dried raw, it crazes and splits within days.
+       Cured: see Sea Serpent Ivory.
 
-Leviathan Scale
-Source: Leviathans
-Unit: 1 large intact scale (≈ 4 kg)
-Border Price: 8 gc (20+ gc high-end)
-Uses: Shields, ship hull reinforcement
+Sea Serpent Ivory
+Source: Spine, throat-jaw, and teeth, cured
+Unit (raw, in brine): by the kg, 20 sc/kg
+Unit (cured, carved piece): 1.2–4 kg, 2 gc 10 sc – 5 gc
+Property: White going to gold. Cured, harder than living bone.
+          Does not rot, crack, swell, or weather.
+Uses: Weapon shafts and grips, ship fittings below the waterline,
+      amulets, fine carving, furniture of the great houses.
+Notes: Only Brinehouse-cured ivory holds. Raw ivory sold outside
+       the house cracks within a season.
+       Yield: ~50 kg from a grown 10 m; ~400 kg from a 20 m ancient;
+       several tonnes from a Leviathan.
 
-Leviathan Tooth
-Source: Leviathans
-Unit: 1 large tooth (≈ 6 kg)
-Border Price: 3 gc 15 sc (10 gc high-end)
-Uses: Spearheads, ritual staves, siege weapons
+Serpent Hull-Coat
+Source: Slime-coat, rendered fresh with liver-oil
+Unit: 1 cask, enough to coat a small ship's hull below the waterline (DRAFT)
+Border Price: 8 gc a cask. Navies and great merchant houses pay more.
+Property: Keeps weed, barnacle, and shipworm off a hull for a season.
+          A clean hull sails faster and rots slower.
+Uses: Hull treatment. Fleets, fast traders, war galleys.
+Notes: Must be rendered on the ship, within a day of the kill.
+       Slime taken home raw spoils. The rendering is a Brinehouse
+       method, held as close as the ivory cure.
+       Yield: ~2 casks from a grown serpent; ~10 from an ancient (DRAFT).
 
-Sea Serpent / Leviathan Ivory
-Source: Processed teeth and bone
-Unit: 1 large carved piece (1.2–4 kg)
-Border Price: 2 gc 10 sc – 5 gc
-Uses: Weapon shafts, amulets, ritual items
+Serpent Numbing Salve
+Source: Slime-coat, prepared separately from the hull-coat
+Unit: 1 sealed jar (≈ 0.25 kg)
+Border Price: 6 sc (DRAFT). Physicians pay more.
+Property: Numbs skin and flesh where it is laid. Not a sleep-draught.
+Uses: Surgery, tooth-pulling, wound-dressing, a soldier's balm.
+Notes: Effect block to be written in Pathogens_Poisons_Curses.txt.
+       Taken as a by-product of the hull-coat rendering.
+
+Serpent Pearl
+Source: Gut of an old serpent. Swallowed hard things, coated in layers
+        over decades into a dense, smooth stone. The ambergris of the trade.
+Unit: 1 stone, by weight
+Border Price: 5 gc per 100 g (DRAFT). A fist-sized stone is a fortune.
+Property: Dense, smooth, layered; polishes to a deep lustre.
+Uses: Jewellery, regalia, ritual, a lord's gift.
+Notes: Most serpents carry none. Grown serpents rarely; ancients often.
+       Every cut is opened for it. The find that makes a crew rich.
+
+Serpent Gill-Rakers
+Source: Strainer strips in the gill-bellows. The baleen of the trade.
+Unit: 1 sound strip. Up to ~0.6 m from a grown serpent; ~1.2 m from an ancient.
+Border Price: 5 sc a strip (DRAFT)
+Property: Long, springy, holds its shape, does not rot.
+Uses: Stays, springs, crossbow prods, fishing rods, whips, fan-ribs.
+Notes: Dozens to a serpent. Cleaned, dried flat, and bundled.
+
+Serpent Oil
+Source: Liver, and the body rendered on deck
+Unit: 1 cask
+Border Price: align with whale oil when that is priced
+Uses: Lamp-oil, soap stock, leather dressing
+Notes: The liver gives the best oil. The body gives the bulk.
+       The meat is not food; rendering is its only use.
+       The bulk take that pays the crew between the great finds.
+
+Sea-Green
+Source: Blood, reduced. Copper-rich.
+Unit: 1 kg cake of pigment
+Border Price: 15 sc (DRAFT)
+Property: A deep, lasting sea-green.
+Uses: Paint, ink, cloth dye. The colour of serpent-coast cloth.
+Notes: Blood must be caught and reduced on the ship. Diluted
+       or old blood gives a muddy green, sold as low grade.
+
+Fin-Glass
+Source: Dorsal fin membrane, dried on its rays
+Unit: 1 pane (≈ hand-span square from a grown serpent; larger from an ancient)
+Border Price: 4 sc a pane (DRAFT)
+Property: Thin, translucent, tough. Does not rot or yellow.
+Uses: Lantern panes, windows, fan-work.
+Notes: The fin-rays are ivory rods and sell with the ivory.
+
+Eye-Mirror
+Source: The reflective layer behind the eye, lifted and pressed
+Unit: 1 mirror (two to a serpent)
+Border Price: 15 sc each (DRAFT); more from an ancient
+Property: Bright and never tarnishes.
+Uses: Lantern reflectors, signal mirrors, a ship-master's glass.
+
+BY-PRODUCTS (note, not priced)
+Taken off every cut. Sold by the lot to whoever is on the
+strand when the serpent is broken up. Not worth a hunt.
+  Spinal sinew    long cords beside the spine. Bowstrings, lashings.
+  Peg-leather     the hide the scales peg into, already holed.
+                  Armourers' backing for serpent-scale coats.
+  Copper-gall     bile rich in copper salts. Vermin poison;
+                  alchemists' reagent.
+  Egg-strings     drifting roe. Not food. Bait, and a curiosity.
+Price these when Economy_Processed has the matching lines.
+
+Not food. No livestock price.
 
 
---------------------------------------------------
-TROLL OUTPUTS (SURFACE-AREA DERIVED)
---------------------------------------------------
-See full derivation in the model notes below.
+==================================================
+6. SCYLLA
+Type: Native
+Bestiary_Scylla.txt. The hunt: Brinehouse.txt, the reef work.
+==================================================
+
+Scylla plate, beak, beads, and barbs are mineral, like the
+serpent's. They do not rot, rust, or weather. A scylla is
+400–1,200 kg. Yields below are for a ~800 kg adult.
+A scylla is worth about a quarter of a grown serpent.
+
+Scylla Pearl-Plate
+Source: Body plates
+Unit: 1 intact plate (≈ 0.3 kg). 80–120 to a scylla.
+Border Price: 10 sc
+Property: Pale, with a pearl sheen. Mineral. Lighter than serpent scale.
+Uses: Inlay, buttons, combs, lamellar for light sea-armour,
+      lantern-plates, the poor man's serpent scale.
+Notes: Less colour than serpent scale, so less per kilogram.
+       A clean kill keeps most of them.
+
+Scylla Beak
+Source: The beak at the centre of the tentacle-ring
+Unit: 1 beak (1–3 kg)
+Border Price: 1 gc
+Uses: Trophy. Cut down for knife-edges, scrapers, and awls.
+
+Scylla Spar-Beads
+Source: The mineral chain in each tentacle
+Unit: 1 string of fifty, cleaned and matched
+Border Price: 2 sc a string
+Property: Bored by nature, smooth, white to grey.
+Uses: Prayer-strings, counting-frames, jewellery, net-weights.
+Notes: About 30 strings from a scylla.
+
+Scylla Sucker-Hooks
+Source: The barbs on the tentacles
+Unit: 1 hundred, sorted
+Border Price: 5 sc a hundred
+Property: Mineral. Never rusts. Holds its point.
+Uses: Fish-hooks, gaffs, cloth-hooks, fittings.
+Notes: Fishers prize them. About 400 sound from a scylla.
+
+Scylla Hide-Rope
+Source: Tentacle sheath, flayed off the bead-chain and laid
+Unit: by the kg
+Border Price: 54 bc/kg (three times hemp rope)
+Property: Tough, stays supple wet, does not swell.
+Uses: Rigging, mooring-lines, lashings that must hold in the sea.
+Notes: About 20 kg from a scylla.
+
+Scylla Ink
+Source: Ink sac
+Unit: 1 sealed jar, or 1 dried cake
+Border Price: 6 sc
+Property: Black-brown. Does not wash out of cloth or parchment.
+Uses: Scribes' ink, dye, paint.
+Notes: A scylla that inked in the fight gives little.
+       5–10 jars from one that did not.
+
+BY-PRODUCTS (note, not priced)
+  Gas-bladder     floats, water-skins
+  Gill-membrane   tough, thin; patches and bellows-leather
+Price these when Economy_Processed has the matching lines.
+
+Not food. No livestock price.
+
+
+==================================================
+7. TROLLS
+Type: Wonder
+River Troll, Rock Troll
+==================================================
+
+Surface-area derived. See full derivation in the model notes.
 Intact principle applies.
 
 River Troll Hide
@@ -170,6 +382,7 @@ Property: Very durable, thicker, heavier
 Border Price: (update from old patch price; now whole-hide / plate ticket)
 Uses: Heavy armour plating, specialist leather
 Notes: Whole hide or named plate. Belly thinner.
+       The Rock Collector Guild holds the plate. Rock_Collector_Guild.txt.
 
 Troll Bone (intact by type)
 Source: River or Rock Troll
@@ -188,9 +401,47 @@ Uses: Prized trophy, carving, amulet
 Notes: Males only. Not structural.
 
 
----
+==================================================
+8. GRYPHON
+Type: Wonder
+==================================================
 
-Metallurgy of the Unveiling (Veil-Drop / “Valyrian” Steel)
+Gryphon Talon / Ivory
+Source: Gryphons
+Unit: 1 intact talon (≈ 0.7 kg)
+Border Price: 2 gc 15 sc
+Uses: Daggers, arrowheads, ritual amulets
+Notes: Often illegal without proper writ. Requires padded transport.
+       Royal Gryphon is Unveiling (Wonder). Trophy-grade only;
+       see Economy_Unveiling_Beasts.txt rules.
+
+
+==================================================
+9. DIREWOLF
+Type: Natural
+==================================================
+
+Direwolf Fangs
+Source: Direwolves
+Unit: 1 matched pair (≈ 1.2 kg)
+Border Price: 32 sc (1 gc 10 sc for alpha)
+Uses: Dagger blades, arrowheads, warding amulets
+Notes: Must be kept frozen during transport.
+       Natural giant wolf. Sold through the Unveiling trade by custom.
+
+
+==================================================
+10. NOT FROM A CREATURE
+==================================================
+
+False Moon Shard
+Source: False Moon fragments
+Unit: 1 fist-sized crystal (≈ 0.8 kg)
+Border Price: 50–120 sc (300+ sc for large/pure)
+Uses: Alchemical catalysts, minor enchantments
+Notes: Must be stored in lead-lined containers.
+
+Metallurgy of the Unveiling (Veil-Drop / "Valyrian" Steel)
 
 When the False Moon swells low and heavy, comets sometimes blaze across the sky. From these falls come cold, unearthly lumps of metal known as veil-drop.
 
@@ -200,6 +451,9 @@ When the False Moon swells low and heavy, comets sometimes blaze across the sky.
 
 Only specialised crucible forges can work this metal. Fortune-seekers risk their lives on False Moon nights to claim it.
 
-Trade & Black Market
+
+--------------------------------------------------
+TRADE & BLACK MARKET
+--------------------------------------------------
 Primary hubs: border towns, coastal wrecks, ruined crypts, steppe caravans.
 Many of these materials are considered heretical or restricted. False Moon nights increase both potency and danger.

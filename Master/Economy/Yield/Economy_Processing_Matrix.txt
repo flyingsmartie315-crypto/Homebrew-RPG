@@ -96,6 +96,28 @@ Higher skilled 65 bc
 Hazardous skilled 50 bc
 
 
+POISON SITE
+A site where the work itself poisons the worker: fume, dust, or wash.
+Pit, dressing floor, and hearth alike.
+- Cost every hand on the site at Hazardous skilled (50 bc).
+  Diggers, washers, and bellows hands included.
+- Labour days ×1.5. Crews rotate out of the fume and dust,
+  or fall sick. No one works a full stretch.
+- Apply after the tech multipliers.
+This is the cost floor and the market ticket. It is not a promise
+that the hands are paid it, or protected.
+- Free hands who know the work will not stay for less.
+- Hands who cannot leave (debt, bond, sentence, or no other work)
+  may be paid common rates. The gap is paid by the workers in
+  sickness and short lives, not by the buyer.
+- The ticket does not fall. The gap is the owner's profit.
+- A site paying under the floor shows it: sick hands, short tenure,
+  new graves, a steady intake of new hands, unrest.
+Applies to: lead (pit and smelt), silver cupellation (lead fume),
+cinnabar and quicksilver, arsenic minerals (realgar, orpiment),
+and any row or ticket tagged Poison.
+Primary tickets for poison ores already carry the pit cost.
+
 --------------------------------------------------
 MEALS AND MALT
 --------------------------------------------------
@@ -671,6 +693,22 @@ Tech: listed T0 / min T0 / max T1
 Capital: none
 Floor: bottleneck is finding it.
 
+Charcoal
+From: any raw wood (Forestry bulk kg, any species) or firewood —
+      slab, bark-edge, offcut, and remainder left by any wood process
+Input: 5 kg air-dried wood / kg charcoal. Green wood 6–7 kg
+       Tree mass and felling: Economy_Primary_Forestry.txt (TREE MASS, FELLING)
+Labour: Heavier rural common (charcoal burner) × 1 day / 50 kg  [T1]
+        Cut to billets, stack, turf, fire, watch the clamp night and day, draw
+Facility: pitstead clamp (turf-covered stack). T0 is a pit. T3 may run a kiln battery
+Tech: listed T1 / min T0 / max T3
+Waste: fines and half-burnt brands, already inside the 5 kg
+Capital: Kit 10 sc (rakes, riddle, turf-spades, sacks) | Plant cleared pitstead, none | Life —
+Floor: holds where wood is local. Charcoal does not travel well:
+       fragile, light, and a cart fills by volume before weight.
+       Burn it at the wood, carry it to the hearth.
+Not from: Svartwood offcuts (Economy_Finished_Transport.txt).
+
 
 --------------------------------------------------
 METAL LADDER
@@ -682,7 +720,7 @@ Charcoal is the usual fuel. A works may burn other fuel if written.
 Crude Iron
 From: iron ore or bog-iron
 Input: 6 kg ore + 8 kg charcoal / kg bloom  [T1]
-Labour: Hazardous skilled + common × 2 days / 50 kg  [T1]
+Labour: Basic skilled (bloomer) + rural common × 2 days / 50 kg  [T1]
 Facility: bloomery. T3 may concentrate hearths
 Tech: listed T1 / min T1 / max T3
 Waste: slag; most of the ore
@@ -692,8 +730,9 @@ Floor: holds if charcoal is local. Fuel is the limiter.
 Wrought Iron
 From: Crude Iron
 Input: 1.25 kg Crude Iron + 2 kg charcoal / kg
-Labour: Higher skilled (smith) × 1 day / 10 kg  [T1]
-Facility: smithy
+Labour: Basic skilled (forgeman) × 1 day / 10 kg  [T1]
+        Reheat and hammer the bloom to bar. Bloomery crew work, not the smith's
+Facility: bloomery forge or smithy
 Tech: listed T1 / min T1 / max T3
 Waste: 0.20
 Capital: Kit 1 gc | Plant smithy 5–15 gc | Life 20
@@ -702,12 +741,14 @@ Floor: holds.
 Steel
 From: Wrought Iron
 Input: 1.3 kg Wrought Iron + 3 kg charcoal / kg
-Labour: Higher skilled × 2 days / 5 kg  [T2]
-Facility: smithy with the right fire
-Tech: listed T2 / min T1 / max T3
+Labour: Basic skilled (forgeman) × 2 days / 5 kg  [T2]
+        Same crew as the bloom forge. The fire is the difference, not the hands
+Facility: steel hearth — a hotter, forced-draught forge
+          (water-driven or great bellows). This is the T2 step
+Tech: listed T2 / min T2 / max T3
 Waste: 0.20
 Capital: Kit 2 gc | Plant 8–20 gc | Life 20
-Floor: holds at T2. T1 makes a little, slow.
+Floor: holds at T2. A T1 forge cannot hold steel heat for a market lot.
 
 Fine Steel
 From: Steel
@@ -732,15 +773,16 @@ Floor: bottleneck. No T3 substitute.
 Copper
 From: copper ore
 Input: 8 kg ore + 10 kg charcoal / kg  [T1]
-Labour: Hazardous + smith × 2 days / 30 kg
+Labour: Basic skilled (smelter) + rural common × 2 days / 30 kg
 Facility: smelt-hearth
 Tech: listed T1 / min T1 / max T3
 Capital: Plant 15–35 gc
 Floor: holds at a named pit (Askgruv-style).
 
 Tin
-From: tin ore
-Input: 6 kg ore / kg
+From: tin ore (dressed black tin)
+Input: 2 kg dressed ore + 1 kg charcoal / kg
+       Streaming or stamping and washing happens at the pit, inside the ore price
 Labour: as copper
 Facility: smelt-hearth
 Tech: listed T1 / min T1 / max T3
@@ -760,12 +802,13 @@ Floor: 6 sc/kg holds. Matches Steel. Shop ticket stays listed.
 Zinc
 From: calamine ore
 Input: 6 kg calamine + 4 kg charcoal / kg  [T2]
-Labour: Hazardous + founder × 1 day / 15 kg
+Labour: Basic skilled (smelter) + rural common × 1 day / 15 kg
 Facility: closed retort or a knowing hearth. Open roast loses the metal.
 Tech: listed T2 / min T2 / max T3
 Waste: most of the ore
 Capital: Plant 10–25 gc
-Floor: 3 sc/kg. Import if no calamine is written.
+Floor: 1 sc 6 bc/kg holds. The closed retort is the skill gate.
+       Import if no calamine is written.
 
 Brass
 From: Copper + Zinc
@@ -792,17 +835,19 @@ Floor: shop ticket listed ×0.75. Not armour.
 Lead
 From: lead ore
 Input: 5 kg ore / kg
-Labour: hazardous + common × 1 day / 40 kg  [T1]
+Labour: Labour: 2 hands costed at Hazardous skilled × 1 day / 40 kg  [T1]
+Site: POISON. Effective 1.5 days / 40 kg
 Facility: smelt
 Tech: listed T1 / min T1 / max T3
 Capital: Plant 8–20 gc
-Floor: holds. Poison is the site-limit.
+Floor: holds at 20 bc. Poison is the site-limit and the cost.
 
 Silver (refined)
 From: silver ore
 Input: large mass of ore / kg fine
 Labour: Higher skilled × days, not hamlet work  [T3]
 Facility: cupel-works
+Site: POISON. Cupellation drives off lead fume
 Tech: listed T3 / min T2 / max T4
 Capital: Plant 20–60 gc
 Floor: bottleneck. The ore body is the gate.

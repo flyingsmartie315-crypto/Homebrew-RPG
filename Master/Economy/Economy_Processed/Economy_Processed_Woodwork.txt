@@ -144,6 +144,39 @@ Property: The strength is the grown curve.
 Yield note: Rare. Only when the Forestry model or a specific tree produces it.
 
 --------------------------------------------------
+FUEL
+--------------------------------------------------
+Firewood is the waste of every wood process and the bulk remainder
+of every tree. Charcoal is made from it, or from any raw wood.
+Making: Economy_Processing_Matrix.txt (Charcoal).
+
+  Firewood
+  Slab, bark-edge, offcut, short or checked wood, and bulk remainder.
+  Made from any wood process, or bucked from bulk kg.
+  Used for hearth, oven, kiln, and the charcoal clamp.
+  Base: the bulk kg ticket of its species (Forestry). Mixed 0.2 bc per kg
+  Bulk: 400 kg/m³
+  Packing: loose pile
+  Cart load (800 kg) → 13 sc 4 bc
+  Heavy-cart load (1,500 kg) → 25 sc
+  Offcuts from a priced job are not a second timber debit
+  (Economy_Finished_Transport.txt). They leave as firewood.
+
+  Charcoal
+  Wood charred in the clamp. Light, clean, and hot.
+  Made from firewood or any raw wood. 5 kg wood per kg.
+  Used for the bloomery, the smithy, the steel fire, and the crucible works.
+  Base: 1.5 bc per kg
+  Bulk: 230 kg/m³
+  Packing: sacks
+  Cart load (575 kg, full by volume) → 71 sc 11 bc
+  Heavy-cart load (920 kg, full by volume) → 115 sc
+  Barge-load (6,900 kg, full by volume) → 862 sc 6 bc
+  Property: crumbles in carriage. Lose 5–10% as fines per long haul.
+  Hardwood charcoal (oak, beech, birch) is the smith's choice.
+  Softwood charcoal is lighter and burns faster. Same ticket, more of it.
+
+--------------------------------------------------
 PRICES BY SPECIES (DRAFT LINK)
 --------------------------------------------------
 Base prices remain those in the species tickets of

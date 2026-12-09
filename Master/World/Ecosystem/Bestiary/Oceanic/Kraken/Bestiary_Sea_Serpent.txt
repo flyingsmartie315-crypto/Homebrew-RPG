@@ -1,0 +1,163 @@
+# Bestiary_Sea_Serpent
+# Repo: Master/World/Ecosystem/Bestiary/Oceanic/Serpent/Bestiary_Sea_Serpent.txt
+# Entity: not written. Three sheets proposed: Young, Grown, Ancient.
+# Native megafauna. Pattern file: Bestiary_Scylla.txt.
+
+Type: Native
+Domain: Marine
+Biome: Shelf, Gulf, Open sea, Temperate sea, Warm sea, Tropical sea
+
+HSI
+Temperature: 2–5 | Rainfall: 1–5 | Human Density: 0–3 | Flora: 2–5 | Fauna: 3–5 | Topography: 1–4 | Hydrology: 1–4
+
+Fauna 3–5 is the lure. It follows the fish.
+Topography by age: the young keep 1–2, the
+reef and the shelf. The grown keep 2–3. The
+ancient take 3–4, the drop-off and the deep
+wreck. None hold the Abyssal floor.
+Cold sea is poor. Polar sea is a skip.
+
+RHK
+Rarity: 4
+Individual Harm: 6
+Collective Harm: 2
+Knowledge: 5
+  Grown, 10 m. The young are Harm 4.
+  The ancient are Harm 8 and Rarity 1.
+
+Properties
+Length: 5–10 m common. 20 m is the natural ceiling.
+Weight: ~140 kg at 5 m; ~1.1 t at 10 m; ~9 t at 20 m.
+  Weight runs with the cube of length.
+Proportions (from the 20 m ancient; scale by length):
+  Head, snout to gill     ~12%   2.35 m at 20 m
+  Gape, jaw length        ~5%    1.05 m at 20 m
+  Depth, fin included     ~8%    1.55 m at 20 m
+  Width, side to side     ~5%    1.00 m at 20 m
+  Snout to vent           ~45%   9.0 m at 20 m
+  Vent to tail tip        ~55%   11.0 m at 20 m
+  At 10 m: head ~1.2 m, gape ~0.5 m, depth ~0.8 m.
+  At 5 m: head ~0.6 m, gape ~0.25 m, depth ~0.4 m.
+Lifespan: no known end. It grows as long as it lives. A 20 m serpent is older than the hall that tells of it.
+Clutch: drifting egg-strings in open water. Thousands. Few live.
+Maturity: at about 5 m
+Dimorphism: little. Old females run longest.
+Blood: green-black. Smells of copper.
+Breath: water. Truly aquatic. It never needs the surface.
+
+Size by length (Core_Characteristics_Skills.txt §3)
+  5 m        ~140 kg   Size 5
+  7.5 m      ~470 kg   Size 6
+  10 m       ~1.1 t    Size 7
+  12.5–15 m  2–4 t     Size 8
+  20 m       ~9 t      Size 9
+
+Stats
+Entity not written. Proposed:
+  Entity_Sea_Serpent_Young.txt     5–7 m, Size 5–6
+  Entity_Sea_Serpent.txt           grown, 10 m, Size 7
+  Entity_Sea_Serpent_Ancient.txt   20 m, Size 9
+
+Overview
+Sea serpents are native megafauna of the reef, the shelf, and the drop-off. Long, deep-bodied, flattened side to side, with a fin from the crown of the head to the tail, and a coat of enamelled scales that turn green, gold, and violet as the light moves on them. A blunt wedge head and a mouth that runs back past the eye. Most are five to ten metres. A rare few outlive everything that hunts them and keep growing, and those reach twenty. Sailors call them the Unveiling’s worm, or the sea’s own dragon. They are older than both stories. They take seal, shark, the big Terran fish, and the diver or swimmer who comes near the hole. An old one takes a crew out of a small boat. It does not hunt ships.
+
+Anatomy
+Native body. Not a Terran moray made large.
+- Frame: a long spine of ivory, not Terran
+  bone. Dense, white going to gold with age,
+  mineral through and through. Two hundred
+  and more vertebrae, each a block the size
+  of a fist at 5 m and of a man’s chest at
+  20 m. Water carries the weight. That is
+  why it can grow to twenty metres and still
+  turn in its own length.
+- Scales: rhomboid plates in diagonal rows,
+  pegged each into the next. A dark mineral
+  core under a face of enamel. The enamel
+  throws colour: sea-green, gold, and violet
+  as the light shifts, deep blue-black in
+  shadow. A serpent keeps the same count of
+  scales all its life, three to four hundred;
+  they grow with it. Palm-sized on the young.
+  A hand-span and about 0.4 kg on a grown
+  10 m. Forty centimetres and about 2 kg on
+  the flank of an ancient.
+- Why the scales last: mineral and enamel,
+  not horn or leather. Nothing in them rots.
+  They do not rust, crack in sun, or take the
+  shipworm. Salt does not dull them. A scale
+  pulled from a wreck after a century is as
+  bright as the day it was shed.
+- Slime: a coat over the scales that keeps
+  them clean of weed and barnacle. It numbs
+  the hand that holds it. Washed off, it is
+  gone; it does not stain the scale.
+- Teeth: the same ivory as the spine, with
+  an enamel cap. Set in the jaw in rows and
+  shed through life. Alive, the ivory is
+  full of sea. Dried fast, it crazes and
+  splits. Kept in brine and cured slow, it
+  sets and then lasts forever.
+- Head: a blunt wedge. Four tube-nostrils at
+  the snout. It hunts by smell first. Eyes
+  small, a mirror behind them for the murk.
+- Gills: two gill-bellows behind the head,
+  pumped by a muscle wall. The mouth works
+  open and shut all day as it breathes. That
+  is not a threat. It is the breath.
+- Throat-jaw: a second jaw on an ivory rail
+  in the throat. When the front jaw closes,
+  the throat-jaw shoots forward out of the
+  gullet, bites again, and draws the prey
+  back in. What the first jaw holds, the
+  second takes down. A Terran moray has the
+  like. This one is native, and larger.
+- Blood: green-black, closed heart. Copper.
+  The meat and the blood make a man sick.
+
+Signs
+- A hole in the reef, a sea-cave, or a drowned ruin with a head in it, the mouth working slow, open and shut
+- Bones under a ledge: seal, shark, and the odd man
+- Nets torn from below, the catch gone and the floats bitten
+- Divers who do not come up at a known rock
+- A long shape under a skiff at dusk, longer than the skiff
+- Eye-shine in a deep hole when a lamp is lowered
+- Slime on a hull or a mooring-line that numbs the hand
+- A shed scale on the strand, bright as a coin, colours moving in it
+- A shed tooth on the reef floor, gone white and split where it dried
+- Fish gone quiet at a reef that should be loud
+
+Behaviour
+One to a den. The den is a hole the body fits: a reef-cave for the young, a sea-cave or a drowned ruin for the old. The largest live in the drowned works of the first men — sunk harbour-moles, flooded halls, the stone of old dams under the sea. Nothing else on the shelf is big enough to house them.
+
+By day it holds the hole, head out, breathing. It strikes what comes near: a fish, a seal, a hand. At night it leaves the hole and roams the reef by smell. Blood in the water brings it from far off. A gutting-boat and a chum-line are an invitation.
+
+The strike is the head from the hole, then the throat-jaw. It does not chase far. It holds and draws back into the den. A diver taken is pulled into the hole, and the hole is the end of it.
+
+The young are reef-hunters, a peril to swimmers and divers. The grown take seals and men from small boats at the reef edge. The ancient keep to the drop-off and the deep wreck and come up at night. An ancient will put its head over the gunwale of a skiff and take a man out. It will roll a small boat for what falls out. It does not attack a ship.
+
+Not a pack. Two at one reef is a quarrel over a den. Young drift on the egg-strings, settle in the reef, and grow. Most are eaten before five metres.
+
+The False Moon does not stir them as it stirs a dog. Native life is older than the veil. On those nights the fishers panic and the boats sit wrong, and the serpent roams bolder and closer in.
+
+Encounter
+Young, 5–7 m: a swimmer or diver at the reef (Harm 4).
+Grown, 10 m: a small boat at the reef edge, a man in the water (Harm 6).
+Ancient, 20 m: a skiff at night over the drop-off. Harm 8. Rare.
+It fights from the den. Draw it out and it is a long fight; follow it in and it is a short one.
+Blood in the water brings it. Gutting at anchor over a reef is the classic mistake.
+The scales turn a blade and an arrow. A point driven between the rows bites. The gills behind the head are the soft place.
+Scylla is the reef’s other native. Different body, different den. Do not run both on one rock without cause.
+
+Notes
+- Locked name: Sea Serpent. Spoken: the worm, the reef-dragon. Many coast-names. They are this creature.
+- Type Native. In-world belief: Unveiling-born. GM truth: native megafauna, older than the first men. No NPC knows it.
+- Anatomy law: ivory spine, enamelled scales, slime-coat, gill-bellows, throat-jaw. Truly aquatic. It never surfaces to breathe.
+- Material law: serpent scale and serpent ivory are mineral. They do not rot, rust, weather, or take the shipworm. That is the whole of their value. The beauty of the scale is the rest.
+- Size law: weight runs with the cube of length. Read the Size table above. Do not run a 20 m as a 10 m with more Wounds.
+- 20 m is the natural ceiling. Anything longer is a story, or not this creature.
+- Domain is Marine. Land is a skip. Freshwater is a skip. Abyssal fails the depth-line (Topography 1–4).
+- Use oceanic HSI meanings. Do not score them as a land animal.
+- The drowned works of the first men are the ancient’s den. A sunk harbour is a hook.
+- Economy: Economy_Unveiling_Goods.txt. Sea Serpent Scale, Sea Serpent Tooth, Sea Serpent Ivory. The 2 kg “large intact scale” there is an ancient’s flank scale. A grown 10 m gives the common grade. Liver-oil for lamps. Throat-jaw as a trophy. Not food. No livestock price.
+- The hunt: Brinehouse.txt. Cured ivory is their secret, and the reason the trade is theirs.

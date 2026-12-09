@@ -1,6 +1,6 @@
 # Bestiary_Scylla
 
-Type: Unveiling
+Type: Native
 Domain: Marine
 Biome: Strand, Shelf, Gulf, Temperate sea, Warm sea, Tropical sea
 
@@ -16,44 +16,98 @@ Knowledge: 6
 Properties
 Length: body 2–4 m; tentacles 8–12 m
 Weight: 400–1,200 kg
-Lifespan: 20–40 years
+Lifespan: 20–40 years. The plate rings say so.
 Clutch: egg-cluster in a reef-hole or under-stone den
 Maturity: three to five years
 Dimorphism: little. Females hold the den.
+Blood: green-black. Smells of copper.
+Breath: water. Truly aquatic. It never needs the surface.
 
 Stats
 Entity_Scylla.txt
 
 Overview
-Scylla are the smaller Unveiling kin of the kraken, of the shallows and the reef, not of the open deep. One central body, slim barbed tentacles, a faint eye-glow in stirred water. They take a swimmer or a small boat and pull it under. A prepared crew can drive one off with spear and fire. They are a shore-peril, not a navy’s problem.
+Scylla are native megafauna of the shallows and the reef: the giant life of Virath before the first men, still holding the sea where it lost the land. Sailors call them the smaller kin of the kraken, and the Unveiling’s spawn. They are older than both stories. One plated central body, slim barbed tentacles stiffened from within, eyes that shine in stirred water. They never need the surface, and they rumble like far thunder under a hull. They take a swimmer or a small boat and pull it under. A prepared crew can drive one off with spear and fire. They are a shore-peril, not a navy’s problem.
+
+Native megafauna
+The sea kept the giants. The land did not.
+Water carries the weight, so a native body
+can grow large in the sea that would fold
+on land. The first men seeded the shelf
+with Terran fish, seal, and shellfish. On
+land the seeding drove native life to the
+margins. In the sea it fed it. A scylla
+eats Terran seal and cod well. A man who
+eats scylla is sick.
+Use this file as the pattern for native
+sea-giants: the kraken and the Leviathans.
+
+Anatomy
+Native body. Not a Terran octopus made large.
+- Body: a central mass under overlapping
+  plates. The plates are armour, grow at the
+  edge, and are never moulted. Rings give
+  the age. A beak of dark mineral at the
+  centre of the tentacle-ring.
+- Tentacles: slim, not fat-armed. A chain of
+  small mineral spars runs down the core of
+  each, so the limb strikes and holds like a
+  whip with a spine, not a boneless rope.
+  Hooked barbs along the underside.
+- Breath: water. Two gill-bellows inside the
+  plate, pumped by a muscle wall. Water is
+  drawn in under the tentacle-ring and driven
+  out through vents at the rear. The pump
+  never stops. It does not tire for air,
+  and it never surfaces to breathe.
+- Bladder: a gas-bladder under the plate,
+  filled from the blood. It sets the depth
+  the body rides at without a stroke.
+- Voice: muscle drums the bladder. That is
+  the rumble. It carries through a hull and
+  up through a man’s feet.
+- Eyes: a mirror behind the eye throws back
+  light in murk. That is the glow. It is not
+  the veil.
+- Blood: green-black, closed heart. A Terran
+  octopus bleeds blue. This is not one.
 
 Signs
 - A rumble like far thunder under the hull
-- Eye-glow in murk, then the water coming up
+- Fish and seal gone from a landing that should be thick with them
+- Eye-shine in murk, then the water coming up
 - Slim coils on a piling, a keel, or a swimmer
 - Foam and a muffled cry, then a boat that sits too low
 - Ink-cloud in the shallows after a miss
 - Egg-mass in a hole under the reef
+- A shed plate on the strand, ringed like a cut log
+- Green-black slick on the water after a fight. A smell of copper
 
 Behaviour
-One den to a stretch of reef or rock-shelf. The female sits it. She hunts by trailing tentacles into the working water — channel, landing, the lee of a skerry — and by waiting. The rumble comes first. Then the grab. Barbs hold. The body stays low. Prey is fish, seal, man, and anything that floats small. They do not attack a high-sided ship for preference.
+One den to a stretch of reef or rock-shelf. The female sits it. She hunts by trailing tentacles into the working water — channel, landing, the lee of a skerry — and by waiting. She does not need to rise. The rumble comes first. Then the grab. Barbs hold. The body stays low. Prey is fish, seal, man, and anything that floats small. Terran seal and cod are most of the year. They do not attack a high-sided ship for preference.
+
+Time is on her side. A man in her water has one breath. She has the whole sea. She drags down and holds, and waits for the struggle to stop. A crew that wants her body must bring it up to them: cut the coil, haul on the line, or wait for her to rise for the next grab.
 
 They are not a pack. Two on one reef is a disputed den or a mother and almost-grown young. The young leave. Most die on the next shelf.
 
-They do not come ashore to walk. Strand is the intertidal hunt, not a land-beast’s road. Fire hurts them. Spear in the mass ends it; a severed limb is not a kill. Ink is for the escape.
+They do not come ashore to walk. Strand is the intertidal hunt, not a land-beast’s road. Fire hurts them, where the body comes near the surface. Spear in the mass ends it; a severed limb is not a kill. Ink is for the escape.
 
-False Moon puts the glow up and the hunt closer in to the boats. It does not breed a second bird on the same rock.
+The False Moon does not stir them as it stirs a dog. Native life is older than the veil. On those nights the boats sit wrong and the fishers panic, and the scylla hunts bolder and closer in. The eye-shine is the same.
 
 Encounter
 One. A small boat or a swimmer is the usual take (Harm 5).
 A landing-party in the water is worse ground than a deck.
 Target the body. Limbs grow back slowly; they do not make two scylla.
+It never has to surface. The body comes near only to grab. That is the moment for the spear.
 Kraken is a different file and a different depth. Do not run a scylla as a ship-killer.
 
 Notes
 - Locked name: Scylla. One body, slim tentacles. Not a ring of heads.
+- Type Native. In-world belief: Unveiling-born, kraken-kin. GM truth: native megafauna, older than the first men. No NPC knows it.
+- Anatomy law: plate as armour, no moult, spar-cored tentacles, gill-bellows, gas-bladder. Truly aquatic. It never surfaces to breathe. The rumble is the sign.
+- Pattern file for native sea-giants: the kraken and the Leviathans. Whether a Leviathan breathes air is for its own file. The scylla does not.
 - Domain is Marine. Land is a skip. Freshwater is a skip. Open sea and Abyssal fail the depth-line (Topography 0–2).
 - Use oceanic HSI meanings. Do not score them as a land animal.
 - Cold sea and Polar sea are poor. Warm reef and temperate shelf are home.
-- Economy: small-scale trophy — light scale, tooth, hide-rope, ink, sucker-hooks. Not a stall-common. No livestock price.
+- Economy: small-scale trophy — plate-scale, beak, hide-rope, ink, sucker-hooks. Not a stall-common. No livestock price. The meat makes a man sick.
 - Kraken is Bestiary_Kraken when that file exists. Same family, not the same encounter.

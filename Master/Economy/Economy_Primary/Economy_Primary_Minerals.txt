@@ -7,27 +7,29 @@
 Minerals
 
   Iron Ore
-  Base: 8 bc per kg
+  Base: 1.5 bc per kg
   Bulk: 2,200 kg/m³
   Packing: loose pile
-  Cart load (800 kg) → 533 sc 4 bc
-  Heavy-cart load (1,500 kg) → 1,000 sc
+  Cart load (800 kg) → 100 sc
+  Heavy-cart load (1,500 kg) → 187 sc 6 bc
 
   Bog Iron
-  Base: 5 bc per kg
+  Base: 0.5 bc per kg
   Bulk: 1,800 kg/m³
   Packing: loose pile
-  Cart load (800 kg) → 333 sc 4 bc
-  Heavy-cart load (1,500 kg) → 625 sc
+  Cart load (800 kg) → 33 sc 4 bc
+  Heavy-cart load (1,500 kg) → 62 sc 6 bc
 
   Copper Ore
-  Base: 14 bc per kg
+  Base: 2.5 bc per kg
   Bulk: 2,200 kg/m³
   Packing: loose pile
-  Cart load (800 kg) → 933 sc 4 bc
-  Heavy-cart load (1,500 kg) → 1,750 sc
+  Cart load (800 kg) → 166 sc 8 bc
+  Heavy-cart load (1,500 kg) → 312 sc 6 bc
 
   Tin Ore
+  Dressed black tin: washed and picked at the stream or the stamps.
+  About two parts ore to one part metal.
   Base: 1 sc 2 bc per kg
   Bulk: 2,400 kg/m³
   Packing: sack / chest
@@ -36,19 +38,21 @@ Minerals
 
   Calamine / Zinc Ore
   The stone brass is made from. Not a dye.
-  Scarcer than copper ore. Not as dear as tin.
-  Base: 10 bc per kg
+  Shallow-dug and cheap where it outcrops. Not found everywhere.
+  Base: 0.5 bc per kg
   Bulk: 2,000 kg/m³
   Packing: sack
-  Sack (25 kg) → 20 sc 10 bc
-  Cart load (800 kg) → 666 sc 8 bc
+  Sack (25 kg) → 1 sc 1 bc
+  Cart load (800 kg) → 33 sc 4 bc
 
   Lead Ore
-  Base: 7 bc per kg
+  Poison site. Poison site. Priced at the poison-site floor, whatever the pit pays
+  (Economy_Processing_Matrix.txt, POISON SITE).
+  Base: 2.5 bc per kg
   Bulk: 2,800 kg/m³
   Packing: loose pile
-  Cart load (800 kg) → 466 sc 8 bc
-  Heavy-cart load (1,500 kg) → 875 sc
+  Cart load (800 kg) → 166 sc 8 bc
+  Heavy-cart load (1,500 kg) → 312 sc 6 bc
 
   Silver Ore
   Base: 1 sc 5 bc per kg
@@ -63,11 +67,13 @@ Minerals
   Small sack (5 kg) → 30 sc
 
   Coal
-  Base: 3 bc per kg
+  Base: 0.3 bc per kg
   Bulk: 800 kg/m³
   Packing: loose pile
-  Cart load (800 kg) → 200 sc
-  Heavy-cart load (1,500 kg) → 375 sc
+  Cart load (800 kg) → 20 sc
+  Heavy-cart load (1,500 kg) → 37 sc 6 bc
+  Property: sulphur spoils iron. Not for the bloomery or the steel fire.
+  Forge reheats, lime, brewing, and hearth only.
 
   Sulphur
   Base: 1 sc per kg

@@ -78,7 +78,7 @@ Crew: 1
 Terrain: paving or dry packed yard. Fails on marsh (Hydrology 4+).
 Base price: 18 sc
 Note: Household chore tool. Not a transit asset.
-Floor: 153 bc material + 62 bc labour = 215 bc.
+Floor: 133 bc material + 62 bc labour = 195 bc.
 
 Hand-Cart
 Type: Two-wheel hand cart
@@ -100,7 +100,7 @@ Crew: 1-2
 Terrain: town lane. Half overland speed if muddy.
 Base price: 2 gc 19 sc
 Note: Urban porter cart. No draft stock.
-Floor: 564 bc material + 146 bc labour = 710 bc. Iron alone is 400 bc.
+Floor: 484 bc material + 146 bc labour = 630 bc. Iron alone is 320 bc.
 
 
 --------------------------------------------------
@@ -133,7 +133,7 @@ Draft: 1 horse, 2 mules, or a pair of oxen
 Terrain: high-road and field. Dished wheels required for rut country.
 Base price: 11 gc
 Note: Rural backbone. Undished wheels fail in a deep rut.
-Floor: wood and ash 535 bc, iron 1,500, leather 120, tar 16, labour 564.
+Floor: wood and ash 535 bc, iron 1,200, leather 120, tar 16, labour 564.
        Sum 2,735 bc = 11 gc 7 sc 7 bc. Ticket 11 gc.
 
 Heavy-Four-Wain
@@ -165,7 +165,7 @@ Draft: 4-6 horses or 6-8 oxen
 Terrain: high-road. Wide lock. -10 Agility in a mountain choke.
 Base price: 33 gc
 Note: Merchant high-road freighter. Iron strakes are the capital.
-Floor: about 33 gc.
+Floor: about 30 gc.
 
 Grand-Siege-Tumbrel
 Type: Monumental ox-drawn block wagon
@@ -196,7 +196,7 @@ Draft: 12-20 oxen
 Terrain: crawl. Hampered overland (~0.5 mile / hour).
 Base price: 93 gc
 Note: Moves stone, masts, or counterweights. Strips village oxen to hitch.
-Floor: about 93 gc. Commissioned already.
+Floor: about 85 gc 10 sc. Commissioned already.
 
 
 --------------------------------------------------
@@ -217,7 +217,7 @@ They are not oak planks.
 Seams use Tar at 8 bc/kg.
 Masts and yards use Pine spar / pole blanks at 1.2 bc/kg unless named otherwise.
 
-Pine plank 1 bc/kg. Oak plank 2.6 bc/kg. Wrought iron 50 bc/kg.
+Pine plank 1 bc/kg. Oak plank 2.6 bc/kg. Wrought iron 40 bc/kg.
 Rope 18 bc/kg. Canvas 16 bc/kg.
 
 Svartwood is a grade, not one heavy timber.
@@ -272,7 +272,7 @@ Crew: 1
 Waters: lake-strand, quiet burn. Halves yards at Hydrology 3+.
 Base price: 2 gc 18 sc
 Note: One-manned rowboat. Lake-strand netters and short ferrying.
-Floor: timber and oars 222 bc, iron 250, rope 36, tar 24, labour 158.
+Floor: timber and oars 222 bc, iron 200, rope 36, tar 24, labour 158.
        Sum 690 bc. Ticket sits on that floor.
 
 Zille-Flat
@@ -298,7 +298,7 @@ Crew: 2-4
 Waters: lake basin, sandbar-safe. Capsizes at Hydrology 4+.
 Base price: 20 gc
 Note: Flat-bottomed punt or pram. No compass-knees. T1 hull.
-Floor: about 19 gc 16 sc. Ticket rounded to 20 gc.
+Floor: about 17 gc 19 sc. Ticket held at 20 gc.
 
 Kalak-Barge
 Type: Standard river box-barge
@@ -364,7 +364,7 @@ Crew: 15-25
 Waters: littoral and known sea-lanes. Can beach on a strand.
 Base price: 535 gc
 Note: Deep-hulled stock cog. Knees and spars are not "more oak plank."
-Floor: about 533 gc. Ticket 535 gc munitions.
+Floor: about 495 gc 10 sc. Ticket 535 gc munitions.
 Commissioned cog: apply the water premium.
 
 Caravela

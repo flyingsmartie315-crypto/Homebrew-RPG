@@ -108,6 +108,9 @@ Defined as any trade or profession that requires years of apprenticeship, specia
 
 Basic Skilled Trades (22–40 bc):
 - Leatherworker / tanner
+- Bloomer / iron smelter
+- Forgeman / bloom hammerman
+- Smelter (copper, tin, zinc)
 - Miller
 - Carpenter
 - Baker

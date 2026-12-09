@@ -1,0 +1,567 @@
+# Brinehouse_Guild.txt
+# The serpent hunt. Practice, not a bestiary essay.
+# Quarry: Bestiary_Sea_Serpent.txt, Bestiary_Scylla.txt
+# Goods: Economy_Unveiling_Goods.txt, section 5
+# Sister practice: Rock_Collector_Guild.txt
+# DRAFT. Coast, charter, founding, and rivals are not written.
+ 
+--------------------------------------------------
+0. WHAT THIS IS
+--------------------------------------------------
+ 
+The Brinehouse takes scale and ivory off sea serpents,
+and plate, bead, and hook off the scylla.
+Spoken: the wormers, the scalemen. A crew is a
+worm-crew. A ship is a wormer.
+The name is the cure. Serpent ivory dies if it dries
+raw. The house keeps it in brine from the first cut
+to the finished piece. That is the secret, and the
+reason the trade is theirs.
+ 
+A hunt draws the serpent out of its den, irons it in
+open water, drags it tired, and kills it at the rail.
+The den is never fought. A serpent that reaches its
+hole is a lost line.
+ 
+The house works by four rules. They are why it is
+still in business:
+  The crew sails for a lay, not a wage.     Section 3.
+  The lay follows the danger and the skill. Section 3.
+  The fleet is as small as the quarry allows. Section 2.
+  A voyage takes more than one serpent.     Sections 4, 10.
+  Serpent goods are sold as luxuries.       Section 14.
+ 
+A swimmer taken at a reef is not this file.
+ 
+--------------------------------------------------
+1. QUARRY
+--------------------------------------------------
+ 
+Grown serpents, about 10 m and 1.1 t. Size 7.
+The season's work. A voyage takes two or three.
+ 
+An ancient, 15–20 m and up to 9 t. Size 9.
+A fortune and a fleet. Section 10.
+ 
+A Leviathan, past 20 m. Not hunted. Section 11.
+ 
+The scylla, 400–1,200 kg, on the reef shelf.
+The reef work. Taken on the same coast as the
+serpents, by the boats, in the slack days.
+Section 16.
+ 
+Whales are Terran, and other men's. Section 17.
+ 
+The young, under 7 m, are not worth the irons.
+Their scales are palm-sized and their ivory is thin.
+ 
+Found by the reef that has gone quiet, the head in
+the hole by day, the torn nets, the shed scale on
+the strand. A diver or a look-glass from a still
+boat marks the den. Then the house waits for night.
+ 
+--------------------------------------------------
+2. CREW AND HULLS
+--------------------------------------------------
+ 
+The fleet is as small as the quarry allows.
+Every extra hand is a mouth and a share.
+ 
+Season voyage (grown serpents)
+  One ship. A high-sided cog. Serpents do not take
+  a ship. A windlass at the waist, a hold of brine
+  casks, a lance-rail, try-pots for the rendering.
+  Two chase boats. Light, six oars, a bow-iron each.
+  Thirty hands. Twenty is the foolhardy minimum.
+ 
+Ancient voyage
+  Two ships. Four chase boats. Sixty hands.
+  No more. A third ship is a third mouth to feed
+  and no more serpent to cut.
+ 
+Stations are offices, not ranks. Lays follow them.
+ 
+  Season voyage, thirty
+    1 master          calls the phases
+    2 iron-men        the bow of each chase boat
+    2 lancers         at the rail, at the head
+    2 flensers        the lift, the cask
+    12 boat-oars      six to a chase boat
+    11 hands          drogues, windlass, try-pots, ship
+  Ancient voyage, sixty
+    2 masters
+    1 barber-surgeon
+    4 iron-men, 4 lancers, 4 flensers
+    24 boat-oars
+    21 hands
+ 
+--------------------------------------------------
+3. THE LAY
+--------------------------------------------------
+ 
+No man on a Brinehouse ship draws a day wage.
+He sails for a lay: a share of what the voyage
+brings home.
+ 
+The pool
+  Half the landing value goes to the crew.
+  Landing value is the raw stall price of every
+  good in the hold on the day the ship comes in,
+  at the house's book (Economy_Unveiling_Goods.txt).
+  Half is the house's.
+  The house pays for the ships, the boats, the
+  gear, and the food. A man owes nothing but
+  his work. An empty voyage pays him nothing,
+  and he has eaten.
+ 
+The cure is the house's
+  The lay is paid on raw ivory. Cured ivory sells
+  for more, months later. That margin is the
+  house's alone. It helps carry an empty voyage.
+ 
+Parts follow the danger and the skill
+  A hand on the ship is paid as a sailor in a
+  good year. The man in the boat, at the head,
+  or with the iron is paid for where he stands.
+ 
+  Hand              1 part     Ship-work. Windlass, drogues, try-pots.
+  Boat-oar          1½ parts   In the chase boat. Rolled boats drown oars.
+  Flenser           2 parts    Skill. A bad lift is a broken scale.
+  Barber-surgeon    2½ parts   Skill. Paid whether or not he is busy.
+  Iron-man          3 parts    Danger and skill. First to the serpent.
+  Lancer            3 parts    Danger. Last to the serpent, at the head.
+  Master            4 parts    The voyage, the call, the blame.
+ 
+  Season voyage: 49 parts. Ancient voyage: 99½ parts.
+ 
+  A man moves up by standing where the danger is.
+  A hand who takes an oar when a boat-oar is lost
+  draws the oar's lay from that day.
+ 
+The finder's tenth
+  The man who cuts a serpent pearl from the gut
+  takes a tenth of its book value on top of his
+  lay. Every hand works the gut. That is why men
+  sign.
+ 
+Losses
+  A dead man's lay is paid to his house at landing,
+  at the station he died in.
+  A man lost before the first serpent is iron is
+  paid nothing. The house does not write that down.
+  The crews do.
+ 
+--------------------------------------------------
+4. THE SEASON VOYAGE
+--------------------------------------------------
+ 
+One serpent does not pay a ship. The house does not
+sail for one.
+ 
+A season voyage works a coast, not a reef. Thirty
+days. The ship marks dens along a run of reef and
+skerry, works one den a night or two, cuts on a
+strand camp, and moves on. The brine casks fill as
+it goes. It comes home when the casks are full, the
+salt is gone, or the season turns.
+ 
+The boats work scylla on the same reefs in the
+days between serpents. Section 16. A scylla does
+not make a voyage. It fills the casks and the lay.
+ 
+Two serpents is a fair voyage. Three is a good one.
+One is a poor one and the hands say so. None is a
+voyage the house writes off and the hands go hungry.
+ 
+--------------------------------------------------
+5. GEAR
+--------------------------------------------------
+ 
+  Chum
+    Blood, gut, and fish-offal in casks.
+    The serpent hunts by smell.
+  Bait-trace
+    A pig on chain, a gang of iron hooks.
+    Chain because the teeth cut hemp.
+  Toggle-irons
+    Narrow heads that turn under a scale once in.
+    Thrown between the rows. A head that hits
+    the enamel skids.
+  Drogue lines
+    Heavy hemp from the iron to a raft of three
+    sealed barrels. The barrels fight it down.
+  Long lances
+    From the rail. Behind the head, into the gills.
+  Tarred gloves and sleeves
+    The slime numbs a bare hand.
+  Brine casks and salt
+    Filled before the first iron is thrown.
+  Flensing irons
+    Pin-pullers and wide flat blades. Not cleavers.
+  Try-pots and fuel
+    For the oil and the hull-coat. On deck or on
+    the strand.
+ 
+The house owns the ships, the boats, the pots, the
+chain, and the lances. Irons, line, barrels, bait,
+chum, salt, and casks are spent each voyage.
+ 
+--------------------------------------------------
+6. GROUND
+--------------------------------------------------
+ 
+Open water over the reef edge, well off the den.
+The ship anchors downwind of the den and lays the
+chum to drift away from it. The serpent follows
+the blood out, away from its hole. The further
+from the den the iron goes in, the better the
+odds.
+Gutting at anchor over a reef is the fisher's
+death. Here it is the method.
+ 
+--------------------------------------------------
+7. THE IRON AND THE DRAG
+--------------------------------------------------
+ 
+The serpent takes the bait at night. The chain holds.
+The chase boats close from both sides. The iron-men
+throw for the flank, between the rows. Two irons in
+is the hold. One is a hope.
+Each iron runs to a drogue. The boats back off and
+let the barrels do the work.
+ 
+The throat-jaw takes what comes near the head.
+No boat closes on the head until the lance.
+ 
+It never needs air. It does not tire for breath
+the way a whale does. It tires from the barrels.
+It runs for the den. The boats turn it with more
+drogues and with the chum. A serpent that reaches
+the reef wedges into the first hole it finds, and
+the lines are cut.
+A grown serpent drags for hours.
+ 
+--------------------------------------------------
+8. THE HAUL AND THE LANCE
+--------------------------------------------------
+ 
+Lines to the windlass. The serpent is drawn to the
+rail, head-first, the drogues still on.
+The lancers go in behind the head, into the gills.
+Two or three strokes. Then it is done.
+Lancing before it is tired is a broken rail and
+a man in the water.
+ 
+--------------------------------------------------
+9. THE CUT
+--------------------------------------------------
+ 
+On deck if it fits; on a strand if not.
+ 
+Scales
+  Pegged each into the next in diagonal rows.
+  They come off tail to head, pin by pin, the way
+  the pegs give. Lifted the wrong way, the peg
+  snaps and the scale is a broken scale.
+  Slime is scraped first, for the try-pots.
+Slime
+  Rendered with liver-oil the same day: the
+  hull-coat, and the salve off the same pot.
+  Slime taken home raw spoils.
+Ivory
+  Teeth, throat-jaw, spine, and fin-rays. Out of
+  the flesh and into brine the same hour.
+The gut
+  Opened by every hand for the pearl.
+Blood
+  Caught and reduced for the sea-green.
+Oil
+  The liver first. The body after, in the pots.
+Rakers, fin-glass, eyes
+  Lifted, dried flat, wrapped.
+Meat
+  Over the side once it is rendered. It sickens a man.
+ 
+--------------------------------------------------
+10. AN ANCIENT
+--------------------------------------------------
+ 
+Fifteen to twenty metres. Up to nine tonnes.
+Two ships, four boats, sixty hands, forty days.
+The fleet works grown serpents on the coast while it
+looks for the ancient. One or two grown is the usual
+by-catch. The ancient is the reason; the grown pay
+for the looking.
+ 
+Ironed, it can drag a chase boat under and roll it.
+It can pull a ship onto the reef. One boat lost is
+the expected cost. Most voyages that go for one come
+home with nothing, and the hands eat their lay.
+ 
+One taken is the best year a house will see.
+An iron-man or a lancer on that voyage draws a
+master-craftsman's year in forty days. Section 13.
+ 
+--------------------------------------------------
+11. A LEVIATHAN
+--------------------------------------------------
+ 
+Past twenty metres, up to forty. Up to seventy
+tonnes. The house does not hunt one. There is no
+iron, line, or drogue that holds it, and no hull
+that is not a toy beside it.
+ 
+A dead one is the house's whole fortune. One that
+dies of age and comes ashore, or floats, is broken
+up where it lies. The house sends every ship and
+every hand it has, and pays them on a lay as for
+a voyage. Leviathan-grade scale and teeth are on
+the book (Economy_Unveiling_Goods.txt). The ivory
+is tonnes.
+A coast that finds one first will claim it. Houses
+and lords have fought over a carcass on the strand.
+ 
+--------------------------------------------------
+12. THE CURE
+--------------------------------------------------
+ 
+The house secret. Not written in full here.
+Raw ivory sits months in a run of brines, each
+weaker than the last, then dries slow in dark
+sheds for a season. Cured, it is white going to
+gold, harder than when it lived, and it lasts:
+no rot, no crack, no weather.
+Raw ivory sold outside the house cracks in the
+buyer's hands. Only Brinehouse ivory is sold as
+serpent ivory.
+The hull-coat rendering is the second secret.
+It is kept as close.
+ 
+--------------------------------------------------
+13. VOYAGES, COSTED
+--------------------------------------------------
+ 
+DRAFT. Prices from Economy_Unveiling_Goods.txt.
+1 gc = 20 sc = 240 bc.
+Reference: a sailor's wage is 35–65 bc a day,
+Common 50 (Economy_Labour.txt, Skilled Hazardous).
+An elite huntsman is 90–140 bc.
+ 
+Book, per serpent
+  Scylla, ~800 kg: raw landing about 62 gc.
+    Pearl-plate 100 × 10 sc 50. Beak 1. Spar-beads
+    30 strings 3. Sucker-hooks 400, 1. Hide-rope
+    20 kg 4. Ink 8 jars 4. No cure.
+    Spent gear about 5 gc. Most of the rest is the
+    pool and the house's half.
+  Grown, 10 m: raw landing about 268 gc.
+    Scale 175 × 20 sc 175. Ivory 50 kg raw 50.
+    Hull-coat 2 casks 16. Teeth 5. Rakers 5.
+    Oil 90 kg 5. Salve, pigment, fin-glass,
+    mirrors, by-products 10. Pearl, expected, 3.
+    The cure adds about 22 gc to the house.
+  Ancient, 20 m: raw landing about 1,460 gc.
+    Scale 175 × 5 gc 875. Ivory 340 kg raw 340.
+    Teeth 40 × 1 gc 5 sc 50. Hull-coat 10 casks 80.
+    Oil 720 kg 36. Pearl, expected, 25.
+    Rakers, salve, pigment, fin-glass, mirrors,
+    by-products 55.
+    The cure adds about 150 gc to the house.
+ 
+House costs (carried out of the house's half)
+  Provisions   8 bc a man a day. Ship stores.
+  Spent gear   10 gc a voyage, 25 gc a serpent (season);
+               134 gc, and 25 a grown serpent (ancient voyage)
+  Hull wear    10% of hull value a year, by the day.
+               Cog 535 gc. Chase boat about 8 gc.
+  Boats lost   one chase boat on an ancient voyage.
+ 
+Season voyage. 30 hands, 30 days, 1 ship, 2 boats. 49 parts.
+  Serpents  Raw   Pool  Hand     Oar      Iron/Lance  Master   House net
+                        bc/day   bc/day   bc/day      bc/day
+  0         0     0     0        0        0           0        −45
+  1         268   134   22       33       66          88       +86
+  2         536   268   44       66       131         175      +217
+  3         804   402   66       99       197         263      +348
+  House net includes the cure margin.
+  Each scylla taken adds about 62 gc raw: 31 to
+  the pool (a hand about 5 bc a day more over the
+  voyage), and about 26 to the house after gear.
+ 
+Ancient voyage. 60 hands, 40 days, 2 ships, 4 boats. 99½ parts.
+  Take               Raw    Pool  Hand  Oar  Iron/Lance  House net
+  Ancient            1,460  730   44    66   132         +646
+  Ancient + 1 grown  1,728  864   52    78   156         +777
+  Ancient + 2 grown  1,996  998   60    90   181         +908
+  Nothing                   0     0     0    0           −234
+  Before the finder's tenth.
+ 
+Read it this way
+  A hand earns a sailor's wage on a fair voyage
+  and better on a good one. On a poor one, less.
+  An oar earns better than any sailor.
+  An iron-man or a lancer earns an elite huntsman's
+  rate on a fair voyage, and more on a good one.
+  That is the price of the first iron and the lance.
+  The house lives on the season voyages and the cure.
+  An ancient pays for a new ship and a hard winter.
+  A Leviathan on the strand pays for everything.
+ 
+Not costed: the dead, the months of the cure, the
+house's sheds and brines, tolls, and the lord's cut.
+ 
+--------------------------------------------------
+14. THE MONOPOLY
+--------------------------------------------------
+ 
+Scale may be sold. It needs no cure, and an honest
+fisher who finds a shed scale on the strand may sell
+it. Many do. That is not a breach.
+Serpent goods are sold as luxuries. The house holds
+ancient scale back and lets it out slowly, to
+armourers and great houses on its list, at the
+book's 5 gc or better. Common scale holds the same
+price by weight. The hull-coat goes to fleets that
+pay for it. The house does not flood the stall.
+Ivory and the hull-coat may not be sold outside the
+house. Without the cure, ivory is worthless in a
+season. Without the rendering, slime is rot.
+A crew that irons a serpent without the house has
+scale to sell, ivory that will crack, and slime that
+will stink.
+A brine-man who teaches the cure or the rendering
+is no longer of the house, and often no longer
+anything.
+ 
+--------------------------------------------------
+15. WHAT THE MATERIALS ARE FOR
+--------------------------------------------------
+ 
+Scale
+  Scale armour that never rusts. Sea-gear.
+  Shield-facing. Inlay, jewellery, and the
+  great houses' panelling. The colour is half
+  the price of the best pieces.
+Ivory
+  Weapon shafts and grips that do not rot or
+  swell. Ship fittings below the waterline:
+  pins, sheaves, rudder-bearings. Amulets.
+  Fine carving. A lord's chair.
+Hull-coat
+  The fleets. A clean hull is a fast hull.
+Both scale and ivory
+  Anything meant to last at sea or in the weather.
+  That is why the house exists.
+ 
+Not written: the coast, the founding, the charter,
+the house's sheds, and its rivals.
+ 
+--------------------------------------------------
+16. THE REEF WORK: SCYLLA
+--------------------------------------------------
+ 
+Quarry
+  A scylla on her den. 400–1,200 kg. Body 2–4 m,
+  eight barbed arms of 8–12 m. The female sits the
+  den on the shelf, in shallow water, and does not
+  leave it far. That is why she can be taken from
+  a boat.
+  Bestiary_Scylla.txt.
+ 
+Crew
+  One chase boat and the boats' crews of a wormer,
+  working from the ship at anchor. Twelve hands.
+  The lay is the voyage's lay. Stations as the
+  serpent: iron-man, lancer, oars.
+ 
+Ground
+  The ebb. At low water the den-shelf is a fathom
+  or two. The boats work at slack low tide, by day,
+  in clear water. Night work on a scylla is a lost
+  boat.
+ 
+The net-wall
+  Stakes and a weighted net across the seaward side
+  of the den-shelf, laid at the ebb. It does not
+  hold her. It turns her back from deep water when
+  she runs.
+ 
+The bait and the arm
+  A carcass on chain, worked over the den. She sends
+  an arm. Then two. The arms are not the kill: a cut
+  arm is a lost arm and a scylla still on her den.
+  The boat lets the arms take the bait and draws the
+  chain in, slow, to bring the body up off the den.
+ 
+The iron and the lance
+  When the body comes up to the bait, the iron-man
+  throws for the body, under the edge of the plate.
+  The line goes to the ship's windlass, not to a
+  drogue: there is no open water to tire her in.
+  She is hauled from the den, arms on the boat, the
+  barbs in the gunwale. The lancer goes for the body
+  between the plates, behind the beak.
+ 
+The ink
+  A missed iron is a cloud. The boat backs off and
+  waits for clear water. A scylla that has inked
+  will ink again. Ink in the fight is ink not in
+  the jar.
+ 
+The cut
+  On the ship or on the strand. Plates lifted. Beak
+  out. Arms flayed: the hide sheath for rope, the
+  bead-chain cleaned and strung, the hooks sorted by
+  the hundred. The ink sac whole into a jar. No
+  brine, no cure. The meat over the side.
+ 
+What it is to the house
+  A scylla is not a serpent. It is about a quarter
+  of a grown serpent's worth. It is reef work for the
+  slack days, close to the ship, in daylight, with
+  fewer men at risk. A season voyage that takes two
+  serpents and three scylla is a good voyage.
+  Scylla goods need no cure and no secret. Fishers
+  and coast-crews take scylla too. The house does
+  not claim the scylla. It claims the coast it is
+  working that season.
+ 
+--------------------------------------------------
+17. WHALES AND THE OTHER HOUSES
+--------------------------------------------------
+ 
+Whales are Terran, seeded with the rest of the sea.
+Oil, baleen, bone, ambergris (Economy_Livestock.txt,
+Whale). The house has the ships, the irons, and the
+crews to take them, and on some coasts it does.
+ 
+Other men got there first. Whaling crews and whaling
+guilds hold whale coasts by charter, by custom, or by
+force. What the house may do depends on the coast:
+ 
+  A coast with no whaling guild
+    Wormers take whales as a season's by-catch.
+    The lay counts the whale like any other take.
+  A coast with a chartered whaling guild
+    Wormers do not iron a whale. A whale taken there
+    is poaching under the charter. The guild seizes
+    the oil if it can and the ship if it can't.
+  A coast held by custom, not charter
+    Contested. Wormers take whales and the local
+    crews call it theft. Nets cut, irons cut loose,
+    a ship's boat burned at the strand. Lords pick
+    a side for a price.
+  A coast where the whalers want serpent
+    The reverse. Whaling crews iron serpents. They
+    can sell the scale. They cannot cure the ivory
+    or render the hull-coat. The house buys their
+    raw ivory cheap before it cracks, or lets it
+    crack.
+ 
+The house's line: serpent and scylla are the trade.
+A whale is opportunity. A war with a whaling guild
+is a bad season. Which coast is which is set in
+each Local Region file.
+ 
+Not written: the whaling guilds, their charters, and
+whale prices after rendering.

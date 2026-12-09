@@ -23,11 +23,11 @@ Carts always fill by weight.
   Hammered, usable iron.
   Made from crude iron by smith’s labour.
   Used for tools, fittings, and common arms.
-  Base: 50 bc per kg
-  Single ingot (1 kg) → 4 sc 2 bc
-  Ingot lot (50 kg) → 208 sc 4 bc
-  Cart load (800 kg) → 3,333 sc 4 bc
-  Heavy-cart load (1,500 kg) → 6,250 sc
+  Base: 40 bc per kg
+  Single ingot (1 kg) → 3 sc 4 bc
+  Ingot lot (50 kg) → 166 sc 8 bc
+  Cart load (800 kg) → 2,666 sc 8 bc
+  Heavy-cart load (1,500 kg) → 5,000 sc
 
   Steel
   Hardened, refined iron.
@@ -43,10 +43,10 @@ Carts always fill by weight.
   Clean, even steel for the best common work.
   Made from steel by specialist smiths.
   Used for fine blades and precision tools.
-  Base: 12 sc per kg
-  Single ingot (1 kg) → 12 sc
-  Ingot lot (30 kg) → 360 sc
-  Cart load (800 kg) → 9,600 sc
+  Base: 13 sc per kg
+  Single ingot (1 kg) → 13 sc
+  Ingot lot (30 kg) → 390 sc
+  Cart load (800 kg) → 10,400 sc
 
   Crucible Steel
   Rare, very even steel.
@@ -103,11 +103,11 @@ Carts always fill by weight.
 
   Zinc
   From calamine. Feedstock for brass. Not a weapon metal alone.
-  Base: 3 sc per kg
+  Base: 1 sc 6 bc per kg
   Bulk: 4,000 kg/m³
   Packing: loose pile
-  Single ingot (1 kg) → 3 sc
-  Ingot lot (20 kg) → 60 sc
+  Single ingot (1 kg) → 1 sc 6 bc
+  Ingot lot (20 kg) → 30 sc
 
   Brass
   Copper and zinc. Softer than bronze. Fittings, cast heads, the short armour list.
@@ -132,11 +132,12 @@ Carts always fill by weight.
   Smelted lead.
   Made from lead ore.
   Used for roofs, pipes, shot, and seals.
-  Base: 22 bc per kg
+  Poison site at pit and hearth (Economy_Processing_Matrix.txt).
+  Base: 20 bc per kg
   Bulk: 5,000 kg/m³
   Packing: loose pile
-  Single ingot (1 kg) → 1 sc 10 bc
-  Cart load (800 kg) → 1,466 sc 8 bc
+  Single ingot (1 kg) → 1 sc 8 bc
+  Cart load (800 kg) → 1,333 sc 4 bc
 
   Silver (refined)
   Fine silver.
