@@ -26,7 +26,7 @@ Contents
   7.  Trolls                  Wonder
   8.  Gryphon                 Wonder
   9.  Direwolf                Natural
-  10. Not from a creature     False Moon Shard, veil-drop
+  10. Not from a creature     Veil-drop, Zenith Steel
 
 --------------------------------------------------
 VENOM RULES (all venom entries below)
@@ -434,22 +434,76 @@ Notes: Must be kept frozen during transport.
 10. NOT FROM A CREATURE
 ==================================================
 
-False Moon Shard
-Source: False Moon fragments
-Unit: 1 fist-sized crystal (≈ 0.8 kg)
-Border Price: 50–120 sc (300+ sc for large/pure)
-Uses: Alchemical catalysts, minor enchantments
-Notes: Must be stored in lead-lined containers.
+VEIL-DROP
+Names: Veil-drop (the trade's catch-all). Tears of Lorn.
+Source: falling stars. They fall on Virath only when the
+        False Moon fills the sky. No False Moon, no fall.
+Form: cold, unearthly lumps of metal.
+Size: most falls are between a pebble and a fist.
+  Pebble     10–50 g        DRAFT
+  Standard   ~200 g lump    the trade's unit
+  Fist       2–3 kg         DRAFT
+  Giant      rare. The largest known is about 2.4 m across
+             and roughly 60 tonnes.
+Fortune-seekers risk their lives on False Moon nights to claim it.
 
-Metallurgy of the Unveiling (Veil-Drop / "Valyrian" Steel)
+  Raw Veil-drop
+  Base: 100 gc per kg
+  Standard lump (200 g) → 20 gc
+  Pebble lots are sold by weight.
+  A fist-sized fall (2–3 kg) → 200–300 gc
+  Giants: not a trade lot. No crucible takes one whole.
+          The fall is a site, held by whoever holds the ground,
+          and worked by cutting over seasons.  DRAFT
+  Restricted or heretical in many markets.
 
-When the False Moon swells low and heavy, comets sometimes blaze across the sky. From these falls come cold, unearthly lumps of metal known as veil-drop.
+ZENITH STEEL
+Names: Zenith Steel (the trade's catch-all).
+  Isernvolk: Lich-Stál.  Syllvani: Anfarael.
+Made from: Raw Veil-drop.
+Input: 1.6 kg raw veil-drop / kg
+Labour: Master armourer / legendary smith × 5 days / 1 kg  [T4]  DRAFT
+Facility: specialised crucible forge. A forge that cannot work
+          crucible steel cannot touch it.
+Tech: listed T4 / min T4 / max T4
+Floor: 160 gc metal + about 3 gc 5 sc labour
+       ≈ 163 gc per kg refined.  DRAFT
 
-- Raw veil-drop (standard 200 g lump): 20 gc
-- Refined Valyrian-style steel (1 kg ingot): requires approximately 1.6 kg raw veil-drop
-- Finished high-quality 2 kg ingot: 800–1200 gc in major markets
+  Properties
+  Edge: holds a cutting edge through long work on wood, bone,
+        and ordinary iron. Resists wear, bending, and chipping
+        far beyond any shop steel.
+  Cold: does not grow brittle in extreme cold.
+  Corrosion: immune. No rust, salt-rot, or acid bite.
+  Sound: rings when struck with a long, clear, glassy note.
+         No dull iron clatter.
+  Touch: draws heat from bare skin faster than iron, and is slow
+         to warm, even worn against the body.
+         (High thermal effusivity, high thermal inertia.)
+  Colour: a stark monochrome, not the narrow grey of common steel.
+    Void Black — drinks light. Polished obsidian, wet slate,
+                 deep shadow. Glints only along a fine-ground edge.
+    Bone / Frost White — chalky-bright, like bleached ivory,
+                 porcelain, or packed snow. Seems to hold light
+                 even in shadow.
+    A work may be one tone throughout, or show both in the grain.
+  Grain: never forms flowing wood-grain swirls. The metal
+         segregates on its own into crisp geometric order:
+         chevrons, nested diamonds, stepped frets, hex-lattice.
+         Visible without acid.
+         The metal decides that it is geometric. The smith decides
+         how the geometry is arranged, exposed, and emphasised.
+  Smithing styles
+    Magpie / Chessboard — high-contrast black and white.
+    Ghost-Work — close shades that flash only at an angle.
+    Edge-Zoning — void black along the edge, frost-white
+                  lattice on the spine.
 
-Only specialised crucible forges can work this metal. Fortune-seekers risk their lives on False Moon nights to claim it.
+  Zenith Steel (refined)
+  Market: finished high-quality 2 kg ingot → 800–1,200 gc
+          in major markets (about 400–600 gc per kg)
+  Grade cost metal price (Weaponry.txt §2, Armour.txt §9):
+          PENDING — market or refining floor.
 
 
 --------------------------------------------------

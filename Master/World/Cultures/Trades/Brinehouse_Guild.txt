@@ -1,4 +1,4 @@
-# Brinehouse_Guild.txt
+# Brinehouse.txt
 # The serpent hunt. Practice, not a bestiary essay.
 # Quarry: Bestiary_Sea_Serpent.txt, Bestiary_Scylla.txt
 # Goods: Economy_Unveiling_Goods.txt, section 5
@@ -51,6 +51,9 @@ serpents, by the boats, in the slack days.
 Section 16.
  
 Whales are Terran, and other men's. Section 17.
+ 
+On some coasts, a pod of orcas hunts with the
+house. Section 18.
  
 The young, under 7 m, are not worth the irons.
 Their scales are palm-sized and their ivory is thin.
@@ -233,6 +236,8 @@ let the barrels do the work.
 The throat-jaw takes what comes near the head.
 No boat closes on the head until the lance.
  
+On a pod coast the orcas do this part. Section 18.
+ 
 It never needs air. It does not tire for breath
 the way a whale does. It tires from the barrels.
 It runs for the den. The boats turn it with more
@@ -267,6 +272,8 @@ Scales
 Slime
   Rendered with liver-oil the same day: the
   hull-coat, and the salve off the same pot.
+  On a pod coast, body-oil. The coat is coarser
+  and holds the same.
   Slime taken home raw spoils.
 Ivory
   Teeth, throat-jaw, spine, and fin-rays. Out of
@@ -277,6 +284,7 @@ Blood
   Caught and reduced for the sea-green.
 Oil
   The liver first. The body after, in the pots.
+  On a pod coast, the liver is the pod's. Section 18.
 Rakers, fin-glass, eyes
   Lifted, dried flat, wrapped.
 Meat
@@ -565,3 +573,77 @@ each Local Region file.
  
 Not written: the whaling guilds, their charters, and
 whale prices after rendering.
+ 
+--------------------------------------------------
+18. THE PODS AND THE LAW OF THE LIVER
+--------------------------------------------------
+ 
+What the orcas want
+  Native flesh does not feed a Terran beast. Native
+  fat does. A serpent's liver is its fat, large and
+  rich. Orca pods kill serpents in open water for the
+  liver and leave the rest. They cannot follow one
+  into the reef. A serpent on its den is safe from
+  them.
+ 
+What the house wants
+  Everything but the liver, and a serpent out of its
+  den and in open water.
+ 
+The bargain
+  On some coasts a pod learned that the boats bring
+  serpents out, and the boats learned that the pod
+  brings serpents to them. Neither remembers who
+  started it.
+  The pod works the reef edge at night. It finds a
+  roaming serpent, cuts it off from its den, and
+  drives it to the anchored ship. Bulls slap the water
+  at the ship's side to call the boats. The iron-men
+  throw. The pod holds the serpent in open water,
+  rams it from below, and keeps it off the reef. The
+  drag is short. The lancers finish it at the rail.
+  The liver is the pod's. The flensers cut it out
+  first, whole, and put it over the side on a line.
+  The pod takes it. Then the cut begins.
+  That is the law of the liver.
+ 
+What it costs the house
+  The liver-oil. On a pod coast the house sells no
+  serpent liver-oil; body-oil only. The hull-coat is
+  rendered with body-oil. Drop the liver from the
+  book: a few gc a serpent.
+What it pays the house
+  Serpents found faster, drags of an hour, not a
+  night. Fewer drogues lost. Fewer boats rolled.
+  More serpents a voyage. A pod coast is the best
+  coast a house can hold.
+ 
+The law kept
+  The liver goes to the pod every time, first, whole.
+  A master who keeps a liver back, or lets a hand
+  cut into it, has broken the law. Crews believe a
+  pod remembers. A pod that is cheated leaves the
+  coast, or turns on the boats. Wormer stories hold
+  both. A man who keeps a liver back is put ashore.
+  Killing an orca on a pod coast is murder to a
+  worm-crew. They will treat it so.
+ 
+The pod known
+  Crews name the pod and its old animals by fin
+  and scar. A pod coast keeps a tally of the pod as
+  it keeps a tally of its dead.
+  A pod that knows one house's ships does not know
+  another's. The bargain is with the coast and the
+  hulls, not with the house as a whole.
+ 
+Other crews on a pod coast
+  Whalers hate the pod. It takes no whale for them,
+  and on some coasts it takes their whales' tongues
+  and lips and leaves the carcass to sink. Some
+  whaling crews have their own pod, and their own
+  law: the law of the tongue.
+  A whaler who irons an orca on a wormer's pod coast
+  starts a feud. Lords hear of it.
+ 
+Not written: which coasts are pod coasts, the pods'
+names, and how a pod is lost.

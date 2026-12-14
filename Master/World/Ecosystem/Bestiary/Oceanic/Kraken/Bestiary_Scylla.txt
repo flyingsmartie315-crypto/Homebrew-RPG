@@ -45,15 +45,21 @@ sea-giants: the kraken and the Leviathans.
 Anatomy
 Native body. Not a Terran octopus made large.
 - Body: a central mass under overlapping
-  plates. The plates are armour, grow at the
-  edge, and are never moulted. Rings give
-  the age. A beak of dark mineral at the
-  centre of the tentacle-ring.
-- Tentacles: slim, not fat-armed. A chain of
-  small mineral spars runs down the core of
-  each, so the limb strikes and holds like a
-  whip with a spine, not a boneless rope.
-  Hooked barbs along the underside.
+  plates, eighty to a hundred and twenty. The
+  plates are armour, grow at the edge, and are
+  never moulted. Rings give the age. Pale, with
+  a pearl sheen, not the serpent's colour. A
+  beak of dark mineral at the centre of the
+  tentacle-ring.
+- Tentacles: eight, slim, not fat-armed. A chain
+  of small mineral spars runs down the core of
+  each, bead on bead, so the limb strikes and
+  holds like a whip with a spine, not a boneless
+  rope. A tough sheath of hide over the chain.
+  Hooked barbs along the underside, mineral,
+  hundreds to a limb.
+- Ink: a sac under the plate. Black-brown,
+  thick, and it does not wash out of cloth.
 - Breath: water. Two gill-bellows inside the
   plate, pumped by a muscle wall. Water is
   drawn in under the tentacle-ring and driven
@@ -80,6 +86,7 @@ Signs
 - Foam and a muffled cry, then a boat that sits too low
 - Ink-cloud in the shallows after a miss
 - Egg-mass in a hole under the reef
+- A scylla washed up with the plates prised open at the back and the gut-gland gone. Orca work
 - A shed plate on the strand, ringed like a cut log
 - Green-black slick on the water after a fight. A smell of copper
 
@@ -109,5 +116,10 @@ Notes
 - Domain is Marine. Land is a skip. Freshwater is a skip. Open sea and Abyssal fail the depth-line (Topography 0–2).
 - Use oceanic HSI meanings. Do not score them as a land animal.
 - Cold sea and Polar sea are poor. Warm reef and temperate shelf are home.
-- Economy: small-scale trophy — plate-scale, beak, hide-rope, ink, sucker-hooks. Not a stall-common. No livestock price. The meat makes a man sick.
+- Fat law: fat crosses the line between the two lives; flesh does not. The scylla's fat is in its gut-gland, a large soft organ under the back plates. A Terran beast that eats it is fed. The arms and the body do nothing for it, and sicken a man.
+- Hunted for the gland: orca pods take a scylla caught off her den, prise the back plates, eat the gland, and leave the rest. On the den she is safe; the arms and the reef keep a pod off.
+- For men: gland-oil can be rendered for the lamp. Small yield. Not priced.
+- Material law: plate, beak, spar-beads, and barbs are mineral, like the serpent's. They do not rot, rust, or weather.
+- Economy: Economy_Unveiling_Goods.txt, Scylla. Pearl-plate, beak, spar-beads, sucker-hooks, hide-rope, ink. No livestock price. The meat makes a man sick.
+- The hunt: Brinehouse.txt, the reef work.
 - Kraken is Bestiary_Kraken when that file exists. Same family, not the same encounter.

@@ -1,0 +1,105 @@
+# Bestiary_Frillhorn
+# Family: Bestiary_Draykind.txt
+# Working name. Not locked.
+
+Type: Wonder (Native)
+Domain: Land
+Biome: Temperate, Mediterranean, Steppe, Tropical wet-dry
+
+HSI
+Temperature: 3–5 | Rainfall: 1–4 | Human Density: 0–3 | Flora: 3–5 | Fauna: — | Topography: 0–3 | Hydrology: 1–3
+
+Open ground. Scrub, steppe, broken woodland.
+Human Density 3 is a lord's war-yard.
+
+RHK
+Rarity: 4
+Individual Harm: 7
+Collective Harm: 6
+Knowledge: 7
+  Placeholder ranks. Not locked.
+
+Properties
+Length: 8–9 m, nose to tail
+Height: 3 m at the hip
+Weight: 6–10 t
+Size: 9, Monumental
+Lifespan: 40–60 years
+Clutch: 6–12 eggs in a mound
+Maturity: eight years; worked from five
+Dimorphism: bulls heavier in the frill and longer in the horn.
+Blood: rust-brown (kept and feral). Green-black (wild kin).
+Feed: about 200 kg of fresh forage a day.
+
+Stats
+Entity not written.
+
+Overview
+The frillhorn is the war-dray. A short, massive body
+low on four pillar legs, a great head, a hooked
+mineral beak, two long brow-horns and a nose-horn
+of native ivory, and a bone frill over the neck
+like a shield. Nine tonnes of it. It pushes. It
+clears a wood, breaks a palisade, drags a siege-
+engine through ground no wagon could cross, and
+takes a gate on its frill. It is the least tamed
+of the drays. The first men never finished its
+temper. Folk call it a Terran beast or an Unveiling
+one. It is native, reworked, and it bleeds brown.
+
+Signs
+- Trees pushed over, not cut, in a straight line
+- Ground torn by horn, the turf thrown aside
+- A frill-scar on a gate-post or a wall
+- A yard with doubled posts and a pit in front of the gate
+- Handlers with scarred thighs
+- A broken horn-tip in the dirt, white-gold and heavy
+- Bellows-breath that turns to a roar when it is crossed
+
+Behaviour
+Kept
+  Siege and clearing. A frillhorn in harness pulls
+  a ram or a trebuchet frame through a wood. Unharnessed,
+  with an iron cap on the frill, it is driven at a
+  palisade. It clears scrub and stumps for new
+  fields in a week that would take a village a year.
+  It is never safe. Raised from the egg, it knows
+  its keepers and still gores them. It must be led
+  from the side, with a goad-pole, never from the
+  front. Two keepers to a beast, always.
+  Lords keep them for war and for show. Most yards
+  keep none.
+
+  Torque
+  It does not pull fast. It pushes from a stand
+  with more force than any other beast on Virath.
+
+Feral
+  Small herds in dry scrub and steppe. A bull
+  and its cows. Territorial. A feral frillhorn
+  charges what comes near: a cart, a horse, a man.
+
+Wild kin
+  Green-blooded frillhorns in the old reserve land.
+  As bad-tempered as the feral, and inedible.
+
+Encounter
+A feral bull is Individual 7. The charge is the
+horns and the frill. It does not stop at a shield
+wall. It goes through it.
+A herd defending its ground is Collective 6.
+A kept frillhorn is a handling hazard: the goring
+of a keeper is the common death in a war-yard.
+Fire turns a herd. Spears in front of a charge
+are men in front of a charge.
+The flank behind the frill is the soft place.
+
+Notes
+- Type Wonder (Native). Family: Draykind.
+- Role: siege, heavy clearing, war-show. Not freight.
+- Temper law: the exception in degree. Raised from the egg, it follows its keepers and still gores them.
+  Hatched wild, never.
+- Feed law: ~200 kg a day.
+- Horns and frill-edge are native ivory: dense, white going to gold, does not rot.
+- Economy: not priced. Meat and eggs edible (brown-blood). Horn-ivory, frill-plate, hide, bone.
+- Entity sheet: not written.

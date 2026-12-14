@@ -136,15 +136,46 @@ Crude Iron is feedstock only):
   Zenith steel     = Zenith Steel (veil-drop)
 
 Listed cost and Enc on an eligible weapon are
-Low-carbon. Apply Grade % to listed cost and Enc.
-The AC column of the armour table is damage here.
+Low-carbon. Apply the Grade Enc and damage to
+the listed weapon. Cost the grade by Grade cost
+below, not by a percentage.
 
-  Grade              Cost     Enc      Damage
-  Wrought iron       ×0.80    ×1.15    −1
-  Low-carbon steel   ×1.00    ×1.00     0
-  Hardened steel     ×1.25    ×0.85    +1
-  Crucible steel     ×2.50    ×0.75    +2
-  Zenith steel       ×8.00    ×0.65    +3
+  Grade              Enc      Damage
+  Wrought iron       ×1.15    −1
+  Low-carbon steel   ×1.00     0
+  Hardened steel     ×0.85    +1
+  Crucible steel     ×0.75    +2
+  Zenith steel       ×0.65    +3
+
+Grade cost
+  Graded ticket = listed ticket
+                − steel  (input kg × 72 bc)
+                + metal  (input kg × grade Enc × metal price)
+                + heat   (smith days × heat share × wage)
+
+  Grade        Metal           Price/kg   Heat share   Wage
+  Wrought      Wrought Iron    40 bc      none         —
+  Low-carbon   Steel           72 bc      none         —
+  Hardened     Fine Steel      13 sc      +25%         65 bc
+  Crucible     Crucible Steel  12 gc      +50%         155 bc
+  Zenith       Zenith Steel    PENDING    +100%        155 bc
+
+  Input kg and smith days: the piece's Inputs and
+  Labour lines in Economy_Finished_Arms.txt, mid
+  of range. Smith days are smith / armourer days
+  only, not carpenter, leather, or ring-hand days.
+  Heat is the quench, temper, and test the grade
+  needs. Crucible and Zenith heat is paid at the
+  Master armourer / legendary smith wage. T4.
+  Wrought is its true cost. No quality discount.
+  Metal prices: Economy_Processed_Metal.txt.
+  Zenith metal price: PENDING
+  (Economy_Unveiling_Goods.txt).
+
+  Worked: Longsword, 1.6 kg input, 6 smith days,
+  listed 7 gc 10 sc (1,800 bc).
+    Hardened  1,800 − 115 + 212 + 98   = 1,995 bc ≈ 8 gc 6 sc
+    Crucible  1,800 − 115 + 3,456 + 465 = 5,606 bc ≈ 23 gc 7 sc
 
 Zenith is worked veil-drop, not a shop grade.
 Nicknames Hollow Steel, Void Steel.
@@ -169,8 +200,8 @@ Not eligible
   Zenith takes the table. It does not stack on
   crucible. One grade.
 
-Stack order: listed weapon → Iron Grade % and
-damage (if eligible). Cost may be sc.bc.
+Stack order: listed weapon → Iron Grade Enc,
+damage, and Grade cost (if eligible). Cost may be sc.bc.
 Do not round Enc.
 
 --------------------------------------------------

@@ -1,0 +1,176 @@
+# Bestiary_Draykind
+# Family index. Not a creature.
+# The Draykind. Native great herbivores, reworked by the first men.
+# Each kind is its own bestiary page and, later, its own entity sheet.
+# Working names. Not locked.
+
+Family type: Wonder (Native).
+Native great herbivores of Virath. The first men
+reworked them into beasts of burden: they changed
+the gut, the flesh, the temper, and the nest. The
+rest of the body is native.
+
+Spoken: drays, the great beasts, dray-kind.
+Folk think them Terran stock. They are not.
+
+--------------------------------------------------
+THE KINDS
+--------------------------------------------------
+
+  Bestiary_Hullback.txt
+    Heavy freight and timber. 13–16 t. Size 9.
+    The great dray. Unmatched pull. Eats a meadow
+    a day. Harm 6.
+  Bestiary_Draybill.txt
+    Standard freight and the plough. 4–5 t. Size 8.
+    The common dray. Kept in numbers. Harm 4.
+  Bestiary_Frillhorn.txt
+    Siege and heavy clearing. 6–10 t. Size 9.
+    Armoured, short-tempered, gores its keepers.
+    Harm 7.
+  Bestiary_Spurhand.txt
+    All-ground pack-beast. 3–4 t. Size 8.
+    Walks on four or two. Thumb-spur. The one the
+    hills and the north use. Harm 5.
+
+--------------------------------------------------
+NATIVE BODY
+--------------------------------------------------
+
+Not a Terran beast made large. They look like
+the great lizards of old Earth's deep past
+because a big plant-eater on four legs has few
+good shapes. They are not kin to them.
+
+Frame
+  Bone of grey mineral, not Terran bone. Dense,
+  heavy, and it does not rot. Horn-cores, frills,
+  and spurs are denser still: true native ivory.
+  Legs set under the body like pillars. Wide
+  padded feet.
+
+Lungs
+  Bellows-lungs, pumped by a muscle wall, drawing
+  through slit-vents behind the shoulders. Steady,
+  deep, all day. A working dray breathes like a
+  forge and the vents steam in cold air. They
+  haul for hours. They do not sprint for long.
+
+Hide
+  Pebbled scute-hide over a thick dermis. The
+  scutes grow at the edge and are never shed.
+  Old beasts are rough as bark.
+
+Mouth and gut
+  A mineral beak to crop, and banks of grinding
+  teeth behind, shed and replaced all its life.
+  A grind-crop of swallowed stones. A long,
+  chambered gut. Native browse, bark, and scrub
+  go through it.
+
+Eggs
+  They lay. A clutch in a mound of rotting
+  vegetation that keeps it warm. No milk.
+
+--------------------------------------------------
+WHAT THE FIRST MEN CHANGED
+--------------------------------------------------
+
+The Wonder in them. Four changes. The rest
+is native.
+
+1. The gut
+   A reworked dray eats Terran grass, hay, straw,
+   and grain as well as native browse. A wild
+   native one starves on a Terran meadow.
+
+2. The flesh
+   A reworked dray is meat a man can eat, and its
+   eggs are food. Wild native kin are not.
+   The tell is the blood: rust-brown, not native
+   green-black and not Terran red. A butcher
+   knows a kept line at the first cut.
+
+3. The temper
+   A hatchling raised by a keeper from the egg
+   follows people all its life. A beast hatched
+   wild never fully breaks. Same law as the trolls:
+   the window is short and it is early.
+   The Frillhorn's temper was never fully done.
+
+4. The nest
+   A reworked dray lays and does not tend the mound.
+   Keepers tend it, turn it, and feed it heat. A
+   feral clutch in a cold spring dies. That is why
+   feral herds are few outside the warm south, and
+   why a lord's dray-yard keeps a mound-ward.
+
+--------------------------------------------------
+TWO BLOODS
+--------------------------------------------------
+
+Brown-bloods
+  The reworked lines. Kept in yards, or feral
+  since the Fall. Eat Terran forage. Edible.
+  Almost every dray a traveller sees.
+
+Green-bloods
+  The wild native kin the first men never touched.
+  Left in the old reserves with the rest of native
+  life. They eat only native browse, so they keep
+  to native-flora ground: old reserve land, the
+  scrub margins, the places Terran seeding never
+  took. Inedible. Never tame. Rare.
+  Folk who know both call the wild ones "old drays"
+  and leave them alone.
+
+--------------------------------------------------
+WHAT THEY ARE GOOD FOR, AND WHAT THEY COST
+--------------------------------------------------
+
+Feed is the law. A big plant-eater eats about a
+fortieth of its weight in fresh forage a day.
+
+  Hullback    ~400 kg a day
+  Frillhorn   ~200 kg a day
+  Draybill    ~120 kg a day
+  Spurhand    ~90 kg a day
+  An ox       ~25 kg a day
+
+Pound for pound of feed, a dray does not beat an
+ox team. It beats it in three other places:
+  One driver, not a dozen.
+  One load too big for any team: a mast-trunk, a
+  bell, a siege-ram, a mill-stone.
+  Ground with no road. A dray does not need one.
+
+So drays are kept where forage is rich and the work
+is heavy or roadless. A lord's yard. A timber camp.
+A siege train. The plains of the warm south.
+In the cold north, a few Spurhands and the odd
+Draybill. Oxen and horses do the rest.
+
+The Fall broke the machines. It did not break the
+yards. Survivors near a dray-yard rebuilt faster.
+
+--------------------------------------------------
+NOTES
+--------------------------------------------------
+
+- Type: Wonder (Native). Base native, reworked.
+  In-world belief: Terran stock, or Unveiling
+  beasts tamed. GM truth: native great herbivores
+  reworked by the first men. No NPC knows the
+  reworking. A scholar who has seen a green-blood
+  and a brown-blood side by side might guess.
+- Blood law: brown-blood is the reworked line.
+  Green-blood is the untouched native kin.
+- Temper law: raised from the egg follows; hatched
+  wild does not break. Frillhorns are the exception
+  in degree, not in kind.
+- No one alive can rework a native. The lines are
+  bred, not made. Regional breeds since the Fall:
+  not written.
+- Economy: Economy_Livestock.txt when priced.
+  Meat, eggs, hide, bone, horn-ivory.
+- Entity sheets: not written.

@@ -1,0 +1,97 @@
+# Bestiary_Spurhand
+# Family: Bestiary_Draykind.txt
+# Working name. Not locked.
+
+Type: Wonder (Native)
+Domain: Land
+Biome: Temperate, Boreal, Mediterranean, Steppe, Alpine
+
+HSI
+Temperature: 1–4 | Rainfall: 1–5 | Human Density: 0–4 | Flora: 2–5 | Fauna: — | Topography: 0–4 | Hydrology: 0–4
+
+The hardiest dray. Temperature 1 with a warm
+winter yard. Topography to 4: hill paths, passes,
+scree. Flora 2 keeps it: it browses scrub, heather,
+and bark the others will not.
+The dray the north keeps.
+
+RHK
+Rarity: 6
+Individual Harm: 5
+Collective Harm: 4
+Knowledge: 7
+  Placeholder ranks. Not locked.
+
+Properties
+Length: 8–10 m, nose to tail
+Height: 2.5 m at the hip on four; 4–5 m reared on two
+Weight: 3–4 t
+Size: 8, Immense
+Lifespan: 40–60 years
+Clutch: 6–10 eggs in a mound
+Maturity: six years; worked from four
+Dimorphism: bulls carry the longer spurs.
+Blood: rust-brown (kept and feral). Green-black (wild kin).
+Feed: about 90 kg of fresh forage a day.
+
+Stats
+Entity not written.
+
+Overview
+The spurhand is the pack-dray. Lighter than the
+others, deep-chested, long in the hind leg. It walks
+on four under a load and rears on two to browse high,
+to look over scrub, or to fight. Each forehand has
+a thick thumb-spur of native ivory, a hand-span long,
+and three blunt fingers that can grip a branch. It
+carries a load up a pass where a draybill would stop
+and a mule would need ten of its kind. It eats what
+the hills give. Folk call it a Terran beast. It is
+native, reworked, and it bleeds brown.
+
+Signs
+- A track that changes: four padded feet, then two, then four
+- Bark stripped high on a tree, higher than a man can reach
+- Branches pulled down and broken, not cropped
+- Spur-gouges on a tree or a post
+- A pack-train on a pass with three beasts doing the work of thirty mules
+- Bellows-breath in thin cold air, the vents steaming
+
+Behaviour
+Kept
+  Pack-beast on bad ground. A spurhand carries a
+  load on a pack-frame, or pulls a sledge on snow
+  and scree. It picks its way. It does not need a
+  road or a bridge. It fords what a horse would not.
+  Smaller loads than the larger drays. It goes
+  where they cannot.
+  Even-tempered when kept. It rears when frightened,
+  and a rearing spurhand under a load is a load
+  on the ground and a man under it.
+
+Feral
+  Small herds in the hills and the broken north.
+  They browse, rear to feed, and watch. They do
+  not charge first. Cornered, they rear and strike.
+
+Wild kin
+  Green-blooded spurhands in the old reserve land.
+  Shy. Rare. Untameable. Inedible.
+
+Encounter
+A feral spurhand cornered is Individual 5.
+It rears and strikes with the thumb-spurs: the
+blow comes from above, a man's height and more.
+A feral herd on a pass is Collective 4. It goes
+around if it can. If it cannot, it goes through.
+A kept spurhand: the rear, the falling load,
+the spur by accident.
+
+Notes
+- Type Wonder (Native). Family: Draykind.
+- Role: all-ground pack and sledge. The hill dray and the northern dray.
+- Gait law: four under load, two to browse, look, or fight. The spurs are its weapon.
+- Feed law: ~90 kg a day. Browses scrub and bark. Cheapest dray to keep.
+- Thumb-spurs are native ivory: dense, white going to gold, does not rot.
+- Economy: not priced. Meat and eggs edible (brown-blood). Spur-ivory, hide, bone.
+- Entity sheet: not written.

@@ -1,0 +1,105 @@
+# Bestiary_Hullback
+# Family: Bestiary_Draykind.txt
+# Working name. Not locked.
+
+Type: Wonder (Native)
+Domain: Land
+Biome: Temperate, Mediterranean, Tropical wet-dry, Wetland
+
+HSI
+Temperature: 3–5 | Rainfall: 2–4 | Human Density: 0–4 | Flora: 4–5 | Fauna: — | Topography: 0–2 | Hydrology: 2–4
+
+Flora 4–5 is the gate. Nothing thinner feeds it.
+Topography 0–2. Lowland, river-plain, the broad
+valley. It does not climb.
+Human Density 3–4 is a yard, not a herd.
+
+RHK
+Rarity: 4
+Individual Harm: 6
+Collective Harm: 5
+Knowledge: 7
+  Placeholder ranks. Not locked.
+
+Properties
+Length: 14–16 m, nose to tail
+Height: 4–5 m at the hip
+Weight: 13–16 t
+Size: 9, Monumental
+Lifespan: 60–90 years
+Clutch: 10–20 eggs in a mound
+Maturity: ten to twelve years to full size; worked from six
+Dimorphism: little. Bulls carry a heavier crest-ridge.
+Blood: rust-brown (kept and feral). Green-black (wild kin).
+Feed: about 400 kg of fresh forage a day.
+
+Stats
+Entity not written.
+
+Overview
+The hullback is the greatest of the drays. A broad,
+deep-bodied plant-eater on four pillar legs, the
+long tail carried straight behind, a flat-beaked
+head on a thick neck. Fourteen metres and fifteen
+tonnes. It pulls what nothing else can: the mast-
+trunk out of the deep wood, the mill-stone up from
+the quarry, the bell to the tower. Timber camps and
+great works are built around one. So is the meadow
+it eats. Folk call it a Terran beast. It is native,
+reworked by the first men, and it bleeds brown.
+
+Signs
+- A track a metre wide, four-toed and padded, sunk deep in soft ground
+- A meadow cropped to the earth in a day
+- Trees stripped of bark to the height of a roof
+- Dung in heaps a man could sit on
+- A heavy, steady bellows-breath, heard before the beast is seen
+- Steam rising off a yard on a cold morning
+- A mound of rotting vegetation, chest-high, fenced and watched
+- Shed grinding-teeth in the yard dirt, grey and heavy
+
+Behaviour
+Kept
+  A hullback works one task a day and does it
+  without end. Drag-chain to the harness, a driver
+  at the shoulder, two hands to clear the way.
+  It walks at a man's pace and does not stop.
+  It works from six years and is in its prime at
+  fifteen. A yard keeps one or two. A lord who
+  keeps more owns a lot of meadow.
+  It knows its driver's voice, a handful of words,
+  and the goad. It is calm until it is not. A
+  hullback that panics does not charge; it walks,
+  and what is in front of it is under it.
+
+Feral
+  Small herds in the warm river-plains, from yards
+  broken in the Fall. A bull, a few cows, the young.
+  They graze, they wallow in the shallows, and they
+  push into fields. A herd in a grain-field is a
+  season lost.
+
+Wild kin
+  Green-blooded hullbacks in the old reserve land.
+  They eat native browse and avoid Terran meadow.
+  Rare. Not tame. Not eaten.
+
+Encounter
+A kept hullback is a hazard, not a foe. Crush,
+tail-sweep, a load that falls.
+A feral bull with cows in a field is Individual 6.
+It does not hunt. It defends: the shove, the
+stamp, the tail. It will not chase far.
+A feral herd moving is Collective 5. Get out of
+the way.
+Fire and noise turn a herd. Turned the wrong way,
+they go through the village instead.
+
+Notes
+- Type Wonder (Native). Family: Draykind. Read the family file for the body and the reworking.
+- Role: heavy freight, timber, great works. Not war: too slow to turn, too costly to lose.
+- Feed law: ~400 kg a day. A yard without rich meadow cannot keep one.
+- Temper law: raised from the egg follows. Hatched wild does not break.
+- Economy: not priced. A working hullback is a lord's or a guild's asset, not a farmer's.
+  Meat and eggs edible (brown-blood). Hide, bone, teeth.
+- Entity sheet: not written.

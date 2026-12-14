@@ -1,0 +1,105 @@
+# Bestiary_Draybill
+# Family: Bestiary_Draykind.txt
+# Working name. Not locked.
+
+Type: Wonder (Native)
+Domain: Land
+Biome: Temperate, Mediterranean, Steppe, Tropical wet-dry
+
+HSI
+Temperature: 2–5 | Rainfall: 2–4 | Human Density: 0–4 | Flora: 3–5 | Fauna: — | Topography: 0–3 | Hydrology: 1–4
+
+Flora 3–5. A good pasture keeps a pair.
+Temperature 2 is endurable with a warm yard
+and a tended mound. Below it, the clutch dies.
+
+RHK
+Rarity: 6
+Individual Harm: 4
+Collective Harm: 4
+Knowledge: 8
+  Placeholder ranks. Not locked.
+
+Properties
+Length: 9–11 m, nose to tail
+Height: 3 m at the hip
+Weight: 4–5 t
+Size: 8, Immense
+Lifespan: 40–60 years
+Clutch: 8–14 eggs in a mound
+Maturity: six to eight years; worked from four
+Dimorphism: little. Bulls carry a low crest.
+Blood: rust-brown (kept and feral). Green-black (wild kin).
+Feed: about 120 kg of fresh forage a day.
+
+Stats
+Entity not written.
+
+Overview
+The draybill is the common dray. Long, deep-bodied,
+a broad flat beak like a shovel, four pillar legs
+and a heavy tail. Ten metres and five tonnes. It
+pulls the wagon, the sledge, and the plough, and
+it is the dray a traveller sees in a yard or on a
+road. Easier to house and feed than the hullback,
+kept in pairs and in teams. Slower than a horse
+team over a long road. Stronger than any. Folk call
+it a Terran beast. It is native, reworked, and it
+bleeds brown.
+
+Signs
+- A broad padded track, deep in a road's ruts
+- A long wagon with a dray-pole, not an ox-yoke
+- A field ploughed in strips too wide for oxen
+- Dung by the cartload at a road-inn's yard
+- Bellows-breath and steaming vents at a halt
+- A tended mound by a farmstead, fenced from foxes
+- A roadside trough the size of a boat
+
+Behaviour
+Kept
+  A draybill pulls a wagon that six oxen would
+  pull, with one driver. It ploughs a deep furrow
+  in heavy ground. It walks all day at a steady
+  pace and needs a long rest and a long feed at
+  night. A team of two hauls the freight of a
+  small caravan.
+  It is the steadiest of the drays. It learns its
+  driver, its yard, and its road. A child can lead
+  a broken draybill. Nobody should stand behind one.
+
+  Speed
+  Slower than a horse team over a long road.
+  Equal to an ox team, and it never needs a road.
+  It cannot be pushed: drive it faster than its
+  walk and the bellows run out.
+
+Feral
+  Herds of a dozen or more in the warm steppe and
+  river-plain. Grazing, wallowing, wary of men.
+  Herders take eggs from feral mounds and raise
+  the hatchlings. That is how most yards are
+  stocked.
+
+Wild kin
+  Green-blooded draybills in the old reserve land.
+  Shy, rare, inedible, untameable.
+
+Encounter
+A kept draybill: a kick, a crush against a wall,
+a tail-sweep. Handlers' injuries, not a fight.
+A feral bull at the mound in nesting season is
+Individual 4: the shove, the stamp. It guards the
+mound until the eggs are laid, then leaves it.
+A feral herd stampeding is Collective 4.
+Egg-taking from a feral mound is the common job,
+and the common way to be trampled.
+
+Notes
+- Type Wonder (Native). Family: Draykind.
+- Role: freight, wagon, plough. The workhorse of the dray-yards.
+- Feed law: ~120 kg a day. About five oxen's feed for six oxen's pull, one driver.
+- Temper law: raised from the egg follows. Hatched wild does not break.
+- Economy: not priced. Meat and eggs edible (brown-blood). Eggs are a farm good.
+  Hide, bone, teeth.
+- Entity sheet: not written.

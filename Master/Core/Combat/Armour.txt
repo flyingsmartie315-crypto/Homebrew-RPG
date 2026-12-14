@@ -398,8 +398,8 @@ Join (Mail only)
   Cost may be listed as sc.bc. Do not round Enc.
   Listed figures are Riveted, Low-carbon.
   Riveted mail then takes Iron Grade (section 9).
-  Apply Grade % to the listed cost and Enc, then
-  the AC shift to 6/4/0. Blunt stays 0.
+  Apply the Grade Enc and Grade cost (section 9),
+  then the AC shift to 6/4/0. Blunt stays 0.
   Grade does not put blunt back.
   Butted does not take Iron Grade. Pick the join
   or pick the metal. Not both. Blunt is 0.
@@ -540,15 +540,44 @@ Iron Grade
     Zenith steel     = Zenith Steel (veil-drop)
   Listed cost, Enc, and AC on an eligible
   Model are Low-carbon.
-  Apply Grade % to listed cost and Enc.
-  Then apply the AC shift to the listed AC.
+  Apply the Grade Enc and AC shift to the listed
+  Model. Cost the grade by Grade cost below,
+  not by a percentage.
 
-  Grade              Cost     Enc      AC
-  Wrought iron       ×0.80    ×1.15    −1/−1/−1
-  Low-carbon steel   ×1.00    ×1.00     0/ 0/ 0
-  Hardened steel     ×1.25    ×0.85    +1/+1/+1
-  Crucible steel     ×2.50    ×0.75    +2/+2/+2
-  Zenith steel       ×8.00    ×0.65    +3/+3/+3
+  Grade              Enc      AC
+  Wrought iron       ×1.15    −1/−1/−1
+  Low-carbon steel   ×1.00     0/ 0/ 0
+  Hardened steel     ×0.85    +1/+1/+1
+  Crucible steel     ×0.75    +2/+2/+2
+  Zenith steel       ×0.65    +3/+3/+3
+
+  Grade cost
+    Graded ticket = listed ticket
+                  − steel  (input kg × 72 bc)
+                  + metal  (input kg × grade Enc × metal price)
+                  + heat   (smith days × heat share × wage)
+
+    Grade        Metal           Price/kg   Heat share   Wage
+    Wrought      Wrought Iron    40 bc      none         —
+    Low-carbon   Steel           72 bc      none         —
+    Hardened     Fine Steel      13 sc      +25%         65 bc
+    Crucible     Crucible Steel  12 gc      +50%         155 bc
+    Zenith       Zenith Steel    PENDING    +100%        155 bc
+
+    Input kg and smith days: the Model's Inputs and
+    Labour lines in Economy_Finished_Armour.txt, mid
+    of range. Smith days are armourer / smith days
+    only. Mail: the armourer's days, not the
+    ring-hands'. Crucible and Zenith heat is paid at
+    the Master armourer / legendary smith wage. T4.
+    Wrought is its true cost. No quality discount.
+    Zenith metal price: PENDING
+    (Economy_Unveiling_Goods.txt).
+
+    Worked: Cuirass, 8.5 kg input, 12 armourer days,
+    listed 9 gc (2,160 bc).
+      Hardened  2,160 − 612 + 1,127 + 195   = 2,870 bc ≈ 12 gc
+      Crucible  2,160 − 612 + 18,360 + 930  = 20,838 bc ≈ 86 gc 16 sc
 
   Zenith is not a shop grade. It is worked veil-drop
   (Economy_Unveiling_Goods.txt). Nicknames Hollow
@@ -575,7 +604,7 @@ Iron Grade
 
   Stack order: Model listed → Material %
   (Splinted / Laminar / Cuir on limbs) →
-  Iron Grade % and AC (if eligible).
+  Iron Grade Enc, AC, and Grade cost (if eligible).
   Cost may be listed as sc.bc. Do not round Enc.
 
 Torso Models (minimum: front)

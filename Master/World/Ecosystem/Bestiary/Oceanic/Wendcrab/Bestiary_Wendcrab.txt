@@ -1,0 +1,197 @@
+# Bestiary_Wendcrab
+# Repo: Master/World/Ecosystem/Bestiary/Oceanic/Wendcrab/Bestiary_Wendcrab.txt
+# Entity: not written. Two sheets proposed: Sea-stage, Turned.
+# Working name. Not locked.
+# Native. Pattern file: Bestiary_Scylla.txt.
+
+Type: Native
+Domain: Marine, Freshwater, Amphibious
+  Three on purpose. It lives its life in that order.
+Biome: Every sea. Strand, Shelf, Gulf, Open sea, Abyssal (sea-stage).
+       Estuary, River, Lake, Pond, Wetland (turned).
+
+HSI
+Sea-stage
+Temperature: 0–5 | Rainfall: — | Human Density: — | Flora: — | Fauna: 2–5 | Topography: 0–5 | Hydrology: —
+Turned
+Temperature: 1–5 | Rainfall: 2–5 | Human Density: 0–4 | Flora: — | Fauna: 2–5 | Topography: 0–3 | Hydrology: 3–5
+
+Sea-stage: everywhere there is something dead.
+Turned: slow water, deep enough to cover it, near
+a coast it can walk back to. Human Density 4 is
+the river through a town. It does not mind men.
+It minds dry ground and fast water.
+
+RHK
+Rarity: 9 (sea-stage), 7 (turned)
+Individual Harm: 3 (turned adult); 5 (lake-giant)
+Collective Harm: 5 (a carrion-gathering)
+Knowledge: 8
+  Placeholder ranks. Not locked.
+
+Properties
+Sea-stage
+  Span: a thumbnail to 1 m, claw to claw
+  Weight: grams to ~30 kg
+Turned
+  Span: 1–3 m, legs spread; carapace 0.6–1.4 m across
+  Weight: 30–250 kg
+Lake-giant (rare)
+  Span: to 4 m; carapace to 2 m
+  Weight: to ~450 kg
+Size by weight (Core_Characteristics_Skills.txt §3)
+  to 14 kg   Size 2
+  15–51 kg   Size 3   the turn
+  52–120 kg  Size 4
+  121–250 kg Size 5   a big river crab
+  251–450 kg Size 6   a lake-giant
+Lifespan: no known end. It grows as long as it lives. Plate rings give the age.
+Spawn: clouds of drifting larvae, released at the estuary mouth. Millions. Few live.
+Maturity: at the turn, about 1 m span and 30 kg, after five to ten years at sea
+Dimorphism: little. Females run broader in the carapace.
+Blood: green-black. Smells of copper.
+Breath: water. A gill-chamber that holds water; hours out of it, then it must go back.
+
+Stats
+Entity not written. Proposed:
+  Entity_Wendcrab.txt          turned adult, 100 kg, Size 4
+  Entity_Wendcrab_Giant.txt    lake-giant, 400 kg, Size 6
+  Sea-stage is swarm and fauna, not a sheet.
+
+Overview
+The wendcrab is the scavenger of Virath's waters.
+In the sea it is everywhere: on every shelf, in every
+wreck, down to the abyssal floor, cleaning whatever
+dies. It is food for half the sea and it eats the
+other half once it is dead. At about a metre's span
+it is too large to hide and big enough to be worth
+a pod's trouble. Then it turns. It walks out of the
+sea, up the estuary, and up the river, to the slow
+water, the mill-pond, the lake, and the town's
+waterfront, where nothing that hunts it follows. It
+lives there the rest of its life, eating the dead.
+Folk call it the ferryman, because it takes the
+drowned. Folk say it came with the Unveiling. It is
+older than that, and older than the first men.
+
+Anatomy
+Native body. Not a Terran crab made large.
+- Shell: a carapace of overlapping mineral plates
+  over a keel of dark spars. The plates are armour,
+  not the frame. They grow at the edge and are never
+  moulted. A wendcrab never goes soft. Rings in the
+  plate give its age.
+- Hands: two pairs, not one. A heavy front pair:
+  one crusher, one shear. Behind them a fine pair,
+  long and three-fingered, that picks, sorts, and
+  feeds the mouth. Too many hands for a crab.
+- Legs: three pairs of walking legs, each with an
+  inner rod and driven by muscle both ways. Turned
+  crabs walk on the bottom and on the strand. They
+  do not swim.
+- Breath: gill-bellows in a sealed chamber under
+  the carapace. The chamber holds water. Out of the
+  water it breathes the held water for hours, then
+  must go back. The vents at the rear bubble and
+  click when it is out.
+- The turn: salt-glands at the base of the hands.
+  At sea they throw out salt. At the turn they
+  reverse and hold it in. A turned crab can live in
+  fresh water and in brackish. It cannot go back to
+  the open sea for long.
+- Gut-gland: a large fat-store under the carapace.
+  The fat law applies (Bestiary_Sea_Serpent.txt).
+- Blood: green-black, closed heart. Copper.
+
+Signs
+- Bones at the waterline picked clean, scored by claws, the long bones cracked
+- A drowned man found without his hands, or not found
+- A slow click and bubble under a bridge or a jetty at night
+- Wide, many-footed tracks from the water and back again, across the mud
+- Fish-traps and eel-weirs emptied, the wicker cut
+- The shambles' offal gone from the river by morning
+- Shed plate-flakes on the mud, ringed like a cut log
+- On the coast in the turning season: crabs by the hundred, walking inland at night
+
+Behaviour
+Sea-stage
+  A scavenger of everything. Carcass, wreck, whale-fall,
+  the floor under a fishing ground. Swarms on what
+  sinks. Eaten by fish, seal, orca, serpent, and scylla,
+  and eats them all when they die. The commonest
+  large thing in the sea.
+
+The turn
+  At about a metre's span and thirty kilograms, a
+  sea-stage crab is too big to hide in the rubble and
+  too small to fight a pod for its gut-gland. In the
+  cool of the year the turning crabs leave the sea
+  together. They come ashore at night, walk the
+  estuary, and go up the rivers. Coasts know the
+  turning season. Doors are shut. Dogs are kept in.
+
+Turned
+  One to a reach of river, a pond, a stretch of lake
+  shore. It sits on the bottom in deep, slow water by
+  day, and walks the bottom and the margin by night.
+  It eats the dead: fish, drowned stock, offal, refuse,
+  the carcass in the ditch, the body in the river. A
+  town's river with a crab in it is a clean river.
+  Towns know it. The butchers and the tanners throw
+  their waste to it. That is the crab's share.
+
+  It does not hunt a standing man. It takes what
+  cannot get up: the drowned, the sick, the drunk
+  asleep by the water, the child at the edge. The
+  pick-hands work fast.
+
+  Out of the water for a few hours at most. Dry
+  weather and fast water turn it back.
+
+The return
+  Once a year a turned crab walks back down to the
+  estuary mouth, into the brackish, and spawns. The
+  larvae go out to sea. The crab goes back upriver.
+  A lake-crab with no river to the sea does not spawn.
+  It grows instead. That is the lake-giant.
+
+Gatherings
+  Where many die at once, the crabs come. A battle
+  at a ford, a wreck on a bar, a plague-town on a
+  river. A few dozen turned crabs on the field by
+  the second night. Collective 5. Men who have fought
+  at a river-crossing fear the second night more than
+  the first.
+
+The False Moon does not stir them as it stirs a dog.
+Native life is older than the veil. The dead it leaves
+behind are another matter, and the crabs find them.
+
+Encounter
+A turned crab disturbed at its meal is Individual 3:
+the crusher, the shear, then back into the water.
+A lake-giant is Individual 5. It takes a man from a
+punt if he is down.
+A gathering on a battlefield is Collective 5.
+The carapace turns a cut. The joints, the eyes, and
+the underside are the soft places. Fire drives one
+back into the water. A turned crab on dry ground,
+held from the water, weakens by the hour.
+
+Notes
+- Working name: Wendcrab. Spoken: the ferryman, ford-crab, river-crab, sea-crab for the small.
+- Type Native. In-world belief: Unveiling-born. GM truth: native, older than the first men. No NPC knows it.
+- Anatomy law: plate as armour, no moult, two pairs of hands, three pairs of legs, gill-chamber, salt-glands that reverse at the turn.
+- Life law: sea, turn, river. Spawn at the estuary mouth. A landlocked crab does not spawn and grows into a lake-giant.
+- Fat law: native fat feeds a Terran beast; native flesh does not, and sickens a man. The gut-gland is fat. Orca pods and seals take sea-stage crabs for it. That is part of why the big ones turn.
+- Domain: three by design. Do not trim to two.
+- Town law: a turned crab in a town river is tolerated and fed. The crab's share is the shambles' waste. Killing the town's crab is bad luck and worse drains.
+- Economy (not priced; the common native material):
+    Crab-plate: mineral, ringed, does not rot. Bowls, scoops,
+      roof-shingles, bucklers, cheap scale. Everywhere.
+    Claws: the crusher and the shear, for tools and trophies.
+    Gland-fat: lamp-oil, and pig-feed. The fat law makes it
+      feed Terran stock. A cheap and grim fattening for swine.
+    Meat: not food.
+- Hook: a river-town whose crab has died, and the drains have started to stink.
+- Hook: a body in the river that the crab did not take.

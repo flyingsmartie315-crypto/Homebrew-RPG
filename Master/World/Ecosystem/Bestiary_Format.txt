@@ -10,7 +10,7 @@ Use the locked in-world name. Spaces become underscores.
  
 # [Name]
  
-Type: [Unveiling / Unveiling (base type) / Wonder / Natural / Native]
+Type: [Unveiling / Unveiling (base type) / Wonder / Wonder (Native) / Natural / Native]
 Domain: [Land / Freshwater / Marine / Air / Amphibious]
 Biome: [tags from Geography_Rules.txt, or Any]
  
@@ -78,6 +78,14 @@ Wonder
   Made, not veil-born. It keeps natural law.
   Its blood and its food follow what it
   was built from.
+  Built from nothing living here, or from
+  Terran stock: write it plain.
+    Type: Wonder
+  Built by reworking a native of Virath:
+  write the base.
+    Type: Wonder (Native)
+  Name in the Overview what the first men
+  changed. The rest of the body is native.
  
 Unveiling
   Supernatural. It does not keep natural law.

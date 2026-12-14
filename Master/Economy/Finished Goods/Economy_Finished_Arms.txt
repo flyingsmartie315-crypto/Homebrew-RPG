@@ -22,6 +22,10 @@ Same rule as tan-pits in Economy_Processing_Matrix.txt.
 Stay inside the categories below. Named examples are types within a category, not separate files.
 Core/Weaponry.txt Common cost is the mid of the band.
 
+Iron Grade re-costs a listed low-carbon weapon by Grade cost
+(Weaponry.txt §2): swap the steel for the grade metal, add heat.
+kg and smith days are the Inputs and Labour lines below, mid of range.
+
 Pre-iron alloys are not an Iron Grade. One metal.
 Shop factor on the listed low-carbon ticket
 (Economy_Processed_Goods.txt):
