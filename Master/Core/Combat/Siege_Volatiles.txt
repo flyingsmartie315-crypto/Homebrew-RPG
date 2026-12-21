@@ -145,7 +145,7 @@ Sight-line
 - These formulas resolve the payload after it is delivered
   by an engine (trebuchet, mortar, rack, or thrown pot).
 - Engine accuracy and scatter are resolved first
-  (Artillery or BS). This file then applies the effect
+  (Trade (Siegecraft) or BS). This file then applies the effect
   at the impact point.
 - Multiple charges in the same area add weight before
   calculating radius and damage, unless the GM separates them.

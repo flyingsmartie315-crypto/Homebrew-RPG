@@ -5,7 +5,7 @@
 #   Core_Combat.txt          ordinary Actions and Turn structure
 #   Weaponry.txt             personal arms (engines are not rows there)
 #   Economy_Finished_Siege_Arms.txt   material and labour cost
-#   Core_Characteristics_Skills.txt   relevant Skills (Artillery, Engineering)
+#   Core_Characteristics_Skills.txt   relevant Skills (Trade (Siegecraft), Engineering)
 
 PURPOSE
 Siege engines are not weapons a single character swings.
@@ -24,9 +24,11 @@ Action economy for the engine itself.
 Engine
   The machine. It has no WS or BS of its own
   unless a specific entry says otherwise.
-  The crew uses the Artillery Skill (or Engineering for
-  setup and repair). Light wall-pieces may use BS
-  when braced and Pre-Loaded.
+  The crew uses Trade (Siegecraft) to loose the engine
+  (Engineering for setup and repair).
+  The one exception is the Rampart Crossbow. It is fired
+  with BS, and needs the Crossbow Specialist Weapon
+  Talent (see Specialist Engine, below).
 
 Crew
   Minimum number of able bodies required to operate
@@ -54,6 +56,15 @@ Load / Wind / Aim / Loose
   rolls at Aim or Loose. Failure delays the Cycle
   by one Round or spoils the shot.
 
+Specialist Engine
+  The Rampart Crossbow is a Specialist Weapon (Weaponry.txt
+  §1, Crossbow group). It is fired with BS, not Trade
+  (Siegecraft). Without the Crossbow Specialist Weapon
+  Talent the shooter's BS is halved (round down) with it.
+  Every other engine here needs no Talent. It is loosed
+  with Trade (Siegecraft), an Advanced Skill (no attempt
+  at Unknown).
+
 Braced Weapon (X)
   New quality shared with certain specialist arms.
   The weapon cannot be aimed and fired until it has
@@ -64,8 +75,9 @@ Braced Weapon (X)
   and inflicts 1d10 × (X/5) blunt damage with Impact
   to the shooter’s torso (chest, armpit, collarbone).
   Moving, setting up, and reloading use the Engineering
-  Skill. A single trained man may fire a Pre-Loaded
-  braced piece using BS as normal once it is Emplaced.
+  Skill. A single trained man with the Crossbow Specialist
+  Weapon Talent may fire a Pre-Loaded braced Rampart
+  Crossbow using BS once it is Emplaced.
 
 --------------------------------------------------
 1. OPERATING RULES
@@ -84,8 +96,9 @@ Minimum Crew
   until the crew is restored.
 
 Accuracy
-  Base is the Artillery Skill of the crew leader
-  (or the average if no clear leader).
+  Base is the Trade (Siegecraft) Skill of the crew leader
+  (or the average if no clear leader). The Rampart
+  Crossbow uses the shooter's BS.
   Range bands and cover apply as for ordinary missiles
   unless a specific engine says otherwise.
   Emplaced and properly Aimed: no extra penalty.
@@ -96,6 +109,18 @@ Damage
   profile of personal weapons.
   Damage profile, range, and most special effects
   live on the projectile (bolt, stone, shot, or payload).
+  Degrees of Success (DoS) on the attack test add to
+  damage, doubled:
+    Incoming = 1d10 + type + (DoS × 2)
+    Impact: 2d10 keep the higher die, then + type + (DoS × 2).
+  This is the personal-weapon formula (Weaponry.txt §4)
+  with the DoS term doubled and no SB. The draw is
+  mechanical. The Rampart Crossbow and every other
+  engine use it. A 0 DoS hit still rolls the die and adds
+  the type value.
+  The doubled DoS applies to the damage profile on the
+  projectile. Blast, fire, and cloud effects are resolved
+  in Siege_Volatiles.txt by their own formulas, not by DoS.
   Location and Soak still apply to individual targets
   when the shot hits a person or creature.
   Against structures use the breach rules in Core_Combat
@@ -126,8 +151,10 @@ Rampart Crossbow (Mauerarmbrust)
   Special: Portable by one man via sling (22–26 lbs / 9.9–11.8 kg).
            Impossible to shoulder-fire. Must be braced on stone
            crenellation (recoil hook) or dedicated swivel frame.
-           A single trained man may fire a Pre-Loaded piece using
-           BS as normal once Emplaced. Moving, bracing, and
+           Fired with BS. Specialist Weapon: needs the Crossbow
+           Specialist Weapon Talent, or BS is halved (round down).
+           A single trained man may fire a Pre-Loaded piece once
+           Emplaced. Moving, bracing, and
            reloading use Engineering. Without brace: −40 to hit
            and 1d10 × 8 blunt Impact to the shooter’s torso.
            Effective against plate at 350–400 yards with proper bolt;
@@ -150,7 +177,7 @@ Great Tower Crossbow (Ballista de Turre)
   Qualities: Fast (20), Pre-Loaded, Braced Weapon (60)
   Special: Frame-mounted only. The bow assembly alone (~45 lbs / 20 kg) is the absolute limit for one man to carry via straps; the full assembly (110–130 lbs / 50–60 kg) stays bolted to the fortress.
            Unviable as a personal weapon. Must be braced on its permanent heavy oak timber carriage.
-           A single trained man may fire a Pre-Loaded piece using BS as normal once Emplaced.
+           Loosed with Trade (Siegecraft). A single trained man may fire a Pre-Loaded piece once Emplaced.
            Moving the assembly, seating, and reloading use Engineering.
            Without brace: −60 to hit and 1d10 × 12 blunt Impact to the shooter’s torso.
   Base cost: 45–80 gc
@@ -236,6 +263,9 @@ Oxybeles Bolt (draft)
 General
   Bolts are Pre-Loaded into the weapon before the gunner aims.
   They take the AP and Impact listed on the bolt.
+  The attack test's DoS is added doubled (Section 1, Damage).
+  The Rampart Bolt hits on the shooter's BS. The Great Tower
+  and Oxybeles bolts hit on Trade (Siegecraft).
   Against structures they count as focused breach attempts scaled to the engine.
   Ammunition is never included in the engine price.
 
@@ -302,7 +332,7 @@ Springald
 Gravity and hybrid traction machines. Damage, range, and
 reload live on the payload, not the engine. The engine
 sets crew, footprint, maximum payload, and deployment.
-Accuracy uses Artillery (or Engineering for setup).
+Accuracy uses Trade (Siegecraft) (or Engineering for setup).
 Listed Reload assumes full crew. Engineering Skill for
 setup, packing, and most loading work.
 
@@ -358,13 +388,14 @@ Tier 3: Fortress Breaker (The Warwolf Class)
 Damage profile, range, and reload are properties of the
 payload when launched from the given tier.
 Reload figures assume full crew for that tier.
-All use Artillery Skill to hit unless noted.
+All use Trade (Siegecraft) to hit unless noted.
+Payload damage takes the doubled DoS (Section 1, Damage).
 
 Rough Fieldstone (unrefined rubble)
   Tier 1: Damage (1, 10, 2)  Range 250/400  Reload 3
   Tier 2: Damage (2, 10, 4)  Range 200/350  Reload 6
   Tier 3: Damage (3, 12, 8)  Range 150/250  Reload 12
-  Special: Inaccurate. −10 to Ballistic / Artillery test to hit.
+  Special: Inaccurate. −10 to the Trade (Siegecraft) test to hit.
            Shifting aerodynamics.
 
 Masonry-Cut Sphere (chiseled limestone)

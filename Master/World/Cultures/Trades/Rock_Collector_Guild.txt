@@ -425,5 +425,51 @@ Price
   A fault on the plate still comes off the
   closed price. It does not become a raw sale.
 
-
+--------------------------------------------------
+15. HISTORICAL NOTE: THE WEANT BOLT
+--------------------------------------------------
+ 
+The first Rampart Crossbow was made in Highmarch
+by Oswald Weant, a wealthy artisan craftsman.
+In the year 1209 A:D
+Cross-ref: Siege_Weapons.txt,
+Economy_Finished_Siege_Arms.txt.
+ 
+Its first proof was not a wall. Weant lent his
+prototype to a Rock Collector crew for a False
+Moon hunt, to show what it could do. The crew
+built a braced post on the ridge in the weeks
+of the ground, as they built everything else.
+ 
+The night
+  The javelins went in. The animal roared and
+  came for the line.
+  The first bolt missed.
+  The second bolt missed.
+  Loading the third, the nut slipped under the
+  windlass. The loader lost a handful of fingers
+  in the groove. The bolt was seated anyway.
+  The third bolt killed it.
+ 
+How one bolt felled it
+  It went in through the open mouth, at the
+  roar, and up into the skull. A large adult,
+  dead on its feet in a single shot.
+  It is the only clean one-bolt kill the guild
+  will admit to.
+ 
+What the guild took from it
+  The plate was untouched. Not a mark on the
+  back. That is what the crew talked about
+  afterwards, not the kill.
+  Two misses, a ruined hand, and one shot that
+  will not come again. That is what the elders
+  talked about.
+ 
+The story is told in two ways. To gunners and
+to Weant's heirs it is the night the bow proved
+itself. To the rope crews it is the night a man
+gave his fingers for a lucky shot, and the
+reason the lane is still cleared and the pikes
+still carried.
 

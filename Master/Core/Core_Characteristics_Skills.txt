@@ -1360,7 +1360,10 @@ Trade (various) *
   Parents:  listed on the specialism; default Intelligence,
             Agility
   Use:      a specific craft. Trade (Armourer), Trade
-            (Gunsmith), Trade (Herbalist), Trade (Brewer).
+            (Gunsmith), Trade (Herbalist), Trade (Brewer),
+            Trade (Siegecraft). Siegecraft is the aiming and
+            working of crew-served siege engines (Siege_Weapons.txt),
+            not the Rampart Crossbow (BS).
             Trade (Armourer) cannot blow glass. Each
             specialism is its own Rank.
 
@@ -1442,7 +1445,7 @@ names the chain for the situation. Guide, not closed:
   Irregular raiders     Outdoor Survival, Concealment,
                         Silent Move, Track, Secret Signs
   Protracted sieges     Academic Knowledge (Engineering),
-                        Trade (building), Evaluate,
+                        Trade (building), Trade (Siegecraft), Evaluate,
                         Navigation (logistics and ground)
   Nomadic riders        Ride, Animal Care, Outdoor Survival,
                         Navigation

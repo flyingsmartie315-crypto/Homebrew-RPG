@@ -105,7 +105,9 @@ Specialist Groups (Talent required)
   Two-handed
   Longbow
   Crossbow          (Medium is Ordinary; Heavy, Repeater,
-                     Pistol if the table says Crossbow)
+                     Pistol if the table says Crossbow.
+                     The Rampart Crossbow of Siege_Weapons.txt
+                     is also this group.)
   Cavalry
   Sling             (Staff Sling)
   Parrying          (Main Gauche)
