@@ -63,5 +63,9 @@ Rain-shadow is the character of the interior. Do not write lush Heartlands clima
 Rivers in the dry basins should rise on the Spine if they run in Highsun.
 People of this geography: not yet filed.
 
+Latitude: 21.4°N to 28.9°N (measured from the north pole: 5,211 miles to the northernmost point, 5,851 to the southernmost).
+Under Solin's cooler light this feels like Earth's 36°N to 49°N at low elevation. See Region_Latitudes.txt.
+The Orosian Spine runs much colder with height (about 6.5°C per km).
+
 A Geographic Region does not take a Biome line or Environmental Scores.
 It inherits the biomes of its Local Regions.

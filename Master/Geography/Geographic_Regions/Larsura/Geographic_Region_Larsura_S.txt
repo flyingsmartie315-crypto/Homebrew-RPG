@@ -1,0 +1,43 @@
+# Geographic_Region_Larsura_S
+# Working title. In-world name not locked.
+# Status: DRAFT.
+
+Visual Reference
+maps/Map_Geographic_Region_Larsura.png
+The yellow-shaded southern block on the Larsura split map.
+
+Overview
+A warm coastal lowland and hill country on the Axian Sea, below the southern rim of Larsura E. Wooded hills and foothill ranges fall to a river-cut coastal plain with marsh and islets along the shore. It is the lowest, warmest, and best-watered of the three regions. It spans 9.1°N to 16.5°N, which on Virath feels like Earth's 25°N to 35°N: warm year-round, with a wet season and a dry season. The region reaches south into the Axian like a peninsula, facing the gulf and the peninsula on the far shore where the Endless Spire stands.
+
+Location & Borders
+The southern lowland of Larsura, on the Axian's north shore, between Larsura W and the Axian's eastern basin.
+
+borders:
+- North: Larsura E (southern foothills)
+- Northeast: Larsura E
+- East: Axian Sea (eastern basin)
+- Southeast: Axian Sea; the peninsula and the gulf of the Endless Spire beyond
+- South: Axian Sea
+- Southwest: Axian Sea (central reach)
+- West: Axian Sea; Larsura W
+- Northwest: Larsura W
+
+Shared / Border Local Regions
+- [The southern foothills] — shared with Larsura E
+- [The south-eastern foothills above the coast] — shared with Larsura W
+
+Local Regions
+- [Not yet defined]
+
+Notable Features
+- About 2,345 miles of coastline on the Axian Sea: river mouths, marsh, islets
+- A river system draining the foothills to a fertile coastal plain
+- Wooded hill country and foothill ranges below the rim of Larsura E
+- The nearest land in Larsura to the Endless Spire, which stands across the water to the south
+
+Notes
+Area: about 353,320 square miles by flat-map measure; about 345,000 square miles corrected for latitude (9.1°N to 16.5°N).
+Latitude: measured from the north pole, 6,270 miles (north) and 6,900 miles (south). A little larger than Anatolia.
+The warmest and best-watered of the three. Likely the breadbasket and the sea-gate of Larsura.
+Proposal (see First_Men_Megastructures.txt): the Axian Crossing of the First Roads makes landfall here, making this region the chokepoint on the middle Axian.
+Define Local Regions around the river plain, the coast, and the hill country.

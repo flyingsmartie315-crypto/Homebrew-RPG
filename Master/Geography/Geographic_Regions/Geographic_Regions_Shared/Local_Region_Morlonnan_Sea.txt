@@ -1,0 +1,123 @@
+# Morlonnan Sea
+# Name locked: the Morlonnan Sea. Root: Morlonna (Syllvani, "the motionless sea").
+# Status: DRAFT. Oceanic Local Region. Scores use OCEANIC meanings (Geography_Rules.txt).
+
+Overview
+A small sea held in a box of stone. Murvora's sea-wall stands sheer along the north shore, the Appolasian rim closes the south, and the water between lies so still that the cliffs stand in it twice. It is clear to a depth that unsettles first-time sailors: the bottom shows where any other sea would be green murk. Crisallyn, the great lake to the east, empties into it, and the water is brackish: half sea, half lake. Reputed the most beautiful sea on Virath, for the water itself and for the views it gives of both shores.
+
+Biome: Gulf
+Sub-biomes: Cold sea, Shelf, Boreal
+Gulf is the enclosed water. Cold sea is its temperature class. Shelf is the southern shallows. Boreal is the climate of the shores and carries the seasonal template.
+Salinity: brackish. Low-salt from Crisallyn's outflow. Freshest at the outflow, saltiest at the Mouth.
+
+Environmental Scores (OCEANIC)
+Temperature: 2 | Rainfall: 2 | Human Density: 3 | Flora: 3 | Fauna: 3 | Topography: 3 | Hydrology: 1
+Harvest aggregates: the rounded mean of the water features below.
+Point sites are not averaged in.
+
+Height: not used. Height is a land label.
+
+Seasonal modifiers: Boreal
+
+Visual Reference
+maps/Map_Local_Region_Morlonnan_Sea.jpeg
+Same stem as this text file.
+
+--------------------------------------------------
+AREA LOCK
+--------------------------------------------------
+Water area: about 2,589 square miles by flat-map measure; about 2,070 square miles corrected for latitude (about 37°N).
+For scale: about the size of Delaware. Small for a sea; large for a sound.
+
+Component breakdown: not locked. Measure the southern shelf and the deep central basin from the map when ready.
+
+--------------------------------------------------
+ETYMOLOGY & NAME LOCKS
+--------------------------------------------------
+The Morlonnan Sea
+Original form: Morlonna, Syllvani, from môr (sea) and llonydd (still, motionless)
+Locked modern form: the Morlonnan Sea (Morlonna taken as the root; -n adjectival, as Coritanian from Coritania)
+Drift type: formal (kept by scholars and the Syllvani)
+Gloss: the motionless sea
+
+Kyrrsjø
+Original form: Jarn translation of Morlonna, from kyrr (calm, still) and sjór (sea)
+Status: proposed, not locked
+Drift type: ordinary wear (the shore-folk's everyday name)
+Gloss: the still sea
+
+--------------------------------------------------
+WHY IT IS CLEAR AND CALM
+--------------------------------------------------
+Calm: the sea is walled on both long sides. Murvora's cliffs break the polar and Meridian wind from the north; the Plateau rim shelters the south. Fetch is short and the mouth is narrow, so ocean swell dies before it gets in.
+Clear: almost nothing that reaches the Morlonnan Sea carries silt. Its largest source is Crisallyn, a great lake of about 124,000 square miles (flat-map) that acts as the settling basin for the whole interior. By the time that water spills out at Crisallyn's western end, the sediment is on the lakebed, as the Rhône leaves Lake Geneva clear. Murvora's own rivers run into the fjords, and the fjord sills trap their silt. Cold water and the short summer keep plankton blooms thin.
+Brackish: the steady freshwater inflow keeps salt low, as in Earth's Baltic. Salt water comes in only through the narrow Mouth and sits deeper; the fresher water lies on top. Life is a mix: hardy sea species in the deep and toward the Mouth, lake species pushing out from the outflow.
+Consequence: Hydrology 0 on most of the open water, the rarest score on the scale. The region line is 1 only because the mouth and shallows move.
+
+--------------------------------------------------
+NOTABLE FEATURES
+--------------------------------------------------
+Each water feature has its own Harvest scores (0–5, OCEANIC).
+A biome line is given only when the feature is not the region Biome.
+
+- The Glass (central basin)
+  The open middle of the sea. Moderate depth, dead calm, the bottom visible far out from shore. The reflections of both coasts are sharpest here. Working name.
+  Temperature: 2 | Rainfall: 2 | Human Density: 3 | Flora: 3 | Fauna: 3 | Topography: 3 | Hydrology: 0
+
+- Murvora Sea-Wall (southern cliff-foot)
+  The cliffs drop straight into deep water, with no beach and no shelf. Boats can lie almost against the rock. Seabird colonies on the faces; little weed on the wall.
+  Shared feature; full write-up lives in Geographic_Region_Murvora.txt and its Southern Shore Local Region when written.
+  Biome: Cold sea
+  Temperature: 2 | Rainfall: 2 | Human Density: 2 | Flora: 2 | Fauna: 3 | Topography: 4 | Hydrology: 1
+
+- The Fjord Mouths
+  Where Murvora's fjords open into the Morlonnan Sea. Deep at the sill-cut, still water, the busiest water on the sea: every fjord's boats come out this way.
+  Shared feature; the fjords themselves belong to Murvora's land Local Regions.
+  Temperature: 2 | Rainfall: 2 | Human Density: 4 | Flora: 2 | Fauna: 3 | Topography: 4 | Hydrology: 0
+
+- The Rim Shallows (southern shelf)
+  Shallow water under the Appolasian rim. Kelp forest in clear water: light reaches the floor, so growth is thick. The richest fishing on the sea.
+  Biome: Shelf
+  Temperature: 2 | Rainfall: 2 | Human Density: 2 | Flora: 4 | Fauna: 4 | Topography: 2 | Hydrology: 1
+
+- The Crisallyn Outflow
+  Where the great lake enters the sea. A broad steady current of fresh, very clear water. Fresh enough near the outflow for lake fish, and rich where lake and sea life meet. Busy: it is the water road between the sea and the whole interior.
+  Shared feature; Crisallyn's own write-up lives in Local_Region_Crisallyn.txt.
+  Temperature: 2 | Rainfall: 2 | Human Density: 4 | Flora: 3 | Fauna: 4 | Topography: 2 | Hydrology: 1
+
+- The Mouth
+  Where the Morlonnan Sea opens to the wider sea. The only place on the Morlonnan Sea with real waves, and the only way in for ships. Location on the map not locked.
+  Biome: Cold sea
+  Temperature: 2 | Rainfall: 3 | Human Density: 4 | Flora: 2 | Fauna: 3 | Topography: 3 | Hydrology: 2
+
+Region mean (Harvest): Temperature 2.0 | Rainfall 2.2 | Human Density 3.2 | Flora 2.7 | Fauna 3.3 | Topography 3.0 | Hydrology 0.8
+Rounded: 2 | 2 | 3 | 3 | 3 | 3 | 1
+
+Linked Settlements
+None on the water. Shore settlements belong to the land Local Regions on either side:
+- North shore: Murvora's fjord settlements (Southern Shore / fjord Local Regions, not yet written)
+- South shore: Appolasian rim (Plateau Syllvani ground; settlement on this face not yet decided)
+
+Lesser / Scattered / Seasonal
+- Fish-weirs and kelp-cutting stations
+  Seasonal camps on the Rim Shallows' edge, worked from boats.
+- Seabird ledges
+  Egg and feather harvest on the cliff faces, reached by rope from above or boat from below.
+
+Notes
+Access
+By water only. The Mouth is the one entry for seagoing ships. The Crisallyn Outflow is the road inland. From the north, every fjord opens into the Morlonnan Sea; from the south, the Plateau rim allows descent only where the Syllvani permit it.
+
+Goods
+Fish, kelp, seabird eggs and down, fjord timber shipped out through the Mouth. Interior trade comes down Crisallyn and out through the sea. Trade crosses between the fjords on calm water that small boats can work almost year-round.
+
+Population
+No permanent population on the water. See the shore regions.
+
+Seasons
+Boreal template. Longnight brings cold and shorter days, but the sea stays calm; ice at the fjord heads in the hardest winters is possible but not locked. Highsun is the season of the views and of visitors.
+
+The Morlonnan Sea is crossed in a day under oar. It is a sea people come to look at, not one they fear.
+
+Wildlife
+Not yet written. Bestiary note: brackish water passes both Marine and Freshwater Domains. Marine toward the Mouth and in the deep; Freshwater near the Crisallyn Outflow.

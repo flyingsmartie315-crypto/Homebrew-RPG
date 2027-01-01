@@ -1,0 +1,44 @@
+# Geographic_Region_Larsura_E
+# Working title. In-world name not locked.
+# Status: DRAFT.
+
+Visual Reference
+maps/Map_Geographic_Region_Larsura.png
+The orange-shaded eastern block on the Larsura split map.
+
+Overview
+A high, enclosed basin ringed by mountains, with a great inland sea at its heart. The ring is complete on every side: the dividing ridge with Larsura W to the west, ranges to the north, a heavy mountain wall to the east, and foothills to the south above Larsura S. Ringed on all sides, the basin sits in rain shadow: dry, bright, and continental, with hot summers and cold winters under Solin's cooler light. It spans 13.9°N to 31.9°N, which on Virath feels like Earth's 30°N to 50°N. The inland sea has no outlet to the Axian. Rivers run down from the rim into it and end there, so its waters are likely salt or brackish. The basin floor around the sea is open steppe and dry plain; the rim is high, cold, and clear-aired.
+
+Location & Borders
+The eastern and largest third of Larsura: the mountain-ringed basin of south-central Erevania, inland from the Axian.
+
+borders:
+- North: Erevanian interior; northern ranges
+- Northeast: Erevanian interior, toward the Colocolo Spine
+- East: the eastern mountain wall; Erevanian interior beyond
+- Southeast: foothills; the Axian's eastern basin beyond
+- South: Larsura S
+- Southwest: Larsura S / Larsura W
+- West: Larsura W (the dividing ridge)
+- Northwest: Larsura W (northern rim)
+
+Shared / Border Local Regions
+- [The dividing ridge] — shared with Larsura W
+- [The southern foothills] — shared with Larsura S
+
+Local Regions
+- [Not yet defined]
+
+Notable Features
+- The inland sea: about 299,374 square miles by flat-map measure (about 272,000 corrected), the largest body of inland water in the region. No outlet; likely salt or brackish
+- A complete mountain ring: the classic enclosed basin, and the shape that gave the Pionari survey designation CLAUSURA
+- High, dry, clear air on the rim
+- Rivers from the rim feeding the sea, with fertile margins along their courses
+- Open steppe and dry plain on the basin floor
+
+Notes
+Area: about 1,392,095 square miles by flat-map measure, including the inland sea; about 1,280,000 square miles corrected for latitude (13.9°N to 31.9°N).
+Latitude: measured from the north pole, 4,954 miles (north) and 6,491 miles (south). Roughly twice Earth's Iran. The inland sea alone is nearly twice Earth's Caspian Sea.
+The most enclosed and most defensible of the three. Likely the heartland of Larsura.
+First Men remnants (proposal, see Peoples_Pharene.txt): Ingenari tracking stations on the ring-mountain peaks; water works under the basin floor.
+Define Local Regions around the inland sea, the basin floor, and the mountain rim.

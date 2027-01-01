@@ -28,6 +28,36 @@ Short / common: Syllvs
 Naming note: Personal and place names often carry a Welsh-flavoured layer (e.g. soft consonants, melodic endings, occasional “ll”, “dd”, “rh” sounds) blended into the sing-song Latin base. This gives the Syllvani a distinct phonetic texture without breaking the overall Romance feel.
 
 --------------------------------------------------
+NAMING
+--------------------------------------------------
+Rule of thumb: a Welsh root with Latin softening on the end (-is, -a, -an, -or, -ell, -en).
+Keep ll, dd, rh, and w-as-vowel sparing. One per name is enough.
+
+Living patronymic (Plateau use)
+The Record knows every line, so the Plateau needs no fixed surname. A name is a short recitation.
+- ab before a vowel, ap before a consonant: son of.
+- verch: daughter of.
+- Formal: three generations. Daily: one.
+  Madoc ab Ovein ap Gruffin. Elinwy verch Cadell. Rhodri ap Ithel.
+A Rememberer may demand the long form, ten or twenty names deep. Getting it wrong is shameful.
+
+Fused patronymic (offshoots and outsiders)
+Off the Plateau the ap / ab fuses into a fixed surname.
+ab Ovein → Bovein. ap Rhydd → Prydd. ab Ithel → Bithel. ap Huwen → Puwen. ab Einon → Beinon. ap Madoc → Padoc.
+A Syllvani who hears a fused name knows at once the bearer has lost the Record.
+Common among Cortani, Kannavi, and Coritanian commoners with Syllvani blood.
+
+Steward-line house names (the charge, not the person)
+A Steward holds a grove, a pass, or a lake-reach. The house name is the charge.
+Tree and ground: Derwenis (oak), Ywenna (yew; burial-groves), Celynor (holly), Gwernallis (alder; lake-margin), Bedwen (birch), Onnalis (ash), Draenell (thorn; pass and hedge wardens).
+Place: Llynvetha (the old lake), Brynsilva (the wooded hill), Cwmallen (the valley), Rhosarra (the moor), Carregwyn (the white stone; keepers of a Pionari station), Afonell (the river; sea-gate and riverside line).
+Office (Rememberer lines): Caermemor (fort of memory), Llyfrellis (of the book), Custodd (the warden).
+
+Bynames
+Stack onto a patronymic or a house name.
+Llwyd / Llwydo (grey). Gwyn / Gwynna (fair, blessed). Du / Duan (dark). Goch / Gochel (red). Vychan (the younger). Hen (the elder). Mawr (the great). Bach / Bachell (the small; fond or mocking). Ddall (the blind; a Rememberer who recites without reading).
+
+--------------------------------------------------
 SHARED CLAIM
 --------------------------------------------------
 - Descent from the First Blood who shaped Virath’s living face
@@ -54,13 +84,69 @@ Long-term thinking. With a clearer view of history, the Syllvani plan across cen
 Stewardship as lived practice rather than myth. Because they remember what their ancestors actually did, the duty to maintain the green world feels immediate and practical, not abstract.
 
 --------------------------------------------------
+THE TRUE FIRST MEN
+--------------------------------------------------
+The oldest unbroken lineage on Virath. The Pionari landed on their Plateau. They never left it.
+Every other people descends from a later wave, or from Syllvani who left: Cortani, Kannavi.
+Their claim is not "we were first". It is "we are still here, and we still remember".
+Their ancestors seeded or engineered most life on Virath. The green world is, to them, family work.
+Hall-line: "Others have histories. We have a Record."
+
+--------------------------------------------------
+THE RECORD
+--------------------------------------------------
+The Syllvani Record is the written memory that survived the Dark Age on the Plateau.
+It is the best source on the deep past in the world.
+
+GM META — INTACT, NOT HONEST
+The Record survived. Then it was curated.
+What it keeps true:
+- The order of the waves: Pionari, Ingenari, then the Multitude.
+- That the Unveiling grew with the coming of the many.
+- That the False Moon came before the collapse, not after.
+What it edits:
+- The Pionari were not bystanders. With the Ingenari they held the world against the Multitude. That was the civil war.
+- The Aperti are the official villain, blamed for the souring of the land and the coming of the Unveiling. Convenient. Partly true.
+- The tilt-work and the terraforming are told as "shaping the green", not as engineering.
+Ask the right Rememberer and get the truth. Ask the wrong one and get the edit.
+The canon sin is forgetting the sequence. The deeper sin, among Rememberers, is keeping the wrong copy.
+Not locked: whether the curation was a deliberate lie or an honest drift across millennia, and how close to the truth the highest Rememberer may get.
+
+--------------------------------------------------
+THE DOCTRINE OF FEW
+--------------------------------------------------
+The only people whose Record links numbers to the dark.
+"Many make the night." The Plateau is kept small on purpose.
+- Hold-sizes are capped by law. Surplus children go out: to the Cortani, the Kannavi, client holds, or as grove-wardens on the rim.
+- Mixed blood is controlled on the Plateau. The deeper reason is count, not purity.
+- Stingy aid in the Whitmark wars was not isolationism alone. A large, unified Coritania frightens them.
+- The Plateau is quiet: fewer manifestations, fewer mutant births, a False Moon that seems smaller over the lake. Outsiders read holiness. The Syllvani read arithmetic.
+Tension: every offshoot the Plateau sheds grows into a mass people. The policy makes what it fears, just over the wall.
+
+--------------------------------------------------
+THE ATTUNEMENT — THE FEY ASPECT
+--------------------------------------------------
+The Syllvani limit their numbers, in part. They also adapt to the Unveiling.
+To outsiders they have something of the fey about them: in touch with it, ancient guardians with old, deep knowledge.
+Cross-ref: Peoples_and_the_Unveiling.txt (Limit and Attune).
+- The land knows them. They have lived among their ancestors' work since the landing. The veil on the Plateau carries their print, the oldest and steadiest on Virath.
+- So the Unveiling on Syllvani ground answers in the shape of the living world: groves that seem to listen, quiet that feels watched, paths that are not where they were.
+- To a Syllvani these are kin. To an outsider they are fey.
+- They feel manifestations early, the way a gardener feels frost coming.
+- The attunement holds only while they are few and disciplined. The Doctrine of Few protects their numbers and the connection at once.
+- Guardians, not rulers. Every other people lives in a garden their ancestors planted. That is the root of both their care and their condescension.
+Not locked: long lives. The Pionari engineered life and may have engineered their own line. If so, Syllvani live long by inheritance, not by the veil, and the gift thins with every mixed line.
+
+--------------------------------------------------
 RELATION TO OTHER WAVES
 --------------------------------------------------
-Isernvolk: later arrivals from the western sea. Respected as craft-strong kin in the deep colony story; tension when they cut, mine, or press against the Plateau’s edges.
+Isernvolk: later arrivals from the western sea. Respected as craft-strong kin in the deep colony story; tension when they cut, mine, or press against the Plateau’s edges. The Record knows the Isern descend from the Ingenari, the Pionari's allies in the deep war. That is why the Syllvani respect them, and why the respect does not buy aid.
 Cortani / Berthall country: the west lip is not a closed door. Bands come down the Rhennod wall to lift ore and stock from the Bowls and the burn-villages that feed Rhônweill. Isolationist policy. Opportunist practice.
 Ordinari: Seal and elite who came with the Multitude. Bargained with or resisted when they try to allot elder land by charter.
 Novari: the Multitude. Some absorbed into Syllvani lands as labour or client peoples; others pushed into harder country. Mixed blood exists but is tightly controlled on the Plateau itself.
 Aperti: the Openers. Often blamed in Syllvani myth for the souring of the land and the coming of the Unveiling.
+Jarnvolk: proof of what small numbers do. The Syllvani study them: the Jarnvolk live by chance what the Plateau keeps by law.
+Pharene of Larsura: both adapt to the Unveiling rather than fight it. The Syllvani attune to what their ancestors planted; the Pharene engineer what they want. Each sees the other as a perversion of the art.
 
 --------------------------------------------------
 GEOGRAPHY AND CULTURE
@@ -71,6 +157,27 @@ Customs shaped by forest stewardship, lake-and-basin living, and the memory of s
 Will form one of the two main linguistic-cultural poles of the fantasy Europe layer — the softer, more melodic Romance pole (with Welsh-flavoured naming) against the Isernvolk’s harder Anglo-Germanic-Scandi pole.
 
 --------------------------------------------------
+SOCIETY AND LAW
+--------------------------------------------------
+Steward lines. A Steward holds a grove, a pass, or a lake-reach, not a people.
+Rememberers. The keepers of the Record. Gerontocratic and slow. They outlive arguments.
+The long count. The Syllvani date from the Appulse, not B:E or A:D. Their year numbers are huge and no one else uses them.
+Taboo ground. Pionari-era stations on the Plateau: seed-vaults read as mother-groves, climate works read as the breathing stones. Kept, cleaned, never opened.
+War. The passes and the bow; longbow memory runs through every offshoot. Anfarael armour (Economy_Finished_Armour). A defensive host, never a marching one.
+Long-term thinking, made concrete: forests planted for five hundred years hence; a hundred-year view of every war.
+Weakness: everything is decided at the speed of the old. Brilliant on centuries. Useless on a season.
+
+--------------------------------------------------
+LEGEND — CAPTAIN MADOC-VARD
+--------------------------------------------------
+Younger son of a Steward line, of the river-house Afonell. When the line's elder died, his brothers turned on each other.
+Madoc refused the quarrel. He took ships, itself a scandal for an inland, insular people. He sailed from a Cortani or Kannavi harbour, or from a sea-gate the river-house kept.
+He returned once and spoke of a land. He gathered the restless, and the surplus the Doctrine of Few would have shed anyway. He sailed again and did not return.
+Names: Madoc ab Ovein on the Plateau. Vard is a foreign word worn as a byname, pointed and unusual. The Rememberers prefer Madoc Custodd, to scrub the Isern word out.
+GM META: he took a copy of the Record with him: an older copy, from before the curation. Somewhere across the sea there may be a Syllvani-descended people holding the honest version. The Rememberers have every reason to call Madoc a legend and nothing more.
+Not locked: where he sailed (west to Haxonia, south to Vandria, or east along the Axian), his era (best before the Whitmark wars), and what Vard means (a sailors' byname, or mixed blood that barred him from inheriting).
+
+--------------------------------------------------
 BRANCHES
 --------------------------------------------------
 List locked ethnic groups below as they are written.
@@ -78,7 +185,7 @@ Early offshoots may live as their own Peoples_[Name].txt under Early when they a
 
 - Cortani — Coritania; horse-hall Syllvani offshoot, host people of the open hills; later absorb the Adernvolk. File: Peoples_Cortani.txt
 - Kannavi — Ebon Peninsula wood-Syllvani; Hollow-folk by nickname; majority in Kannavald Deepwood; Nordic layer on Syllvani speech. File: Peoples_Kannavi.txt
-- [Branch] — [one-line seat and character]
+- [Branch] — [one-line seat and character]  (open slot; a sea-branch, or Madoc's lost colony, are candidates)
 
 Branches differ by which part of the Plateau or its immediate rim they hold and how strictly they keep the old taboos. Offshoot stocks off the fortress-heartland are listed here and filed under Early.
 
@@ -91,7 +198,7 @@ Standalone. Does not replace prior sections. Empty lines mean the point is not l
 1. Social Order & Stratification
 * Social Hierarchy: Isolationist fortress-basin. Steward lines. Offshoots (Cortani, Kannavi) are listed, not ruled from here as a daily crown.
 * Power Dynamics: Terrain advantage. Slow decisions. Mixed blood on the Plateau tightly controlled.
-* Social Mobility: Not locked. Client Novari exist; access is gated.
+* Social Mobility: Client Novari exist; access is gated. Outward, not upward: surplus children are shed to the offshoots and the rim.
 2. Etiquette, Honor, & Taboos
 * Public Deference: Inward. Outsiders are seasonal problems.
 * Hospitality Codes: Stingy aid (Whitmark-war pattern). Isolationist policy, opportunist practice on the Rhennod lip.
@@ -105,21 +212,21 @@ Standalone. Does not replace prior sections. Empty lines mean the point is not l
 4. Cultural Virtues & Vices
 * The Supreme Virtues: Continuity, stewardship as practice, decisions weighed across generations.
 * The Celebrated Vices: Coming down the wall for packed ore when policy said stay home.
-* The Unpardonable Sins: Forgetting the sequence of the Unveiling. Treating the basin as empty grass.
+* The Unpardonable Sins: Forgetting the sequence of the Unveiling. Treating the basin as empty grass. Among Rememberers: keeping the wrong copy.
 5. Family Structure & Kinship
 * Household Units: Basin and forest holds. Not locked in household form.
 * Lineage & Inheritance: Long record of lines.
-* Marriage & Partnership: Mixed blood controlled on the Plateau itself.
+* Marriage & Partnership: Mixed blood controlled on the Plateau itself. Hold-sizes capped by law (Doctrine of Few).
 * Childhood & Old Age: Education toward memory.
 6. Religious Expression & Cosmic Worldview
-* The Pantheon / Belief System: Clearer origin-memory than most. Aperti blamed in myth for souring and Unveiling.
-* Sacred Spaces & Clergy: The green and the basin as maintained work of First Men.
+* The Pantheon / Belief System: Clearer origin-memory than most. Aperti blamed in myth for souring and Unveiling. Record-piety at the core: memory, maintenance, office. No founder current is theirs by birth; the Pionari landed before the Multitude. Later borrowing from the Station-current (stewardship as an office in the Work; every grove has a keeper) and the Still-current (cooling, restraint, small numbers). Not the Wound or the Measure.
+* Sacred Spaces & Clergy: The green and the basin as maintained work of First Men. Rememberers as the nearest thing to clergy. The sealed Pionari stations as the holiest and most forbidden ground.
 * Rituals & Holidays: Not locked as a calendar.
 * The Afterlife: Not locked.
 7. Language, Lore, & Transmission of Knowledge
 * Linguistic Style: Softer Romance pole. Welsh-flavoured surface on old grove names.
 * Mythology & History: Intact Dark Age record. First Men, shaping of Virath, Unveiling sequence.
-* Education: Written record survived. Long-term outlook is the school.
+* Education: Written record survived. Long-term outlook is the school. Reciting the long patronymic is a child's first lesson.
 8. Leisure, Art, & Material Culture
 * Artistic Mediums: Record and forest-work. Not locked as a style-sheet.
 * Recreation & Sports: Not locked.
@@ -135,4 +242,5 @@ The Syllvani are defined by their long, unbroken hold on the Appolasian Plateau 
 Their name and identity are tied directly to the forest and the stewardship of the living world.
 The Welsh-flavoured naming layer is a surface phonetic feature only — it does not change the underlying Romance linguistic base.
 Jarns / Jarnfolk noted earlier as a future Isernvolk-related branch — not connected to the Syllvani line.
-A separate terraforming branch of the original Pionari stock is noted as existing in the deep past (the ones who engineered Virath’s axial tilt); their relationship to the Syllvani is still to be defined.
+The axial tilt was engineered by the Ingenari with the Pionari (World_Fundamentals.txt). The Record tells it as shaping the green.
+Open: did any Syllvani hold ever open a Pionari station, and regret it? Does the Doctrine of Few survive the Whitmark-age population boom?

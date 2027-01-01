@@ -31,7 +31,7 @@ Local Regions
 - Rhennod Marches — working name for the eastern hill country: rolling ground between the heartland river and the Rhennod wall, Ader on its south. Confirm or replace when the pink / magenta local-region file is locked.
 
 Notable Features
-- Ebon Spire — tallest peak on Virath. Inactive shield volcano. Black rock. Shared faces: Kannavald (north), Ebormark (south), Highmarch (east). Full write-up in Notes.
+- Ebon Spire — tallest peak on Virath, about 14 km (about 46,000 ft). Inactive shield volcano. Black rock. Shared faces: Kannavald (north), Ebormark (south), Highmarch (east). Full write-up in Notes.
 - Svarthorn Massif — adjacent high massif. Lower than the Spire. Same shared-face rule.
 - Marchwall Range — long northeastern range. Sits atop the Rivenstrand Walls.
 - Rivenstrand Walls — northern / northeastern sea-cliffs.
@@ -57,7 +57,8 @@ Notable Features
 
 
 Ebon Spire (locked)
-Tallest peak on Virath. Peer in bulk to an Olympus-class shield: a black mountain that owns the horizon, not a needle.
+Tallest peak on Virath. Height: about 14 km (about 46,000 ft) above sea level. Peer in bulk to an Olympus-class shield: a black mountain that owns the horizon, not a needle.
+This is past what rock should bear under Earth-like gravity. Earth's tallest shields stop near 10 km; the Spire stands higher. It is one of Virath's impossibilities: scholars argue over why it has not slumped, and none of their answers is proven.
 Inactive volcano. Black rock — basalt and scorched glass. No live fire. No plume. The Ebon name is the colour and the memory of fire, not a present furnace.
 A shield this high on an Earth-like gravity world must be vast in footprint. The “Spire” is what it reads as from the marks. Close-to, it is a black country of its own: long rising ramps, old lava benches, a dead caldera-crown.
 Shared landform. Detailed face-scores live in the local files when written:
@@ -67,8 +68,8 @@ Shared landform. Detailed face-scores live in the local files when written:
 Do not give the Spire to one local region. Svarthorn is the neighbouring massif and is lower.
 The cave-nets under the peninsula include old tubes in this rock. They are fossil. This cone does not feed Dauðavík’s live heat.
 Climb: men will try. They have tried for centuries in its shadow.
-Olympus-class here is bulk and blackness — a shield-country — not a 22-mile needle in thin air. Virath’s air is Earth-like at the marks. A true Olympus Mons summit (twenty kilometres and change) sits above any lung. No 16th-century host carries a breath that high.
-What is climbable: the ramps, the benches, a false crown. Death-zone stone. Most turn back or stay. A few names enter the songs. The dead caldera-crown remains a claim, not a road.
+Olympus-class here is bulk and blackness — a shield-country — not Olympus Mons’s height. Virath’s air is Earth-like at the marks. At 14 km the air holds about a seventh of its weight at the shore: above any lung. Men have reached Everest-height on Earth without bottled air; nobody lives for long at half again that height. No 16th-century host carries a breath that high.
+What is climbable: the ramps, the benches, a false crown. Above about 8 km, death-zone stone. Most turn back or stay. A few names enter the songs. The dead caldera-crown remains a claim, not a road.
 Do not give bottled air to make the summit ordinary.
 
 
@@ -76,6 +77,10 @@ Notes
 Travel is easy on the Westmark floors and river, harder in Highmarch, and slow in Kannavald. The Marchwall / Rivenstrand side is a wall more than a road. The Rhennod is the Plateau’s lip, not a peninsula range to be crossed lightly.
 The peninsula was tamed from near-continuous forest after the Isern landing. Kannavald is what the taming did not finish.
 Culture on this geography is Isernvolk marks with a Kannavi wood-minority (majority only in the Deepwood). East of the Rhennod the modern division is the Appolasian Plateau. South of the Ader is Coritania.
+
+Latitude: 31.6°N to 37.1°N (measured from the north pole: 4,516 miles to the northernmost point, 4,981 to the southernmost).
+Under Solin's cooler light this feels like Earth's 47°N to 57°N at low elevation. See Region_Latitudes.txt.
+Kannavald, Highmarch and the Spire's ramps run colder with height (about 6.5°C per km).
 
 A Geographic Region does not take a Biome line or Environmental Scores.
 It inherits the biomes of its Local Regions.

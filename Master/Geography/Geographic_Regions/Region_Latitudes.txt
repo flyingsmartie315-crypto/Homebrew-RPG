@@ -1,0 +1,22 @@
+# Region_Latitudes.txt
+# Latitude of each geographic region, from measured distance to the north pole.
+# Formula: latitude = 90 − (miles from north pole ÷ 85.33)
+#   (85.33 = 15,360 miles pole to pole ÷ 180°)
+# North–south distances are true on the map; this method is exact to the map's scale.
+# "Feels like" uses the Solin rule of thumb: Virath latitude X ≈ Earth X + 15° to 20°.
+
+Region                   Pole dist (N / S)   Latitude            Feels like Earth
+-----------------------  ------------------  ------------------  ----------------
+Dauðavík                 2,377 / 4,015       62.1°N – 43.0°N     58°N – 82°N
+Murvora                  4,150 / 4,560       41.4°N – 36.6°N     52°N – 61°N
+[Unnamed] Lakelands      4,384 / 4,766       38.6°N – 34.1°N     49°N – 59°N
+Ebon Peninsula           4,516 / 4,981       37.1°N – 31.6°N     47°N – 57°N
+Appolasian Plateau       4,571 / 5,360       36.4°N – 27.2°N     42°N – 56°N
+Coritanian Heartlands    4,981 / 5,356       31.6°N – 27.2°N     42°N – 52°N
+Valenidia                5,211 / 5,851       28.9°N – 21.4°N     36°N – 49°N
+Saturnia                 5,080 / 6,042       30.5°N – 19.2°N     34°N – 50°N
+Larsura W                5,040 / 6,234       30.9°N – 16.9°N     32°N – 51°N
+Larsura E                4,954 / 6,491       31.9°N – 13.9°N     29°N – 52°N
+Larsura S                6,270 / 6,900       16.5°N –  9.1°N     24°N – 37°N
+
+Elevation adds further cold: about 6.5°C per km (Kannavald, the Plateau rim, the Larsura ring).

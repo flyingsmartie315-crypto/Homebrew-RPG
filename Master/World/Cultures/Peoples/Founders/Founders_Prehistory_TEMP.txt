@@ -1,0 +1,140 @@
+# Founders_Prehistory_TEMP.txt
+# Temporary brainstorm. Locked items are marked; everything else is proposal.
+# GM-ONLY: Earth names appear here for the GM. They never appear in a hall-book.
+
+================================================================================
+LOCKED BY USER
+================================================================================
+- A living people still writes a descendant of the Thousand Signs (Mandarin).
+- PIONARI: of European stock. Their explorator ship was commissioned by the
+  European superpower of old Earth.
+- INGENARI: a coalition of teams and crews representing the power blocs of old
+  Earth. Every superpower wanted a share.
+  - The Isernvolk descend from the Northern European part of that wave.
+  - Elsewhere the Ingenari branch out. One major player represents China.
+- Europe, holding first claim, made sure the security contingent was
+  primarily loyal to Europe.
+- So far, all developed cultures are of Terran European stock.
+
+================================================================================
+1. THE SHAPE OF THE CLAIM
+================================================================================
+- First claim: Europe's ship found Virath, so Europe held the founding charter
+  of the claim. The Pionari were Europe's.
+- The second wave was too big for one power to fund or crew. Terraforming
+  needed heavy industry and the guns to secure it. The other blocs bought in
+  with their engineers, factories and ships.
+- The price of entry: shares in the world. Europe's price for sharing: the
+  guns stayed European.
+- The result was a coalition with a built-in imbalance:
+  - EUROPE: the charter, the Pionari science teams, and the security contingent.
+  - CHINA: likely the largest industrial share of the Ingenari: the most
+    crews, the most factories, the most tonnage.
+  - OTHER BLOCS: smaller teams, each with its own language and its own home
+    government watching.
+- Two official languages: English (the charter's language and the Pionari
+  working tongue) and Mandarin (the largest Ingenari share). That is why the
+  caches' primers pair the Plain Hand and the Thousand Signs, and why the
+  other "Lesser Hands" appear on smaller panels.
+
+================================================================================
+2. THE OTHER BLOCS (proposals — pick, cut or rename)
+================================================================================
+These map onto the script list in First_Men_Caches_TEMP.txt:
+  Bloc (GM)                     Hand in the fragments
+  ----------------------------  -----------------------------
+  European (charter holder)     The Plain Hand
+  Chinese                       The Thousand Signs
+  Russian                       The Mirror Hand
+  Indian                        The Hanging Hand
+  Gulf / Arab                   The Hook Hand
+  Korean, Japanese              The Block Hand, the Brush Hand
+  Smaller crews                 The Lesser Hands
+Not all need to leave descendant peoples. Some teams may have been small,
+died out, or merged.
+
+================================================================================
+3. THE SECURITY CONTINGENT
+================================================================================
+- Europe's guarantee. It answered to the charter, not to the coalition.
+- Pre-Fall, it was the quiet fact under every negotiation. China had the
+  factories; Europe had the guns.
+- When the Multitude came, the guns were what made the coalition able to hold
+  at all. They were also why the coalition's strategy favoured European
+  ground (see section 5).
+- Who they became (proposal): the security contingent and the Northern European
+  engineering teams are the root of the Isernvolk. That fits an iron, sea and
+  frontier people with a military doctrine and a cradle in Haxonia. The
+  Isernvolk's habit of command would be the contingent's ghost.
+
+================================================================================
+4. WHERE THE THOUSAND SIGNS SURVIVED (proposal)
+================================================================================
+Erevania already mirrors Earth's great continent: a European west (the Ebon
+Peninsula), central steppes, an Anatolia/Persia south, and a vast far east.
+
+Proposal: the Chinese Ingenari bloc built and settled Erevania's eastern
+seaboard, beyond the Colocolo Spine and down the Eastern Staircase.
+- The Shore Road (First Roads) runs east along the Axian to that coast: the old
+  link between the two halves of the coalition.
+- The Staircase terraces, already in canon as a self-contained fortress
+  descent, were their redoubt in the war.
+- Today: a people (or several) of the far east who still write a descendant of
+  the Thousand Signs. To them, the Plain Hand is the hard, foreign script.
+  Their scholars hold half the cache key.
+
+Alternative: a Thousand Signs people at the Endless Spire, if the elevator
+was a Chinese-led work. Keep this as a secondary community if both appeal.
+
+Design note: like the European-stock peoples, they should be thousands of
+years diverged and regressed: their own 16th-century world built from Chinese
+roots, not a copy of any Earth China.
+
+================================================================================
+5. FAULT LINES BEFORE AND DURING THE FALL (proposals; canon still holds)
+================================================================================
+Canon: the coalition (Pionari, Ingenari, first Ordinari) held against the
+Multitude and later Ordinari. Inside that, the blocs did not agree:
+- The retreat to Erevania: the European guns chose to defend Pionari ground in
+  the west. The Chinese bloc fell back east along the Shore Road to its own
+  redoubt. The coalition fought as two fortresses at either end of one
+  continent, joined by the Axian.
+- Split loyalties: every bloc had kin among the Multitude. The Multitude came
+  from all of old Earth, carrying the four faith-currents. Some crews must
+  have wavered, some defected, some were purged. Small betrayals, not a
+  collapse of the coalition.
+- After the Fall: east and west lost each other. Two remnants, two scripts,
+  two memories of the same war. Each remembers the other's role differently.
+  That is a long-running source of friction, and of hooks.
+
+================================================================================
+6. NAMES (in-world)
+================================================================================
+The coalition's own documents used Latin forms for its waves (Pionari,
+Ingenari, Ordinari, Novari, Aperti). The blocs could be named the same way
+in GM-facing text. Proposals:
+- The Charter / Carta: the European holders of first claim
+- The Works: the Chinese industrial bloc (a nod to its share of the building)
+- The halls know none of this. To scholars, the blocs are "the peoples of the
+  Plain Hand" and "the peoples of the Thousand Signs".
+
+================================================================================
+OPEN QUESTIONS
+================================================================================
+- Where does the Thousand Signs people live? Eastern Erevania, the Spire, or
+  both?
+- Which other blocs leave living descendants, and where?
+- Do the far-eastern and western peoples have any memory of each other?
+
+================================================================================
+UPDATE: THE SPIRE CREWS (USER-LOCKED, plus proposals)
+================================================================================
+LOCKED
+- The Spire's Ingenari were a diverse grouping from many of old Earth's power
+  blocs.
+- The cohort that went north with the Novari/Aperti pilgrims to Larsura was
+  drawn from old Earth's far east.
+PROPOSED (see Larsura_Pharene_TEMP.txt, section 1b)
+- In the Sundering the crews split by bloc: Charter west to the Erevanian
+  redoubt, the Works main body east to the Eastern Staircase, the far-eastern
+  last crew north to Larsura under the Bargain, the other blocs scattered.

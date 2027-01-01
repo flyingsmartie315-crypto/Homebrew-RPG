@@ -1,0 +1,51 @@
+# Geographic_Region_[Unnamed]_Lakelands
+# Working title: the Lakelands. In-world name not locked.
+# Status: DRAFT.
+
+Visual Reference
+maps/Map_Geographic_Region_[Unnamed]_Lakelands.png
+The land held in the crook of Crisallyn: south of the Long Channel, between the lake's western and south-eastern arms, east of the Appolasian Plateau.
+
+Overview
+A country wrapped in water on three sides. Crisallyn's Long Channel runs along the north, its western arm along the west, and its south-eastern arm into the east; only the south lies open to the interior. The northern half is low, cool temperate lakeshore: open, well-watered, and softened by the lake, which keeps autumns mild and holds back the spring. South and inland the ground rises through broken mountain chains into forested highlands, cooler and wetter, cut by glens. In Longnight the lake's warm, wet air drops heavy snow on its southern and eastern shores, so the lee of Crisallyn and the highland edge take deep winters even where the lakeshore summers are kind.
+
+Location & Borders
+East of the Appolasian Plateau, south-east of Murvora across Crisallyn, in the Erevanian interior.
+
+borders:
+- North: Crisallyn, the Long Channel; the lands north of the lake beyond
+- Northeast: Crisallyn, the Long Channel toward the bend
+- East: Crisallyn's south-eastern arm; open interior beyond, and a north–south mountain chain further east
+- Southeast: open interior
+- South: open interior
+- Southwest: Crisallyn's western arm; the Appolasian Plateau's eastern rim beyond
+- West: Crisallyn's western arm; the Morlonnan Sea coast beyond
+- Northwest: the Crisallyn Outflow; Murvora beyond
+
+Shared / Border Local Regions
+- Crisallyn — the great lake on the north, west, and east. Great lake Local Region. File: Geographic_Regions_Shared/Local_Region_Crisallyn.txt. Shared shore length not yet measured.
+
+Local Regions
+Working names only. No Local_Region file locked yet.
+- The Lakeshore — the low northern and western country along Crisallyn. Cool temperate, open, the farming and settlement floor.
+- The West Highlands — the forested mountain country of the western lobe.
+- The East Highlands — the forested mountain country of the eastern lobe.
+- The Southern Marches — where the highlands fall away to the open interior on the unbounded south side. Working name only; confirm once the southern border is drawn.
+
+Notable Features
+- Crisallyn's shores — three sides of lakeshore. The region's road, larder, and climate-moderator.
+- The highland chains — broken mountain clusters across the middle and south of both lobes. Well forested.
+- The glens — sheltered valleys between the chains; the habitable ground of the highlands.
+- The waist — the narrow join between the two lobes on the north shore. Natural meeting-point of lake and highland routes.
+- Lake-effect snow belt — the lee shores and the highland edge take the heaviest Longnight snow in the region.
+
+Notes
+Latitude: 34.1°N to 38.6°N (measured from the north pole: 4,384 miles to the northernmost point, 4,766 to the southernmost).
+Under Solin's cooler light this feels like Earth's 49°N to 59°N at low elevation. See Region_Latitudes.txt.
+The highlands run colder with height (about 6.5°C per km).
+Area: about 165,623 square miles by flat-map measure; about 133,300 square miles corrected for latitude (34.1°N to 38.6°N). Close to the size of Germany. Perimeter about 1,895 miles, most of it lakeshore.
+Two countries in one region: lake-lowland and highland. Travel is easy by water along three sides and slow in the highlands, where routes follow the glens.
+People of this geography: not yet filed. Working picture: an established, settled civilisation along the Crisallyn shore, using the lake as its road; clannish cultures in the forested highlands.
+
+A Geographic Region does not take a Biome line or Environmental Scores.
+It inherits the biomes of its Local Regions.

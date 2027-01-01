@@ -10,7 +10,7 @@ Location & Borders
 East of the Ebon Peninsula and the Coritanian Heartlands. The live western lip is the Rhennod Mountains. The modern division with the peninsula is that lip.
 
 borders:
-- North: rim; unnamed highland and the great northern gulf beyond
+- North: rim; the Morlonnan Sea; Murvora beyond
 - Northeast: rim; unnamed east-continent
 - East: rim stepping down onto unnamed east-continent
 - Southeast: Sauronia
@@ -21,6 +21,7 @@ borders:
 
 Shared / Border Local Regions
 - Rhennod Mountains — western lip of the Plateau; eastern wall of the Ebon Peninsula. Highest peak: Rhön / Mount Rhön. One file. Listed here as shared border, not as a primary inner-basin region.
+- The Morlonnan Sea — the sheltered sea under the northern rim, between the Plateau and Murvora. Oceanic Local Region. File: Geographic_Regions_Shared/Local_Region_Morlonnan_Sea.txt.
 
 Local Regions
 Working names only. No Local_Region file locked yet.
@@ -45,6 +46,10 @@ Travel onto the Plateau is a climb and a permission. Travel inside is forest and
 The Ader is not a Plateau river. It is the lip-lake’s outflow into Coritania.
 Rhennod is the shared wall with the Ebon Peninsula. Do not list it as an inner Local Region on both files.
 People of this geography: Plateau Syllvani. Offshoots (Cortani, Kannavi) left the fortress. File: Peoples_Syllvani.txt.
+
+Latitude: 27.2°N to 36.4°N (measured from the north pole: 4,571 miles to the northernmost point, 5,360 to the southernmost).
+Under Solin's cooler light this feels like Earth's 42°N to 56°N at low elevation. See Region_Latitudes.txt.
+The rim runs much colder with height (about 6.5°C per km).
 
 A Geographic Region does not take a Biome line or Environmental Scores.
 It inherits the biomes of its Local Regions.

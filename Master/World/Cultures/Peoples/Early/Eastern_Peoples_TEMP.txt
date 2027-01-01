@@ -1,0 +1,254 @@
+# Eastern_Peoples_TEMP.txt
+# First-pass brainstorm: the peoples of eastern Erevania, from old Earth's
+# Asian bloc. Locked items are marked. Everything else is proposal.
+# GM-only: Earth names appear here for the GM, never in a hall-book.
+
+================================================================================
+LOCKED BY USER
+================================================================================
+- The Asian bloc's Ingenari cohorts form the founding ruling castes of the
+  east. Novari from the same civilisations make up the population.
+- China is the largest power in the bloc, one among many.
+- China's Ingenari set out to make their region a mirror of old Earth.
+- In the north-west of the eastern territories, Ingenari descendants live in
+  the First Men's hydro dams. All below must pay homage.
+- In the Sundering the bloc fragments along ethnic and national lines, which
+  gives many peoples to develop in present-day Virath.
+- Avoid copy-pasting Earth histories.
+- Distinct peoples carry an enduring "spirit" that shows through whatever the
+  environment does. The goal is "new, but reorganised".
+
+================================================================================
+1. THE BIG QUESTION: WHAT IF THE RIVERS ARE ALREADY TAMED?
+================================================================================
+Earth's Chinese history is built around rivers. Taming floods was the founding
+myth (Yu the Great) and the test of a ruler: a dynasty that lost control of
+the waters was seen as losing the Mandate of Heaven. Hydraulic works needed
+mass labour and a bureaucracy to run it.
+
+On Virath the rivers arrive already tamed, by dams the people can no longer
+build. That flips the logic:
+
+1. LEGITIMACY: FROM TAMING TO KEEPING
+   - On Earth, the ruler who tamed the river earned the right to rule.
+   - Here no one tames the river. They inherit it. The Mandate becomes
+     custody: whoever holds the dams holds Heaven's favour.
+   - This is your north-western dam-lords: kings by possession, not by deed.
+     Homage flows upstream.
+
+2. THE DYNASTIC CYCLE RUNS ON FAILURE
+   - Earth's dynasties rose and fell on floods, famines and revolts.
+   - Here the great disasters are dam failures: works no one can repair,
+     breaking one at a time over thousands of years.
+   - Each breach drowns a plain, ends a line, and moves the Mandate. History
+     in the east is punctuated by named breaches the way Earth's is by
+     wars.
+
+3. UPSTREAM IS POWER
+   - Every dam is Stígarborg at continental scale: a hostage. Whoever holds it
+     can drown everyone below.
+   - War aims to capture dams, never to destroy them. Destroying a dam drowns
+     your own prize.
+   - Mutual threat of a breach works like deterrence: long, stable peace,
+     broken by rare catastrophe. That is a very different rhythm from
+     Earth's.
+
+4. LESS NEED FOR THE GREAT LABOUR STATE (two possible directions)
+   A) Fragmented: with no floods to fight, no one needs to mobilise millions.
+      The east splits into many dam-lordships and river-states, bound by
+      homage, not by a single empire.
+   B) Centralised: keeping failing works alive needs even tighter
+      coordination. Wright-clans, inspection, and a sacred bureaucracy of
+      water.
+   LOCKED: A in politics. Fragmented kingdoms built on the hydraulic works.
+   B lives on in the clergy (section 6).
+
+5. SILT: THE REALISM HOOK
+   - Real reservoirs fill with silt over centuries. After thousands of years,
+     most reservoirs behind the First Men's dams would be silted plains, with
+     the river running over or around the crest.
+   - The dam-lords' own lands are the silted reservoir beds: dead flat,
+     enormously fertile, high above the country below.
+   - A breach no longer releases a lake. It releases a mudflow, which is
+     worse.
+   - Option: some dams are kept clear by hereditary dredging and sluicing
+     clans. Others have silted solid and are now cliffs with farmland on top.
+
+6. THE MOST FERTILE LAND IS THE MOST HAUNTED
+   - Engineered rivers and stable irrigation give the densest populations on
+     Virath.
+   - By the Unveiling's rules, density thins the veil.
+   - So the east's great plains carry the heaviest pressure from the
+     Immaterium in the world. Its faiths, rites, and the whole idea of order
+     are shaped by that. Harmony is not philosophy here; it is survival.
+
+================================================================================
+2. THE DAM-LORDS OF THE NORTH-WEST (proposals)
+================================================================================
+- Where: the gorges of the great massif (the Colocolo Spine), where the rivers
+  of the east begin. Whoever holds the headwaters holds the whole east.
+- How they live: inside the dams. Galleries, shafts and old turbine halls
+  become palaces, granaries and fortress-halls. The turbines are dead, but
+  their halls are the grandest rooms in the east.
+- Homage: water-tribute from the plains below. Grain, labour and daughters
+  go upstream; water comes down. Refuse homage, and the sluices speak.
+- Their weakness: the dams are failing. Every lord knows his house sits on a
+  clock no one can rewind. That fear drives their politics.
+
+================================================================================
+3. THE SUNDERING SPLIT: MANY PEOPLES (proposals)
+================================================================================
+The Asian bloc was many nations under one flag. In the Sundering it broke along
+those lines, and along project lines too: crews from one dam, one city, or one
+road stayed together whatever their nation.
+
+Candidate heritages (pick, cut, merge):
+- Several Chinese-rooted peoples, not one. Earth's China already held many
+  regional cultures and languages. On Virath they fragment further.
+- Korean-rooted
+- Japanese-rooted
+- Vietnamese-rooted
+- Mongolian-rooted (on the eastern edge of the central steppes)
+- Tibetan-rooted (high plateau)
+- Southeast Asian roots: Thai, Filipino, Indonesian, Malay
+- Creoles: the engineering castes' working tongue may have mixed languages:
+  Mandarin, Korean, Japanese and the coalition's English. A technical creole
+  that survives as a priestly or wright language.
+
+Plus, already placed:
+- The far-eastern last crew of the Spire, now the wrights of Larsura.
+
+================================================================================
+4. AVOIDING COPY-PASTE: A METHOD
+================================================================================
+For each people:
+1. ROOT: one Earth heritage. Language family, script, core values, aesthetic.
+2. BREAK: one Virath fact that changes their history fundamentally. Examples:
+   - A river people whose rivers were never wild (the dams).
+   - An island people who were never isolated (Ingenari shipping, then the
+     Axian trade).
+   - A steppe people sharing the grass with the Eurasian west.
+   - A plateau people living around a megastructure they did not build.
+3. EVENT: their Sundering story. What split them off, who they lost, what
+   they carried.
+4. NAME: from an Ingenari project designation or a worn-down place-name,
+   never an Earth nation-name. (Same rule as Larsura, Axian, Coriolan.)
+5. DRIFT: thousands of years. Language blends; borrowings from neighbours;
+   religion reshaped by the founder currents and the veil.
+
+The test: someone who knows Earth history should recognise the root and
+still be surprised by where it went.
+
+================================================================================
+5. THE ENDURING SPIRIT, IN WORLD (a suggestion)
+================================================================================
+On Earth, how much of a people's character is inborn and how much is carried by
+culture is argued over; the weight of evidence is on culture, language and
+history. Virath has its own mechanism that makes continuity literally true,
+without leaning on blood alone:
+- The Immaterium manifests shared belief and memory. A people's deepest
+  shared patterns leave a print on the veil, the way the four founder
+  currents did.
+- That print pushes back. Change the environment, and the same patterns keep
+  resurfacing, because the veil remembers them and feeds them back.
+- So a people's spirit is real, measurable to the Aperti, and inherited. It
+  is carried in language, rite, texts and the veil itself, and so can
+  bend, blend and be lost.
+This keeps "new, but reorganised" and makes it a feature of Virath's
+metaphysics.
+
+What tends to persist (proposals): ancestor rites, the idea of a mandate,
+examination and merit, harmony with Heaven, the written classics in the
+Thousand Signs.
+What changes: everything material, and every institution that grew from it.
+
+================================================================================
+6. THE CLERGY OF THE WATERS (proposals on a locked idea)
+================================================================================
+LOCKED BY USER
+- With no central empire, the east is fragmented kingdoms built on the
+  hydraulic controls and infrastructure.
+- One institution mediates, maintains and works the facilities. It becomes a
+  clergy, as the Church was over medieval Europe.
+- It carries the old Earth Confucian tradition.
+- Its centre is maintaining the veil and stilling its manifestations, despite
+  the size of the civilisation.
+
+THE NAME: WHERE RITE AND WATER MEET (proposal)
+- The Ingenari ran the dams through a water-conservancy authority. In
+  Mandarin, water conservancy is "shuili". The Confucian word for ritual
+  propriety is "li".
+- Over thousands of years, in the engineering castes' creole, the two words
+  run together. To the east, keeping the water and keeping the rites are the
+  same word, and so the same act. A sluice opened on time is a prayer. A rite
+  performed correctly is maintenance.
+- Name options: the Li (the institution and its discipline); the Hall of Li;
+  the Conservancy (the scholars' translation); the Still Water (the common
+  name).
+
+WHAT IT BELIEVES
+- The veil is the great work, and the dams are its body. Order in water,
+  order in names, order in hearts, order in the veil: one chain.
+- Rectification of names (the Confucian idea that things must be called
+  what they truly are): here it is literal. Wrong names and disordered
+  hearts smear the veil. Correct rite gives a crowded people one calm
+  shape. Canon already holds that discipline focuses a print and panic
+  smears one.
+- The east cannot be few, as the Syllvani try to be. It is the most crowded
+  land on Virath. So the Li does not reduce the people. It orders them.
+- The mirror of the Pharene: Larsura uses engineered belief to make the veil
+  manifest power. The Li uses rite to make it still. The two are natural
+  rivals, and each has agents in the other's courts.
+
+HOW IT WORKS
+- Examinations: entry by examination, open to every caste, as with the
+  imperial civil-service exams of Earth's China. In a land ruled by
+  Ingenari-descended houses, the Li is the one road up for a Novari
+  peasant's son. Its people are loyal to the Li, not to any king.
+- The Canon: the Confucian classics and the Ingenari engineering manuals,
+  bound together in the Thousand Signs. Load tables and inspection schedules
+  are scripture beside the sayings of the sages.
+- The calendar: a single ritual calendar across every kingdom. On False Moon
+  nights whole provinces keep the stilling rites together: silence, lamps,
+  recitation. Many people with one heart, deliberately.
+- The census as liturgy: registering every household is a sacred duty. A
+  counted, named, ordered people is a calm people.
+- The stilling corps: exorcist-engineers who inspect dams and quiet
+  manifestations with the same tools and the same rites.
+- Tithes: the water-tithe, paid to the Li in every kingdom.
+
+LI AND KINGS (Church and crown)
+- Who appoints the warden of a dam: the lord or the Li? This is the east's
+  investiture fight, and it never ends.
+- Interdict: the Li's ultimate weapon. The rites stop. The sluice-keepers walk
+  away. The kingdom goes dry, and its veil thins. Few kings survive one.
+- Merit against blood: the hereditary dam-lords and the examined clergy are
+  the east's lasting tension, its nobility against its church.
+- The Empty Throne (proposal): no emperor has ruled All-Under-Heaven since
+  the Sundering. The Li keeps the throne vacant and the Mandate in trust,
+  waiting for someone worthy. Every ambitious king wants it filled, and every
+  Li council finds a reason not to.
+
+HOW IT CAN BREAK
+- Corruption: bought examination passes and sold wardenships. Simony, by
+  another name.
+- Schism: the Keepers say never touch the First Men's works, only tend them.
+  The Renewers say learn, repair, rebuild. The east's Reformation waiting to
+  happen.
+- Breaches: every dam that fails under the Li's care is a failure of rite as
+  well as stone. A run of breaches could do to the Li what plague did to
+  Europe's Church.
+
+LINKS
+- Larsura's wrights keep a Thousand Signs engineering tradition too. The Li
+  may see them as lost brethren held captive by the Pharene.
+- The far-eastern scholars of the Li hold half the cache key.
+
+================================================================================
+OPEN QUESTIONS
+================================================================================
+- How many dams still hold water, and how many are silted cliffs?
+- Is the Empty Throne wanted?
+- Is the Li one body, or a few great schools under one canon?
+- Which heritages become peoples first, and where on the map?
+- Do the eastern peoples remember the Eurasian west, and how?

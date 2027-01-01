@@ -82,6 +82,12 @@ OCEANIC – Environmental Scores (0–5)
 Same seven categories, different meanings.
 Do not mix land meanings and oceanic meanings in the same comparison.
 
+Large lakes use these meanings too.
+A Local Region whose Biome is Lake or Great lake is scored with OCEANIC meanings.
+Its water behaves like a sea: depth, sea state, shipping.
+Ponds, rivers, and lakes that are features inside a land region keep LAND meanings.
+Oceanic meanings do not change Domain. A great lake is still Freshwater for the Bestiary gate.
+
 Temperature (water temperature)
 0 – Polar / permanently frozen surface or near-freezing
 1 – Freezing cold
@@ -209,6 +215,9 @@ Standing water of regional consequence.
 
 Great lake
 Inland sea. A crossing is a voyage.
+
+Lake and Great lake as a Local Region's Biome: score with OCEANIC meanings.
+As a feature inside a land region: score with LAND meanings.
 
 Wetland
 Fen, marsh, swamp, and flood-meadow.
@@ -426,6 +435,8 @@ Control is who holds the settlements inside them.
 
 A Local Region may belong to more than one Geographic Region when it is a natural border.
 The Local Region file exists once. Each Geographic Region lists it under Shared / Border Local Regions.
+Shared / Border Local Region files live in Geographic_Regions/Geographic_Regions_Shared/, not under any one parent.
+This holds for land and water alike (a border range, a shared sea or lake).
 
 
 --------------------------------------------------

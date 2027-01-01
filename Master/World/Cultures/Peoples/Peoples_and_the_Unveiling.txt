@@ -1,0 +1,295 @@
+# Peoples_and_the_Unveiling.txt
+# Reference: how each people meets the Unveiling.
+# Locked items are marked. Everything else is proposal.
+# Cross-ref: The_Unveiling.txt, Faiths_Overview.txt, World_Fundamentals.txt
+
+================================================================================
+0. THE GOVERNING IDEA (proposal)
+================================================================================
+The veil thins with the weight of souls (canon). What comes through is
+shaped by what those souls share: their fears, their memories, their
+expectations (canon: "discipline focuses a print, panic smears one").
+
+So each people's approach shapes the Unveiling it meets, and then keeps
+"working" because of it. An approach is not only a response. It is a
+self-fulfilling one.
+
+Two dials matter:
+  DENSITY  — how many souls press on the veil (how thin it is)
+  COHERENCE — how alike their belief is (how sharp the print is)
+Crowded and coherent: strong, shaped manifestations.
+Crowded and incoherent: strong, smeared, monstrous ones.
+Sparse and coherent: few, intimate, specific ones.
+Sparse and incoherent: almost nothing.
+
+================================================================================
+1. THE APPROACHES
+================================================================================
+
+CONFRONT — THE ISERNVOLK  [approach LOCKED]
+  They face it with steel in hand, culling the monsters in the dark canopy.
+  Proposal:
+  - They expect monsters that can be killed, so their woods breed beasts with
+    flesh, hide and a throat. That is why steel works.
+  - The hunt never ends, but it never fails. It is a permanent frontier that
+    shapes a martial people.
+  - It pays: beast parts, troll plate, the Rock Collector guild.
+    (Cross-ref: Rock_Collector_Guild.txt)
+  Weakness: fear and hatred feed what they fight. The canopy is never clear.
+
+HARNESS — THE PHARENE OF LARSURA  [approach LOCKED]
+  They adapted it. Their faith is synthetic, engineered by the Aperti to
+  embed beliefs and drive the conviction that makes them manifest. The
+  ruling caste is long-lived and ageless.
+  Proposal:
+  - Their manifestations are designed: crowded and coherent, by intent.
+  - The rulers' power and agelessness are sustained by mass belief. Heresy is
+    literally fatal to them. That is the deepest reason for Larsura's
+    isolation and its spies: it cannot afford foreign ideas at home.
+  Weakness: everything rests on the faith holding.
+
+ORDER — THE LI OF THE EAST  [approach LOCKED]
+  They impose order through ritual, maintaining the veil and stilling its
+  manifestations despite the size of their civilisation. (Cross-ref:
+  Eastern_Peoples_TEMP.txt)
+  Proposal:
+  - The most crowded land on Virath, made coherent: one calendar, one canon,
+    many people with one heart.
+  - When rites lapse, what comes through is disorder: the unquiet dead,
+    wrongness, things out of their place. Order cures it because disorder is
+    the disease they expect.
+  Weakness: rigidity. A lapse, an interdict, or a run of breaches is
+  catastrophic.
+
+NONE (INTIMATE) — THE JARNVOLK OF DAUÐAVÍK  [LOCKED]
+  Few in number, isolated. They never needed an approach of their own.
+  Their manifestations are few but personal, and this shapes their faith:
+  the history of their ancestors manifests as minor deities.
+  Proposal: how the faith works
+  - Sparse and coherent. A small, tight, superstitious island concentrates
+    belief without diluting it. Not demons: the dead who know your name.
+  - Saga is liturgy. Retelling a forebear's deeds is worship, and it is what
+    gives the forebear form. Genealogy is theology.
+  - The remembered dead rise into minor deities of kin and place: a
+    founder who guards one harbour, a drowned captain who walks one family's
+    shore, a grandmother who still keeps a house.
+  - A god is as strong as its memory. A house that forgets its dead loses
+    its gods. Feuds over whose ancestor did what are feuds over divinity.
+  - The gods are local. A Jarn who leaves the island leaves them behind, or
+    keeps them faintly by telling their sagas abroad.
+  Weaknesses:
+  - No institution for crowds: no hunters, no rites of stilling.
+  - Abroad: "shore-dread". Jarn crews feel the crowded mainland, and what is
+    crowded in with it.
+  - Growth: if the Jarnvolk multiply, their ancestors stop being one
+    family's and become everyone's. Shared by many, a house-god swells into
+    something larger and stranger. That is how their small gods could
+    become the mainland's kind.
+  Note: Dauðavík is the north's great crossing. Every ship brings mainland
+  fears ashore. The Jarnvolk may guard their island's thin numbers more
+  jealously than any law.
+
+LIMIT AND ATTUNE — THE SYLLVANI  [LOCKED in part]
+  LOCKED
+  - They limit their numbers, in part. They also adapt to the Unveiling.
+  - To outsiders they have something of the fey about them. They are in touch
+    with it: ancient guardians with old, deep knowledge.
+  - Their ancestors, the Pionari, literally seeded or engineered most life on
+    Virath.
+  - Very long-term in their thinking.
+  Proposal: how the attunement works
+  - Sparse and coherent, by discipline rather than by chance. What the
+    Jarnvolk get by accident, the Syllvani keep on purpose.
+  - The land knows them. They have lived on the Plateau since the landing,
+    longer than anyone, among life their ancestors made. The veil there
+    carries the oldest and steadiest print on Virath: theirs.
+  - So the Unveiling on Syllvani ground answers in the shape of the living
+    world. Groves that seem to listen, paths that are not where they were,
+    a stillness that watches. To a Syllvani these are kin. To an outsider
+    they are fey.
+  - They feel manifestations early, the way a gardener feels frost coming.
+  - Why they stay few: the attunement only holds while they are few and
+    disciplined. The Doctrine of Few protects their numbers and their
+    connection at once.
+  Weaknesses
+  - Slow: brilliant on centuries, useless on a season.
+  - Fading: every generation shed over the wall, and every mixed line, thins
+    what they are.
+  - Custodial pride: if their ancestors planted the world's life, everyone
+    else lives in their garden. They do not always hide that they think so.
+  Note: the Syllvani may study the Jarnvolk as proof of what small numbers
+  do.
+
+DISCERN — THE KANNAVI  [LOCKED in part]
+  LOCKED
+  - Very like the Syllvani, but they lived outside the Appolasian crater, in
+    Cloven territory, fighting the Cloven.
+  - A middle ground between the Isernvolk and the Syllvani.
+  Canon already in Peoples_Kannavi.txt
+  - Small, scattered, in constant struggle against Unveiling perils in the
+    woods. Rode gryphons long before the Isern. Longbow memory. The Still
+    Stones are local law: do not approach. A hundred skinwights hanged at
+    Osricford.
+  Proposal: their art is knowing the difference
+  - The Syllvani attune. The Isernvolk kill. The Kannavi know which is which.
+  - Some things in the wood are kin, or simply not to be touched: the Still
+    Stones, the gryphons, the quiet places. They are left alone, or bonded.
+  - Some things are wrong: the Cloven, skinwights. They are killed without
+    hesitation.
+  - That discernment is the whole of Kannavi wood-craft, and why outsiders
+    call them Hollow-folk. They live closest to the line.
+  Why they ended up in the middle
+  - Inside the crater, the Syllvani print steadies the veil. Outside it, on
+    open, contested ground, the veil was smeared, and the Cloven came
+    through. (Proposal: the crater rim is also a veil-boundary.)
+  - The Kannavi had the blood and the attunement, but not the quiet ground.
+    They could not be few enough to keep the wood calm, so they had to fight.
+  - Gryphon-bonding is the most visible fruit of the attunement: an Unveiling
+    creature recognised as kin, not quarry. The Isern learned to ride from
+    them; the Eyrenhost is the proof.
+  The alliance and its strain
+  - When the Isernvolk landed, the Kannavi showed them what to kill. The Isern
+    brought the steel and the numbers.
+  - Centuries on, the Isern kill and clear more than the Kannavi would. Pit and
+    plough take the woods, and with them the kin-places. That is the deep
+    root of the resentment in canon: the Isern never learned which to
+    leave.
+  Weaknesses
+  - Torn both ways: too warlike for the Plateau, too soft-handed for the
+    Isern marks.
+  - Absorption: on open ground they became Isern. Their discernment survives
+    only where the wood does.
+
+OUTRUN — THE STEPPE PEOPLES  [proposal]
+  Thin on the ground and always moving. Herding is a defence: never stay long
+  enough to thicken anything.
+  Weakness: a city, a siege, or a long winter camp brings it home.
+
+FAITH — TWO FACES OF ONE APPROACH  [LOCKED in outline]
+  LOCKED
+  - Faith meets the Unveiling in two ways, closely intertwined:
+      GUARD: angels, guardians, protectors.
+      COURT: sacrifice, worship of the entities, blood cults.
+    Traits pass freely between the two.
+  Proposal: why they are one approach
+  - Both rest on the same canon mechanism: disciplined faith can raise
+    protective form; negative heat coalesces into malevolent entities
+    (The_Unveiling.txt, Faiths_Founders.txt). Both take the entities as
+    persons to be answered, not beasts to be killed or weather to be stilled.
+  - The hinge is the Wound-current's own virtue: self-sacrifice. Spend
+    yourself so others are not eaten, and you raise guardians. Spend others
+    to be spared, and you court Faces. The blood cult is the guardian faith
+    turned inside out: the same altar, the other victim.
+
+  GUARD — SATURNIA  [LOCKED in part]
+  LOCKED
+  - A people of Saturnia whose faith grows from the old Earth Christian current
+    (canon: the Wound-current, GM name the Nazarene creed).
+  - In the prehistory a Christ-like figure lives, breathes, vanquishes a
+    terrible entity, and founds their civilisational mythos.
+  - A pantheon of saints manifests, tied to biblical themes.
+  - A twin-edged sword: in making their saviour, they also made their Lucifer.
+  Fit with canon (Faiths_Founders.txt) — proposals
+  - The figure is the Spent One as Saturnia tells it. Canon leaves open
+    whether the Spent One was a living man, a form the current condensed, or
+    both. GM-only lock for Saturnia: condensed by the current, in the flesh
+    for a time. Their hall-books never settle it.
+  - Canon says offshoots invent the Spent One's name and method, and that is
+    where they become visible as churches. Saturnia's invention: the method
+    was the vanquishing. He spent his body to unmake a great Face. The victory
+    held; it did not finish the dark, as canon requires.
+  - The saints are canon's leak-holders: people whose death or life closed a
+    leak. In Saturnia the faith gives them form, and they manifest as
+    guardians. This is the angelic face of the approach.
+  - The Lucifer: canon already names the Night Face, fed by "a man who gives his
+    body for glory". Proposal: Saturnia's adversary was once a saint whose
+    cult turned to spectacle and pride, until the form it fed became the
+    Night Face. A fallen guardian, inside the faith's own physics. Every
+    saint carries that risk; every Saturnian priest knows it.
+  - Saturnia sits on the Saturnian Narrows and the Strides bridgehead. Its
+    saints are wardens of a gate: shrines and lights on the Strides piers,
+    a watch stood in another's place (a canon rite), guardians of the
+    crossing.
+  THE SWORD-CROSS  [LOCKED]
+  - The cross stays as the faith's emblem, reinterpreted. On Earth it was the
+    crucifix. On Virath it is the divine sword the Spent One used.
+  - The sacrifice theme remains. Virath's faith takes a martial turn.
+  Proposals
+  - The image: a sword planted point-down, hilt and guard forming the cross.
+    The blade at rest is the battle ended and the price paid. (Medieval
+    knights really did pray before their swords as crosses.)
+  - The spending: he drove the blade into the Face and the cost was his own
+    body. The sword is the instrument of the spending, not of glory. To
+    carry it is to accept that you may be spent for others.
+  - Martial faith: warrior-saints, sworn orders guarding the Strides and the
+    Narrows, and holy war against Faces. Saturnia's guardians manifest armed.
+  - The built-in danger: canon says a man who gives his body for glory feeds
+    the Night Face. A sword-faith is always one bad sermon from glory. That is
+    exactly how the Lucifer fell, and how a warrior order can sour.
+  - A schism waiting (maps onto canon's Soft-Wound and Hard-Wound):
+      The Planted: the sword at rest. Guard, hold, spend when it comes.
+      The Drawn: the sword raised. Take the fight to the Faces before they
+      come.
+  - The relic (optional): the sword itself was spent in the deed, shattered.
+    Fragments are claimed by many halls; most are false. Saturnians may prize
+    veil-drop as "sword-metal".
+  Canon patch: Faiths_Founders.txt lists "Cross as logo" among forbidden
+  tells. Change it to: "Cross as crucifix. On Virath the cross is read only as
+  the Spent One's sword (see Saturnia)."
+
+  Keep out (canon forbidden tells): crucifixion and rising, a third day, a
+  nativity or mother-cult, twelve companions, a first garden and a snake, and
+  "sin / salvation / calvary" as words. Biblical
+  themes come through as residue: the body that stands for many; blood,
+  bread and salt; a gate held; a bright one fallen.
+  Weakness: the stronger the saints, the stronger the fall. A Saturnian crowd
+  that worships wrongly can raise the thing it fears.
+
+  COURT — HAXONIA'S BLOOD-CULTS (and Saturnia's shadow)  [proposal]
+  - Feed the entities and bargain with them. No engineering, only appetite.
+    Fits the radioactive ziggurats and sacrificial raiding cartels of
+    World_Fundamentals.
+  - Inside Saturnia: Night Face cults, hidden among the faithful, who spend
+    others instead of themselves. Every hall-hanging of a cultist is a sermon.
+  - Haxonia's cults may be what that inversion becomes when no guardian faith
+    is left to check it.
+  Weakness: the entities are not partners.
+
+SELL — THE WESTERN MARKETS  [proposal]
+  Treat it as a resource: veil-drop, False Moon shards, troll plate, beast
+  parts. (Cross-ref: Economy_Unveiling_Goods.txt)
+  Weakness: a market that profits from manifestations has no interest in
+  ending them.
+
+================================================================================
+2. HOW THE APPROACHES COLLIDE (proposals)
+================================================================================
+- PHARENE vs LI: one amplifies the mass mind, the other dampens it. Each is a
+  weapon against the other. A Pharenic agent who breaks a Li province's rites
+  on a False Moon night is committing an act of war.
+- ISERNVOLK vs PHARENE: steel against faith. An Isern hunt-captain sees a
+  Pharenic manifestation as a monster to kill; the Pharene see it as an
+  instrument.
+- SYLLVANI and JARNVOLK: both sparse and coherent, one by discipline, one by
+  chance. Natural kin in method, strangers in everything else.
+- KANNAVI between ISERNVOLK and SYLLVANI: the go-betweens. They speak for the
+  wood to the marks, and for the frontier to the Plateau. Neither fully trusts
+  them.
+- SYLLVANI and PHARENE: both adapt rather than fight. The Syllvani attune
+  to what their ancestors planted; the Pharene engineer what they want. Each
+  would see the other as a perversion of the art.
+- SATURNIA vs ITS SHADOW: the guardian faith and the Night Face cults are one
+  faith at war with its own reflection.
+- SATURNIA and the LI: both answer the crowd with discipline, one through
+  saints and sacrifice, one through rite. Natural allies against the
+  Pharene, natural rivals for the soul of any crowd.
+- MARKETS vs EVERYONE: the trade in veil-goods quietly rewards more
+  manifestation, wherever it happens.
+- THE JARNVOLK ABROAD: the most exposed people on Virath, wherever they land.
+
+================================================================================
+OPEN QUESTIONS
+================================================================================
+- Is the governing idea (expectation shapes manifestation) canon?
+- Do the Cortani have an approach of their own?
+- What do the far-eastern peoples outside the Li's reach do?

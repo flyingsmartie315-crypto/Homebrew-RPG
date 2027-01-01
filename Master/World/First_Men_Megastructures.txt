@@ -237,20 +237,46 @@ THE STRIDES (THE SATURNIAN NARROWS BRIDGE)
 Original Designation : SPAN-AX_W-01 (Axian West Span 01)  [proposal]
 Hall-names           : The Strides (Erevanian shore) / the Stilts (sailors) /
                        the Giants' Stair (inland)
-   - The Western Trunk's crossing of the Saturnian Narrows, from Saturnia's
-     southern tip to the Solvastian shore.
-   - What remains: a line of colossal piers marching across the strait from
-     island to island. The deck is long gone. A few piers still carry broken
-     stubs of roadway hanging in the air. Fallen piers lie as reefs; ships
-     know exactly which gaps are deep.
-   - Present use: the piers are the "island stations of the Narrows" named in
-     World_Fundamentals.txt (Axian Sea). They have been rebuilt on top into
-     toll-towers, lighthouses, signal posts and pirate nests. The bridgeheads
-     on both shores are fortified towns built into the abutments.
+Crossing             : about 10.3 miles, from Saturnia's southern tip to the
+                       southern shore (Solvastia; Geographic Region not yet
+                       established).
+Piers                : one every 500 metres; about 33 across the strait. All
+                       identical.
+   - The Western Trunk's crossing of the Saturnian Narrows.
+
+THE PIERS
+   - The foot: a squat pyramid of black stones rising out of the sea. Every
+     stone is the same queer shape, four blunt horns set at angles, and they
+     lock into each other like thrown knucklebones. Sailors say giants tipped
+     them out of a sack. They are armour units: the First Men's breakwater,
+     cast by the thousand to break the ocean before it reaches the pier.
+     Weathered, horns rounded, black with age. They weather, so men made them.
+   - The column: at the centre of each pyramid stands a truncated obelisk, the
+     pier itself. Smooth, square, tapering, flat-topped, and the same height
+     and size as every other. No carving, no joint that a mason can see.
+   - The deck: the spans between the piers fell long ago. What survives is the
+     stretch of highway each column carried on its own shoulders: a flat
+     platform of old road on top of every obelisk, high above the water.
+   - Unyielding: storms that break hall-built harbours in a season leave the
+     Strides as they were. A few piers have fallen over the ages; their rubble
+     and fallen spans lie as reefs, and ships know exactly which gaps are deep.
+
+PRESENT USE
+   - The sea forts: every surviving deck-platform has been built on. Small
+     forts, toll-towers, lighthouses, signal posts and pirate nests crowd the
+     old road-tops. These are the "island stations of the Narrows" named in
+     World_Fundamentals.txt (Axian Sea; Chokepoint Dynamics).
+   - The chokepoint: all shipping between the Meridian and the Axian passes
+     between the piers. Every gap is 500 metres, so every ship passes within
+     bowshot of two forts at once. Whoever holds the Strides holds the western
+     door of the Axian sea lanes.
    - The Chain: in war, a chain-boom can be strung between two piers to close
-     a shipping gap. Whoever holds the right pair can shut the Axian's western
-     door.
- 
+     a gap. Whoever holds the right pairs can shut the strait.
+   - The bridgeheads on both shores are fortified towns built into the
+     abutments.
+   - The piers are held one by one. A single fort can change hands without the
+     rest; control of the strait is a count of forts, not a single gate.
+
 --------------------------------------------------------------------------------
 LIFE ON THE FIRST ROADS TODAY
 --------------------------------------------------------------------------------

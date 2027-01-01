@@ -1,0 +1,129 @@
+# Hvervatn
+# Working name, proposed: Hvervatn (Jarn, "cauldron water" / "hot-spring lake"). Not locked.
+# Status: DRAFT. Great lake Local Region of Dauðavík. Scores use OCEANIC meanings (Geography_Rules.txt: Lake and Great lake as a Local Region's Biome).
+# Great lake vs inland sea is still open. This draft takes the great lake. To switch, see the note at the end.
+
+Overview
+A lake that should be frozen and is not. Hvervatn lies in the heart of Dauðavík at a latitude where water ought to lock solid for half the year, yet it stays open through Longnight under a lid of steam. Hot water rises through the floor and pours in from the vein-rivers off the North Wall; in places the surface bubbles and boils. The air above it is wet, warm for the north, and almost never clear. To the first Jarn who saw it, the fog-wall looked like the end of the world. Inside it is the mildest ground on the island, and the most dangerous water.
+
+Biome: Great lake
+Sub-biomes: Boreal
+Great lake is the water. Boreal is the climate of the warmed shores and carries the seasonal template.
+Domain: Freshwater (Bestiary gate). Scored with OCEANIC meanings.
+
+Environmental Scores (OCEANIC)
+Temperature: 3 | Rainfall: 4 | Human Density: 2 | Flora: 3 | Fauna: 3 | Topography: 2 | Hydrology: 2
+Harvest aggregates: the rounded mean of the water features below.
+Point sites are not averaged in.
+
+Height: not used. Height is a land label.
+
+Seasonal modifiers: Boreal
+Seasons bite less here than the latitude says. The vent water does not care what month it is. Apply the Boreal shifts to the shores and the Cold Arms; treat the Vent Fields and Vein Mouths as near-constant.
+
+Visual Reference
+maps/Map_Local_Region_Hvervatn.jpeg
+Same stem as this text file.
+
+--------------------------------------------------
+AREA LOCK
+--------------------------------------------------
+Water area: about 275,834 square miles by flat-map measure.
+Corrected for latitude: about 170,000 square miles, assuming a mean latitude of about 52°N. Not locked: send the north and south pole distances to fix it.
+For scale: close to twice Earth's five Great Lakes together; larger than Crisallyn (about 98,000).
+Subtract from Dauðavík's corrected area (about 1,330,000) for land area: about 1,160,000 square miles, before the Bight and any other inland water.
+
+Component breakdown: not locked.
+
+--------------------------------------------------
+ETYMOLOGY & NAME LOCKS
+--------------------------------------------------
+Hvervatn (proposed)
+Original form: Jarn, from hverr (cauldron; a hot spring) and vatn (water, lake). As in Kolvatn.
+Drift type: ordinary wear
+Gloss: cauldron water; the hot-spring lake
+
+Name options on the same basis ("bubbling sea", "steam sea"). -vatn if a great lake, -sjø if an inland sea:
+- Hvervatn / Hversjø — cauldron, hot spring. Recommended: carries both bubbling and heat.
+- Reykvatn / Reyksjø — smoke, steam. Smoke as the Jarn see the steam from far off (cf. Reykjavík, "smoky bay").
+- Gufuvatn / Gufusjø — steam, plainly.
+- Vellvatn / Vellsjø — boiling, welling up.
+- Kraumvatn / Kraumsjø — simmering.
+
+--------------------------------------------------
+WHY IT IS WARM
+--------------------------------------------------
+The lake sits on the island's live fault ground. The North Wall's vein-drainage (Vein Country) runs south into the central basin, so the lake is fed by hot water as well as melt; more heat rises through vents on the lake floor. The heat keeps the surface open in Longnight, which keeps the shore air above freezing more often than anywhere else at this latitude. The price is fog: warm water under polar air makes steam, and the steam lies over the lake and its shores for most of the year.
+Downwind (east of the open water) the warm, wet air drops it as snow. The lee shore takes some of the heaviest snow on Dauðavík.
+
+--------------------------------------------------
+NOTABLE FEATURES
+--------------------------------------------------
+Each water feature has its own Harvest scores (0–5, OCEANIC).
+A biome line is given only when the feature is not the region Biome.
+
+- The Open Water
+  The main body. Warm for the north, fogbound, calm under the steam. Sailing is by sound, lead-line and known marks.
+  Temperature: 3 | Rainfall: 4 | Human Density: 2 | Flora: 3 | Fauna: 3 | Topography: 3 | Hydrology: 1
+
+- The Vent Fields
+  Where the lake floor breathes. Patches of boiling, bubbling water, scalding currents, sulphur stink, and sudden upwellings. Nothing lives in the hottest water; the margins are thick with strange, heat-loving growth.
+  Temperature: 5 | Rainfall: 5 | Human Density: 1 | Flora: 1 | Fauna: 1 | Topography: 2 | Hydrology: 3
+
+- The Vein Mouths
+  Where the hot vein-rivers off the North Wall enter on the north shore. Warm, shallow, rich water: the best fishing and the softest ground on the lake. Svart-Viðr ribbons come down to the water here.
+  Temperature: 4 | Rainfall: 4 | Human Density: 3 | Flora: 4 | Fauna: 4 | Topography: 1 | Hydrology: 1
+
+- The Steam Isles
+  The arms and islands of the lake. Sheltered channels, warm coves, the safest anchorages.
+  Temperature: 3 | Rainfall: 4 | Human Density: 3 | Flora: 3 | Fauna: 3 | Topography: 2 | Hydrology: 1
+
+- The Cold Arms
+  The reaches furthest from the vents. Here the lake behaves as its latitude says: cold, clearer air, and ice at the edges in Longnight.
+  Temperature: 1 | Rainfall: 3 | Human Density: 2 | Flora: 2 | Fauna: 2 | Topography: 3 | Hydrology: 2
+
+- The Outlet
+  Where the lake drains west toward the Bight. Strong current; the link between the lake and the sea. Location on the map not locked.
+  Temperature: 2 | Rainfall: 3 | Human Density: 3 | Flora: 2 | Fauna: 3 | Topography: 2 | Hydrology: 3
+
+Region mean (Harvest): Temperature 3.0 | Rainfall 3.8 | Human Density 2.3 | Flora 2.5 | Fauna 2.7 | Topography 2.2 | Hydrology 1.8
+Rounded: 3 | 4 | 2 | 3 | 3 | 2 | 2
+
+Linked Settlements
+None filed. Shore settlements belong to the land Local Regions around the lake (Vein Country, the South Shore Range, and others not yet defined).
+
+Lesser / Scattered / Seasonal
+- Hot-shore holds
+  Steadings on warm ground by the Vein Mouths, farmed where the soil stays soft.
+- Steam-baths and boiling pits
+  Shore vents used for cooking, washing, and curing. Owned and fought over.
+
+Notes
+Hazards
+- Scalding water: the Vent Fields shift. A known safe channel can boil within a season.
+- Gas: vents breathe heavy, choking air that pools on still days in hollows and over the water. Men and beasts die without a mark. A fitting thing on an island called the Dead Bight.
+- Fog: steam hides shoals, vents, and other hulls. Most wrecks on Hvervatn are blind collisions.
+- Thin shore crust: as on the island's other hot ground, the soil over vent water can give way.
+
+Access
+From the Bight through the Outlet, or overland from the vein country and the south shore. The lake is the warmest road across the island in Longnight, when the open sea is ice.
+
+Goods
+Fish from the Vein Mouths; sulphur and minerals from the vent shores; Svart-Viðr moving down from the North Wall faults by water.
+
+Population
+No permanent population on the water. See the shore regions.
+
+Seasons
+Boreal template, softened. The lake does not freeze except at the Cold Arms. Longnight is the season of the thickest fog and the heaviest lee-shore snow. Highsun thins the steam; it is the only season with regular clear views across the water.
+
+If this becomes an inland sea instead
+- Biome: Gulf; Sub-biomes: Cold sea, Boreal. Drop the Freshwater Domain line: Marine.
+- Name: -sjø form (Hversjø, Reyksjø).
+- The Outlet becomes the sea passage to the Bight; the water is salt or brackish.
+- Scores stay as they are.
+
+Hvervatn is crossed in days, by feel as much as by sight.
+
+Wildlife
+Not yet written. Domain: Freshwater.

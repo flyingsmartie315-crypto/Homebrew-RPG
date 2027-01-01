@@ -37,3 +37,5 @@ Notable Features
 
 Notes
 France-scale in area (about 228,000 square miles). Treat as the cultivated, riverine heart of the north-west rather than a fortress or a timber wilderness. Travel is easier here than in Kannavald or the Plateau. Local Regions should be defined around the main river, the western coast, and the northern contact with the Ebon Peninsula.
+Latitude: 27.2°N to 31.6°N (measured from the north pole: 4,981 miles to the northernmost point, 5,356 to the southernmost).
+Under Solin's cooler light this feels like Earth's 42°N to 52°N at low elevation. See Region_Latitudes.txt.

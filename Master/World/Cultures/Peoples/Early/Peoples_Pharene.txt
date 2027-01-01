@@ -1,0 +1,208 @@
+# Peoples_Pharene
+# Status: DRAFT. Items marked (proposal) are not locked.
+
+Umbrella name
+Pharene (formal; the caste). A Pharene (one of them). Pharenic (adjective, as in Pharenic rite).
+Sorcerer-kings, the Unaging (foreign speech). [Regional usage not locked.]
+
+What this file is
+The ruling caste of Larsura, an Aperti line that crossed the Axian after the Fall at the head of a Novari people.
+Sorcerer-kings who rule through an engineered faith, and the longest-established, most stable regime on Virath.
+Persia blended with Byzantium. This file holds the caste. The Novari majority of Larsura will need a file of its own.
+
+--------------------------------------------------
+GM META — ORIGIN
+--------------------------------------------------
+Founders: Aperti (Peoples_Aperti.txt), the Openers who studied the thinning.
+Host people: a Novari group of Eurasian roots, led by the Aperti across the Axian Sea after the Fall to come ashore in Erevania.
+They took the mountain-ringed basin of south-central Erevania: Larsura (Pionari survey designation CLAUSURA).
+The Pionari had settled the basin first. Their descendants remain as an ethnic minority.
+An Ingenari cohort drawn from old Earth's far east came north with the pilgrims: the elevator engineers of the Endless Spire (First_Men_Megastructures.txt).
+
+The crossing (proposal)
+- The Novari were labourers and settlers at the Spire's base. When the tether fell and the base zone broke, the Aperti led them north, by the Axian Crossing piers and by boat.
+- The Aperti knew where they were going. Before the Fall they had used the Ingenari peak stations around the basin for their own measurements of the Unveiling.
+- The far-eastern last crew came under the Bargain: service for survival, their knowledge for a place in Larsura, kept apart, kept useful, never ruling.
+
+Why they are the exception
+Canon: the Aperti survive as myth, blame, and a few thin bloodlines. Most campaigns meet them as rumour, not as a kingdom.
+Canon also says some Aperti lines "hid inside other peoples' names". The Pharene are the largest of these. To most of the world they are simply Larsura's sorcerer-kings. That they are Openers is known to few outside the basin. (proposal)
+
+--------------------------------------------------
+DEEP NAME VS SURFACE NAME
+--------------------------------------------------
+Deep / formal: Pharene. From the Persian farr: the royal radiance that marks a rightful ruler.
+Surface / contemporary: Pharene; the Radiant (proposal).
+Nickname: sorcerer-kings; the Unaging. Common abroad. Never used in Larsura.
+Hidden name: Aperti. Not spoken in the basin. (proposal)
+Pronunciation: not locked. fa-REEN (smooth) or fa-RAY-nay (Byzantine).
+
+--------------------------------------------------
+SHARED CLAIM
+--------------------------------------------------
+- Descent from those who studied the thinning, and learned to use it
+- Rule by radiance: the Farr made visible in the ruler (proposal)
+- Mastery of the Immaterium beyond any other people
+- Separation: the caste never mixes with the Novari stock
+- Suspicion of foreign ideas: belief is the foundation of their power
+
+--------------------------------------------------
+THE CASTE ORDER
+--------------------------------------------------
+Locked: a caste system. The Aperti keep themselves completely separate from the Novari stock.
+Proposed ladder:
+  Pharene    — the Aperti caste. Rulers, priests, sorcerers. Few.
+  Wrights    — Ingenari-descended, far-eastern in origin. Keepers of the Crossing piers, the water channels, and the peak stations. Heirs of the Bargain. Fragments of method, not understanding.
+  Novari     — the majority. Eurasian roots. Farmers, soldiers, artisans, the faithful.
+  Pionari    — the basin's first settlers. A minority, tolerated, watched.
+The caste is small by design. Few hands, one faith, one radiance.
+
+--------------------------------------------------
+THE ENGINEERED FAITH
+--------------------------------------------------
+Locked
+- The religion of Larsura is wholly synthetic, engineered by the Aperti to interface with the Immaterium.
+- It embeds beliefs in the population and drives the conviction that makes them manifest.
+- Result: the ruling caste is longer-lived and ageless.
+
+GM META (proposals)
+- In the terms of Peoples_and_the_Unveiling.txt: crowded and coherent, by design. The Pharene do not fight the Unveiling or still it. They aim it.
+- The Pharene's power and their agelessness are sustained by the belief of the many. Heresy is not a crime of opinion. It is an attack on the rulers' bodies.
+- That is the deepest reason for Larsura's isolation, and for its spies: the basin cannot afford foreign ideas at home.
+- The Farr: the faith's central idea. The radiance of the Pharene, visible to the faithful, and real because they believe it.
+- The faith reads the First Men's ruins into its own architecture. The peak stations, dishes, and domes are the Eyes of the Farr. The Spire across the sea is the Ladder, proof that the heavens were once climbed. Conviction is fixed on these places, which makes them the strongest points of manifestation in Larsura.
+- Weakness: everything rests on the faith holding. A doubt that spreads is a plague.
+
+--------------------------------------------------
+RELATION TO OTHER PEOPLES
+--------------------------------------------------
+Novari of Larsura: the faithful majority. Ruled, sheltered, and believed in. Their belief is the caste's life.
+Wrights: indispensable and kept apart. Whether they remember the Bargain as rescue or capture is not locked.
+Pionari minority: elder settlers of the basin. Tolerated, watched, and never trusted with the faith.
+The Li (eastern Erevania): natural rivals. The Li still the mass mind with rite; the Pharene amplify it. Each keeps agents in the other's courts. Breaking a Li province's rites on a False Moon night is an act of war. (proposal)
+Syllvani: both adapt to the Unveiling instead of fighting it. Each sees the other as a perversion of the art.
+Isernvolk: steel against faith. An Isern hunt-captain sees a Pharenic manifestation as a monster to kill.
+Saturnia: guardian faith against engineered faith. Natural enemies at the Axian's western door. (proposal)
+Other Aperti lines: rumoured, hunted, or quietly recruited. (proposal)
+Courts of the world: the Pharene keep eyes and ears among kings, warlords, and emperors (locked).
+
+--------------------------------------------------
+GEOGRAPHY AND CULTURE
+--------------------------------------------------
+Larsura: the mountain-ringed basin of south-central Erevania around its inland sea. Eastern Anatolia and Persia in feel.
+Isolationist; its borders are as solid as its mountains (locked).
+A chokepoint over the middle of the Axian Sea (locked). It sits between west, east, and south, and trades on it.
+Proposal: the chokepoint is the Axian Crossing of the First Roads, whose bridge piers cross the Axian's central reach and make landfall at Larsura's southern edge. Held as toll-towers and watch-posts.
+Self-sufficiency (proposal): Ingenari water works, maintained as qanat-style underground channels, make the basin fertile. The realm can afford to close its doors.
+
+--------------------------------------------------
+POLITY — LARSURA
+--------------------------------------------------
+The longest-established and most stable regime on Virath (locked).
+Sorcerer-kings (locked). The form of kingship, succession, and council is not locked.
+Proposal: rule by the oldest. Ageless rulers do not need heirs in the ordinary way. Succession happens rarely, when a ruler's radiance fails.
+
+--------------------------------------------------
+LANDMARKS
+--------------------------------------------------
+The Crossing piers: the Pharenic chokepoint on the middle Axian. (proposal; names not locked)
+The Eyes of the Farr: Ingenari tracking and control stations on the ring-mountain peaks, now temples and palace-observatories. (proposal)
+The channels: underground water works under the basin floor. (proposal)
+
+--------------------------------------------------
+PERSONS OF NOTE
+--------------------------------------------------
+None locked.
+
+--------------------------------------------------
+NAMING
+--------------------------------------------------
+Proposal: Persian roots in Greek dress, as the Byzantines rendered Persian names.
+- Personal-name endings: -anes, -ates, -akes, -oes, -ios.
+- Patterns, not real names: a Persian-sounding root with a Greek ending.
+- Titles: not locked. A blend of king-of-kings and basileus-style forms suits.
+Larsura's place-names may carry worn Pionari designations, like Larsura itself (Clausura → Lausura → Lasura → Larsura).
+
+--------------------------------------------------
+CUSTOMS — RESERVE
+--------------------------------------------------
+- The caste does not mix with the Novari stock. (locked)
+- Heresy is treason against the rulers' bodies. (proposal)
+
+--------------------------------------------------
+SOCIETAL CUSTOMS
+--------------------------------------------------
+Standalone. Does not replace prior sections. Empty lines mean the point is not locked here.
+
+1. Social Order & Stratification
+* Social Hierarchy: Caste. Pharene above wrights, Novari, and the Pionari minority.
+* Power Dynamics: The caste rules through faith and the Immaterium. Few, ageless, and very hard to remove.
+* Social Mobility: None into the caste. (proposal)
+2. Etiquette, Honor, & Taboos
+* Public Deference:
+* Hospitality Codes: Isolationist. Foreigners are received at the edge, not in the basin. (proposal)
+* Conversational Norms:
+* Shame vs. Guilt:
+3. Dress, Grooming, & Aesthetic Expression
+* Class Signifiers: Persian and Byzantine splendour: silk, gold, mosaic, ritual dress. (proposal)
+* Modesty and Exposure:
+* Grooming & Modification:
+* Utility vs. Status:
+4. Cultural Virtues & Vices
+* The Supreme Virtues: Stability, patience, conviction. (proposal)
+* The Celebrated Vices:
+* The Unpardonable Sins: Doubt spoken aloud. (proposal)
+5. Family Structure & Kinship
+* Household Units:
+* Lineage & Inheritance:
+* Marriage & Partnership: Within the caste only. (locked by separation)
+* Childhood & Old Age: Old age is unknown among the ruling caste. (locked: ageless)
+6. Religious Expression & Cosmic Worldview
+* The Pantheon / Belief System: Wholly synthetic, engineered by the Aperti. (locked)
+* Sacred Spaces & Clergy: The Pharene are the clergy. The peak stations are the holiest places. (proposal)
+* Rituals & Holidays:
+7. Law, Justice, & Conflict Resolution
+*
+8. Leisure, Art, & Material Culture
+* Artistic Mediums: Mosaic, domes, illuminated script. (proposal)
+* Recreation & Sports:
+* Stimulants & Cuisine:
+
+   Architecture (proposal)
+   Rural
+     Mud-brick and stone villages along the water channels. Walled gardens. Wind-catchers.
+   Urban
+     Domed cities around courtyards. Arcaded markets. Inner courts closed to strangers.
+   Grand
+     Palace-observatories on the peaks, built over and around the First Men's stations. Great domes on squinches, deep arched halls in the Persian manner, gold-ground mosaics in the Byzantine.
+
+9. Economic & Subsistence Foundation
+* Mode of Production: Irrigated basin farming; tolls and trade at the Crossing. (proposal)
+* Attitude Toward Wealth:
+
+--------------------------------------------------
+PHENOTYPE
+--------------------------------------------------
+### PEOPLES_DATABASE: Pharene ###
+[Pharene_Phenotype]
+Skin_Pigmentation = ""
+Hair_Texture = ""
+Hair_Color_Frequency = ""
+Eye_Pigmentation = ""
+Stature = ""
+Skeletal_Proportion = ""
+Somatotype = ""
+Cephalic_Index = ""
+Vertical_Index = ""
+Facial_Structure = ""
+Nasal_Index = ""
+Frontal_Region = ""
+Notes: Not locked. Aperti stock, kept apart from the Novari. Apparent age is held young by the faith, whatever the true age.
+
+--------------------------------------------------
+NOTES
+--------------------------------------------------
+Canon patch: Peoples_Aperti.txt lists branches only if a living stock is locked, as Peoples_Aperti_[Name].txt. If the Pharene are locked, add them there, or rename this file Peoples_Aperti_Pharene.txt.
+Canon patch: Peoples_Aperti.txt says most campaigns meet the Aperti as rumour, not as a kingdom. Add: "except in Larsura, where an Aperti line rules under the name Pharene."
+Cross-ref: Peoples_and_the_Unveiling.txt (Harness); Larsura_Pharene_TEMP.txt (working draft); First_Men_Megastructures.txt (the Spire and the First Roads).
+Open: pronunciation; titles and succession; the faith's own name; whether the wrights are locked as a caste; the Novari people-file for Larsura.

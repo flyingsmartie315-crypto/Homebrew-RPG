@@ -1,0 +1,42 @@
+# Geographic_Region_Larsura_W
+# Working title. In-world name not locked.
+# Status: DRAFT.
+
+Visual Reference
+maps/Map_Geographic_Region_Larsura.png
+The red-shaded western block on the Larsura split map.
+
+Overview
+A mountain-framed coastal upland on the north shore of the Axian Sea's western basin. Broken ranges stand along its western and southern coasts and gather along its eastern edge, where a long ridge divides it from the inland basin of Larsura E. Between them lies a rolling interior plateau of scattered hill-chains and open uplands. The coasts are cut by headlands and short inlets, with island strings offshore. Under Solin's cooler light the region runs from a warm, dry-summer coast in the south (16.9°N, which on Virath feels like Earth's Mediterranean) to a cool, continental upland in the north (30.9°N, which feels like Earth's 45–50°N). The interior is drier than the coast, sheltered from the sea by the coastal ranges.
+
+Location & Borders
+The western third of Larsura, on the Axian's northern shore, between the western basin and the inland sea of Larsura E.
+
+borders:
+- North: Erevanian interior; northern ranges
+- Northeast: Larsura E (northern rim)
+- East: Larsura E (the dividing ridge)
+- Southeast: Larsura S
+- South: Axian Sea (western basin)
+- Southwest: Axian Sea
+- West: Axian Sea (the western bay)
+- Northwest: Erevanian interior; coastal ranges along the western bay
+
+Shared / Border Local Regions
+- [The dividing ridge] — shared with Larsura E
+- [The south-eastern foothills above the Larsura S coast] — shared with Larsura S
+
+Local Regions
+- [Not yet defined]
+
+Notable Features
+- About 2,260 miles of coastline on the Axian Sea: headlands, short inlets, island strings
+- Coastal ranges along the west and south; a long dividing ridge along the east
+- A rolling interior plateau of hill-chains and open upland
+- Drier interior than coast; the coastal ranges catch the sea-weather
+
+Notes
+Area: about 1,044,835 square miles by flat-map measure; about 955,000 square miles corrected for latitude (16.9°N to 30.9°N).
+Latitude: measured from the north pole, 5,040 miles (north) and 6,234 miles (south). Roughly one and a half times Earth's Iran.
+Too large to be a single Local Region; define Local Regions around the coast, the interior plateau, and the dividing ridge.
+Part of Larsura, the realm of the Pharene (Peoples_Pharene.txt). Political detail belongs in the people and settlement files.

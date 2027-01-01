@@ -1,0 +1,116 @@
+# Crisallyn
+# Name locked: Crisallyn (Syllvani, "the crystal lake").
+# Status: DRAFT. Great lake Local Region. Scores use OCEANIC meanings (Geography_Rules.txt: Lake and Great lake as a Local Region's Biome).
+# Sections are working names only. To be detailed later, possibly as separate Local Regions.
+
+Overview
+A lake the size of a sea, winding across the interior east of Murvora. From its outflow on the Morlonnan Sea it runs east as a long, narrow channel between broken hills, throws off arms to the north and south, then bends south into a great crescent basin. The water is cold and famously clear: the bottom shows at depths where other lakes go black. It is the settling basin for the whole interior, and the reason the Morlonnan Sea downstream is clear too.
+
+Biome: Great lake
+Sub-biomes: Boreal
+Great lake is the water. Boreal is the climate of the shores and carries the seasonal template.
+Domain: Freshwater throughout (Bestiary gate). Scored with OCEANIC meanings.
+
+Environmental Scores (OCEANIC)
+Temperature: 2 | Rainfall: 3 | Human Density: 3 | Flora: 2 | Fauna: 3 | Topography: 3 | Hydrology: 2
+Harvest aggregates: the rounded mean of the water features below.
+Point sites are not averaged in.
+
+Height: not used. Height is a land label.
+
+Seasonal modifiers: Boreal
+
+Visual Reference
+maps/Map_Local_Region_Crisallyn.jpeg
+Same stem as this text file.
+
+--------------------------------------------------
+AREA LOCK
+--------------------------------------------------
+Water area: 124,082 square miles by flat-map measure.
+Corrected for latitude: about 98,000 square miles, assuming a mean latitude of about 38°N. Not locked: send the north and south pole distances to fix it.
+Shoreline: about 7,203 miles.
+For scale: larger than Earth's five Great Lakes together (about 94,000 square miles); about three Lake Superiors.
+
+Component breakdown: not locked. Measure each section from the map when the sections are detailed.
+
+--------------------------------------------------
+ETYMOLOGY & NAME LOCKS
+--------------------------------------------------
+Crisallyn
+Original form: Syllvani, from grisial (crystal) and llyn (lake)
+Locked modern form: Crisallyn
+Drift type: formal (kept by scholars and the Syllvani)
+Gloss: the crystal lake
+
+Jarn surface name: not yet proposed. By the pattern of Morlonna / Kyrrsjø, a translation such as Glersjø ("glass sea") would fit.
+
+--------------------------------------------------
+WHY IT IS CLEAR
+--------------------------------------------------
+The lake is cold, deep, and poor in nutrients, so plankton stays thin, as in Earth's Lake Superior or Baikal. Rivers from the surrounding hills drop their silt as soon as they meet still water; across a lake this size, nothing reaches the far end. Its outflow into the Morlonnan Sea is the clearest water on Virath.
+
+--------------------------------------------------
+NOTABLE FEATURES
+--------------------------------------------------
+Each water feature has its own Harvest scores (0–5, OCEANIC).
+A biome line is given only when the feature is not the region Biome.
+
+- The Outflow (western end)
+  Where the lake spills into the Morlonnan Sea. A steady current, very clear water, short side-spurs to the south-west. The water road between the sea and the interior.
+  Shared feature; the sea side is written up in Local_Region_Morlonnan_Sea.txt as The Crisallyn Outflow.
+  Temperature: 2 | Rainfall: 2 | Human Density: 4 | Flora: 3 | Fauna: 3 | Topography: 2 | Hydrology: 3
+
+- The Long Channel
+  The narrow main body running east from the Outflow to the bend. Deep and steep-sided, closer to a drowned rift than a basin. Sheltered from long fetch; calm most days.
+  Temperature: 2 | Rainfall: 3 | Human Density: 3 | Flora: 2 | Fauna: 3 | Topography: 4 | Hydrology: 1
+
+- The North Arms
+  The spurs that run north off the channel. The coldest water on the lake; the first to ice in Longnight.
+  Temperature: 1 | Rainfall: 3 | Human Density: 2 | Flora: 2 | Fauna: 3 | Topography: 4 | Hydrology: 1
+
+- The South Arm
+  The branch that runs south-east off the middle of the channel. Shallower and warmer than the north; weedier margins.
+  Temperature: 2 | Rainfall: 3 | Human Density: 2 | Flora: 3 | Fauna: 3 | Topography: 3 | Hydrology: 1
+
+- The Crescent
+  The great basin at the eastern end, curving south. Wide open water: no shore in sight across the middle. Long fetch makes it the one stretch of Crisallyn that raises real storms, sudden and violent in Harvest and Longnight.
+  Temperature: 2 | Rainfall: 3 | Human Density: 3 | Flora: 2 | Fauna: 3 | Topography: 4 | Hydrology: 3
+
+Region mean (Harvest): Temperature 1.8 | Rainfall 2.8 | Human Density 2.8 | Flora 2.4 | Fauna 3.0 | Topography 3.4 | Hydrology 1.8
+Rounded: 2 | 3 | 3 | 2 | 3 | 3 | 2
+
+Linked Settlements
+None filed. Shore settlements belong to the land Local Regions around the lake (not yet defined).
+
+Lesser / Scattered / Seasonal
+- Ice-fishing camps
+  On the North Arms in Longnight, where the ice holds.
+- Lake-effect snow belts
+  The lee shores (east and south of the open water) take heavy snow in Longnight when cold air crosses the lake. Not a place; a known hazard of the shore country.
+
+Notes
+Shared with
+- Murvora: about 485 miles of shared shore.
+- [Unnamed] Lakelands: the land south of the Long Channel, between the western and south-eastern arms. Shared shore length not yet measured.
+- Other shores of the Erevanian interior (Geographic Regions not yet defined).
+
+Access
+By the Outflow from the Morlonnan Sea, or overland to any shore. The lake itself is the easiest road across the interior.
+
+Goods
+Freshwater fish, timber and goods of the interior, carried along the channel and out through the Outflow to the sea.
+
+Population
+No permanent population on the water. See the shore regions.
+
+Seasons
+Boreal template. The North Arms and bays ice in Longnight; the Long Channel and the Crescent stay open in all but the hardest winters. Highsun is calm and bright.
+
+History
+Named by the Syllvani of the northern holding. The Jarn colonists of Murvora reached it by the Outflow; its later history is not yet filed.
+
+Crossing the Crescent takes days. Following the whole lake from the Outflow to the Crescent's southern tip is a voyage of weeks.
+
+Wildlife
+Not yet written. Domain: Freshwater.

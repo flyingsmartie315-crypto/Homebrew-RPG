@@ -1,0 +1,58 @@
+# Murvora
+# Name locked: Murvora (Syllvani, "the sea-wall"). Jarn surface name not locked.
+# Status: DRAFT.
+
+Visual Reference
+maps/Map_Geographic_Region_Murvora.png
+The grey-shaded peninsula north of the Appolasian Plateau and north-east of the Ebon Peninsula.
+
+Overview
+A peninsula that rises out of the sea as a wall. Along most of its coast the land does not slope to the water; it stands up from it in sheer cliff, broken only where long fjords cut deep inland. The fjords are the habitable country: sheltered water, narrow floors, and steep sides that hold the weather off. Above the cliffs a broken mountain spine runs the length of the peninsula, highest in the north and centre, with snow on the upper ranges for much of the year. Meridian wind drives moisture onto the ranges, and the rain-trapped slopes carry dense boreal forest. It reads as a colder Appolasian Plateau cut open by the sea. It spans about 36.6°N to 41.4°N, which under Solin's cooler light feels like Earth's 52°N to 61°N: long stormy winters on the exposed coasts, short cool summers, and milder air deep in the fjords and along the sheltered southern shore.
+
+Location & Borders
+North of the Appolasian Plateau and north-east of the Ebon Peninsula, joined to the Erevanian mainland on its eastern side. The Morlonnan Sea lies between its southern cliffs and the Plateau.
+
+borders:
+- North: an arm of the Meridian Sea; the long snow-capped peninsula of the northern coast beyond
+- Northeast: Erevanian mainland; the northern coast's inlets
+- East: Erevanian mainland; the river lowlands; Crisallyn
+- Southeast: the river mouth and the bay north of the Appolasian Plateau
+- South: the Morlonnan Sea; the Appolasian Plateau beyond
+- Southwest: the Ebon Peninsula, across the water
+- West: Meridian Sea
+- Northwest: Meridian Sea; an offshore island
+
+Shared / Border Local Regions
+- [The isthmus / eastern landward border] — shared with the Erevanian mainland region (not yet defined)
+- The Morlonnan Sea — the sheltered sea between Murvora and the Appolasian Plateau. Oceanic Local Region. File: Geographic_Regions_Shared/Local_Region_Morlonnan_Sea.txt. Listed here as a shared border, as the Rhennod is between the Ebon Peninsula and the Plateau.
+- Crisallyn — the great lake east of Murvora. About 485 miles of shared shore with Murvora. Great lake Local Region. File: Geographic_Regions_Shared/Local_Region_Crisallyn.txt.
+
+Local Regions
+Working names only. No Local_Region file locked yet.
+- The Spine — the central mountain range. Alpine above, boreal on the rain-trapped slopes.
+- The Northern Fjords — the deepest-cut coast, open to the Meridian storms.
+- The Western Headland — the ragged seaward end of the peninsula.
+- The Southern Shore — cliffs above the Morlonnan Sea; the most sheltered and settled ground.
+
+Notable Features
+- The sea-wall — sheer cliffs rising straight from the sea along most of the coast. The feature the region is named for. Landfall is almost impossible outside the fjords.
+- The fjords — long inland arms of the sea cutting through the cliffs. Where nearly all habitation sits. Syllvani name for one fjord: cilfach (proposed). Jarn name: vík (proposed).
+- The Spine — the central mountain range, snow-capped in the higher northern and central ranges.
+- The boreal rain-trap forests — dense cold forest on the windward mountain slopes, fed by Meridian moisture.
+- The Morlonnan Sea — the sheltered sea to the south, about 2,589 square miles by flat-map measure (about 2,070 square miles corrected for latitude). Clear and calm. Reputed the most beautiful sea on Virath, for its water and for its views of Murvora's cliffs to the north and the Plateau rim to the south. Name locked: the Morlonnan Sea. Root Morlonna, Syllvani, from môr (sea) and llonydd (still, motionless), "the motionless sea". Jarn form Kyrrsjø (proposed).
+- An offshore island to the north-west [whether it belongs to this region is not locked].
+
+Notes
+Latitude: 36.6°N to 41.4°N (measured from the north pole: 4,150 miles to the northernmost point, 4,560 to the southernmost).
+Under Solin's cooler light this feels like Earth's 52°N to 61°N at low elevation. See Region_Latitudes.txt.
+The Spine runs much colder with height (about 6.5°C per km).
+Area: about 251,452 square miles by flat-map measure; about 195,000 square miles corrected for latitude. Close to the size of Spain.
+The coldest and most exposed of the north-western regions so far: further north than the Ebon Peninsula, and open to the Meridian on two sides.
+Travel is by water. The cliffs make overland travel along the coast slow, and each fjord is close to a country of its own, reached by boat more easily than over the ridge.
+History: a Syllvani northern holding, the far wing of the Plateau's reach. About a hundred years after the Isernvolk landing, Jarnvolk expeditions colonised and occupied the fjords and became a new people. From here they went on to colonise further north and east. People-file not yet written.
+Names come in two layers: the Syllvani name, kept by scholars and the Syllvani, and the Jarn translation, used by the people who live there. Jarn surface name for the land: Sjøvegg ("sea-wall", proposed).
+Crisallyn ("the crystal lake"): the great lake east of Murvora. It drains into the Morlonnan Sea, which keeps that sea clear and brackish. File: Local_Region_Crisallyn.txt.
+Define Local Regions around the Spine, the northern fjord coast, the western headland, and the southern shore.
+
+A Geographic Region does not take a Biome line or Environmental Scores.
+It inherits the biomes of its Local Regions.
